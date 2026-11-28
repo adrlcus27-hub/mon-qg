@@ -1,39 +1,454 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": null,
+    "derniere_mise_a_jour": "2026-11-28T20:30:00+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
   "habitudes": [
-    { "id": "sport", "nom": "Sport 30 min", "icone": "🏃", "couleur": "#22c55e", "objectif_hebdo": 4, "historique": [] },
-    { "id": "lecture", "nom": "Lecture 20 min", "icone": "📚", "couleur": "#6366f1", "objectif_hebdo": 6, "historique": [] },
-    { "id": "eau", "nom": "Boire 1,5 L d'eau", "icone": "💧", "couleur": "#0ea5e9", "objectif_hebdo": 7, "historique": [] },
-    { "id": "coucher", "nom": "Coucher avant 23 h", "icone": "🌙", "couleur": "#f59e0b", "objectif_hebdo": 5, "historique": [] }
+    {
+      "id": "sport",
+      "nom": "Sport 30 min",
+      "icone": "🏃",
+      "couleur": "#22c55e",
+      "objectif_hebdo": 4,
+      "historique": []
+    },
+    {
+      "id": "lecture",
+      "nom": "Lecture 20 min",
+      "icone": "📚",
+      "couleur": "#6366f1",
+      "objectif_hebdo": 6,
+      "historique": []
+    },
+    {
+      "id": "eau",
+      "nom": "Boire 1,5 L d'eau",
+      "icone": "💧",
+      "couleur": "#0ea5e9",
+      "objectif_hebdo": 7,
+      "historique": []
+    },
+    {
+      "id": "coucher",
+      "nom": "Coucher avant 23 h",
+      "icone": "🌙",
+      "couleur": "#f59e0b",
+      "objectif_hebdo": 5,
+      "historique": []
+    }
   ],
   "planning": {
     "semaine_du": null,
     "jours": {}
   },
   "repas": {
-    "semaine_du": null,
-    "genere_le": null,
-    "menu": []
+    "semaine_du": "2026-11-30",
+    "genere_le": "2026-11-28T20:30:00+01:00",
+    "menu": [
+      {
+        "date": "2026-11-29",
+        "jour": "dimanche",
+        "petit_dejeuner": null,
+        "dejeuner": "Batch cooking (2 h)",
+        "diner": "Omelette moelleuse épinards-poireau + pain complet"
+      },
+      {
+        "date": "2026-11-30",
+        "jour": "lundi",
+        "petit_dejeuner": "Porridge cuit au four pomme-poire-cannelle + 1 clémentine (frigo)",
+        "dejeuner": "Au travail",
+        "diner": "Curry doux de cabillaud, poireau et petits pois, riz — Frigo"
+      },
+      {
+        "date": "2026-12-01",
+        "jour": "mardi",
+        "petit_dejeuner": "Porridge cuit au four pomme-poire-cannelle + 1 clémentine (frigo)",
+        "dejeuner": "Au travail",
+        "diner": "Poulet rôti à la moutarde et au miel, carottes, panais, pommes de terre — Frigo"
+      },
+      {
+        "date": "2026-12-02",
+        "jour": "mercredi",
+        "petit_dejeuner": "Porridge cuit au four pomme-poire-cannelle + 1 clémentine (frigo)",
+        "dejeuner": "Au travail",
+        "diner": "Dahl de lentilles corail, carottes et épinards, riz — Frigo"
+      },
+      {
+        "date": "2026-12-03",
+        "jour": "jeudi",
+        "petit_dejeuner": "Porridge cuit au four pomme-poire-cannelle + 1 clémentine (congélateur → frigo mercredi soir)",
+        "dejeuner": "Au travail",
+        "diner": "Poulet rôti à la moutarde et au miel, légumes rôtis — Congélateur (passer au frigo mercredi soir)"
+      },
+      {
+        "date": "2026-12-04",
+        "jour": "vendredi",
+        "petit_dejeuner": "Porridge cuit au four pomme-poire-cannelle + 1 clémentine (congélateur → frigo jeudi soir)",
+        "dejeuner": "Au travail",
+        "diner": "Dahl de lentilles corail, carottes et épinards, riz — Congélateur (passer au frigo jeudi soir)"
+      },
+      {
+        "date": "2026-12-05",
+        "jour": "samedi",
+        "petit_dejeuner": null,
+        "dejeuner": null,
+        "diner": "Riz sauté au kimchi, petits pois et œufs (riz congelé dimanche)"
+      }
+    ]
   },
   "courses": {
-    "genere_le": null,
-    "base_sur": { "menu_semaine_du": null, "inventaire_du": null },
-    "rayons": []
+    "genere_le": "2026-11-28T20:30:00+01:00",
+    "base_sur": {
+      "menu_semaine_du": "2026-11-30",
+      "inventaire_du": "2026-11-28"
+    },
+    "rayons": [
+      {
+        "nom": "Fruits & légumes",
+        "icone": "🥕",
+        "articles": [
+          {
+            "id": "fl-1",
+            "nom": "Pommes",
+            "quantite": "2",
+            "coche": false
+          },
+          {
+            "id": "fl-2",
+            "nom": "Poire",
+            "quantite": "1",
+            "coche": false
+          },
+          {
+            "id": "fl-3",
+            "nom": "Clémentines",
+            "quantite": "7",
+            "coche": false
+          },
+          {
+            "id": "fl-4",
+            "nom": "Carottes",
+            "quantite": "4 (env. 500 g)",
+            "coche": false
+          },
+          {
+            "id": "fl-5",
+            "nom": "Panais",
+            "quantite": "1",
+            "coche": false
+          },
+          {
+            "id": "fl-6",
+            "nom": "Oignons jaunes",
+            "quantite": "2",
+            "coche": false
+          },
+          {
+            "id": "fl-7",
+            "nom": "Pommes de terre",
+            "quantite": "3 moyennes (300 g, pas plus)",
+            "coche": false
+          },
+          {
+            "id": "fl-8",
+            "nom": "Poireaux (déjà en stock)",
+            "quantite": "3",
+            "coche": true
+          },
+          {
+            "id": "fl-9",
+            "nom": "Pousses d'épinards (déjà en stock)",
+            "quantite": "1 sachet",
+            "coche": true
+          },
+          {
+            "id": "fl-10",
+            "nom": "Citrons (déjà en stock)",
+            "quantite": "2",
+            "coche": true
+          },
+          {
+            "id": "fl-11",
+            "nom": "Gingembre (déjà en stock)",
+            "quantite": "1 morceau",
+            "coche": true
+          },
+          {
+            "id": "fl-12",
+            "nom": "Ail (déjà en stock)",
+            "quantite": "2 têtes",
+            "coche": true
+          }
+        ]
+      },
+      {
+        "nom": "Boucherie & poisson",
+        "icone": "🐟",
+        "articles": [
+          {
+            "id": "bp-1",
+            "nom": "Dos de cabillaud frais (ou lieu noir)",
+            "quantite": "150 g",
+            "coche": false
+          },
+          {
+            "id": "bp-2",
+            "nom": "Hauts de cuisse de poulet désossés sans peau",
+            "quantite": "400 g (4 pièces)",
+            "coche": false
+          }
+        ]
+      },
+      {
+        "nom": "Crèmerie (sans lactose)",
+        "icone": "🧀",
+        "articles": [
+          {
+            "id": "cr-1",
+            "nom": "Beurre sans lactose (ou margarine végétale sans fruits à coque)",
+            "quantite": "1 plaquette",
+            "coche": false
+          },
+          {
+            "id": "cr-2",
+            "nom": "Fromage râpé sans lactose",
+            "quantite": "1 petit sachet",
+            "coche": false
+          },
+          {
+            "id": "cr-3",
+            "nom": "Crème soja (déjà en stock — racheter 1 brique si moins de 30 cl)",
+            "quantite": "30 cl",
+            "coche": true
+          },
+          {
+            "id": "cr-4",
+            "nom": "Lait d'avoine (déjà en stock — racheter 1 L si moins de 50 cl)",
+            "quantite": "50 cl",
+            "coche": true
+          },
+          {
+            "id": "cr-5",
+            "nom": "Œufs (déjà en stock)",
+            "quantite": "6",
+            "coche": true
+          }
+        ]
+      },
+      {
+        "nom": "Épicerie",
+        "icone": "🥫",
+        "articles": [
+          {
+            "id": "ep-1",
+            "nom": "Flocons d'avoine",
+            "quantite": "250 g (paquet 500 g)",
+            "coche": false
+          },
+          {
+            "id": "ep-2",
+            "nom": "Lentilles corail",
+            "quantite": "140 g (paquet 500 g)",
+            "coche": false
+          },
+          {
+            "id": "ep-3",
+            "nom": "Graines de courge (sans « traces de fruits à coque »)",
+            "quantite": "1 petit sachet",
+            "coche": false
+          },
+          {
+            "id": "ep-4",
+            "nom": "Cannelle moulue",
+            "quantite": "1 pot",
+            "coche": false
+          },
+          {
+            "id": "ep-5",
+            "nom": "Levure chimique",
+            "quantite": "1 sachet",
+            "coche": false
+          },
+          {
+            "id": "ep-6",
+            "nom": "Huile d'olive (si plus en stock)",
+            "quantite": "1 bouteille",
+            "coche": false
+          },
+          {
+            "id": "ep-7",
+            "nom": "Ketchup",
+            "quantite": "1 flacon",
+            "coche": false
+          },
+          {
+            "id": "ep-8",
+            "nom": "Pesto — uniquement s'il est garanti SANS fruits à coque (pignons, cajou, noix) ET sans fromage ; sinon ne pas l'acheter",
+            "quantite": "1 pot",
+            "coche": false
+          },
+          {
+            "id": "ep-9",
+            "nom": "Riz (déjà en stock)",
+            "quantite": "260 g",
+            "coche": true
+          },
+          {
+            "id": "ep-10",
+            "nom": "Bouillon de volaille (déjà en stock)",
+            "quantite": "2 cubes",
+            "coche": true
+          },
+          {
+            "id": "ep-11",
+            "nom": "Moutarde, miel, sauce soja, kimchi (déjà en stock)",
+            "quantite": "—",
+            "coche": true
+          },
+          {
+            "id": "ep-12",
+            "nom": "Épices : curry, paprika, thym, laurier, herbes de Provence (déjà en stock)",
+            "quantite": "—",
+            "coche": true
+          }
+        ]
+      },
+      {
+        "nom": "Surgelés",
+        "icone": "🧊",
+        "articles": [
+          {
+            "id": "su-1",
+            "nom": "Petits pois (déjà en stock)",
+            "quantite": "160 g",
+            "coche": true
+          }
+        ]
+      },
+      {
+        "nom": "Boulangerie",
+        "icone": "🥖",
+        "articles": [
+          {
+            "id": "bo-1",
+            "nom": "Petit pain complet (dimanche soir)",
+            "quantite": "1",
+            "coche": false
+          }
+        ]
+      },
+      {
+        "nom": "Maison & hygiène",
+        "icone": "🧴",
+        "articles": [
+          {
+            "id": "mh-1",
+            "nom": "Étiquettes ou feutre pour congélation",
+            "quantite": "1",
+            "coche": false
+          }
+        ]
+      }
+    ]
   },
   "frigo": {
-    "date_inventaire": null,
-    "articles": [],
-    "notes": ""
+    "date_inventaire": "2026-11-28",
+    "articles": [
+      {
+        "nom": "Pousses d'épinards (à finir en premier)",
+        "quantite": "1 sachet entamé",
+        "peremption": "2026-11-30"
+      },
+      {
+        "nom": "Poireaux",
+        "quantite": "3",
+        "peremption": null
+      },
+      {
+        "nom": "Œufs",
+        "quantite": "6",
+        "peremption": null
+      },
+      {
+        "nom": "Citrons",
+        "quantite": "2",
+        "peremption": null
+      },
+      {
+        "nom": "Gingembre frais",
+        "quantite": "1 morceau",
+        "peremption": null
+      },
+      {
+        "nom": "Ail",
+        "quantite": "2 têtes",
+        "peremption": null
+      },
+      {
+        "nom": "Kimchi (vérifier : sans crevettes)",
+        "quantite": "1 pot",
+        "peremption": null
+      },
+      {
+        "nom": "Lait d'avoine",
+        "quantite": "à vérifier (besoin 50 cl)",
+        "peremption": null
+      },
+      {
+        "nom": "Crème soja",
+        "quantite": "à vérifier (besoin 30 cl)",
+        "peremption": null
+      },
+      {
+        "nom": "Petits pois",
+        "quantite": "1 sachet",
+        "peremption": null
+      },
+      {
+        "nom": "Riz",
+        "quantite": "1 paquet",
+        "peremption": null
+      },
+      {
+        "nom": "Bouillon de volaille",
+        "quantite": "4 cubes",
+        "peremption": null
+      },
+      {
+        "nom": "Moutarde",
+        "quantite": "1 pot",
+        "peremption": null
+      },
+      {
+        "nom": "Sauce soja",
+        "quantite": "1 bouteille",
+        "peremption": null
+      },
+      {
+        "nom": "Miel",
+        "quantite": "1 pot",
+        "peremption": null
+      },
+      {
+        "nom": "Épices : curry, paprika, thym, laurier, herbes de Provence, sel, poivre",
+        "quantite": "placard",
+        "peremption": null
+      }
+    ],
+    "notes": "Pousses d'épinards à utiliser dimanche soir et dans le dahl. Kimchi : vérifier l'étiquette (crevettes fermentées = allergie crustacés). Lait d'avoine / crème soja ouverts : 3 à 5 jours au frigo."
   },
   "mails": {
     "dernier_tri": null,
     "intervalle_heures": 5,
-    "stats": { "analyses": 0, "urgents": 0, "importants": 0, "info": 0, "ignores": 0 },
+    "stats": {
+      "analyses": 0,
+      "urgents": 0,
+      "importants": 0,
+      "info": 0,
+      "ignores": 0
+    },
     "items": []
   },
   "veille_bia": {
