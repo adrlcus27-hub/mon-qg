@@ -1,0 +1,885 @@
+{
+  "version": 1,
+  "meta": {
+    "derniere_mise_a_jour": "2026-11-28T15:00:00+01:00",
+    "fuseau": "Europe/Paris",
+    "source": "Tâches planifiées Claude"
+  },
+  "habitudes": [
+    {
+      "id": "sport",
+      "nom": "Sport 30 min",
+      "icone": "🏃",
+      "couleur": "#22c55e",
+      "objectif_hebdo": 4,
+      "historique": [
+        "2026-10-17",
+        "2026-10-18",
+        "2026-10-20",
+        "2026-10-21",
+        "2026-10-23",
+        "2026-10-25",
+        "2026-10-26",
+        "2026-10-29",
+        "2026-11-04",
+        "2026-11-07",
+        "2026-11-09",
+        "2026-11-12",
+        "2026-11-13",
+        "2026-11-14",
+        "2026-11-15",
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-22",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27"
+      ]
+    },
+    {
+      "id": "lecture",
+      "nom": "Lecture 20 min",
+      "icone": "📚",
+      "couleur": "#6366f1",
+      "objectif_hebdo": 6,
+      "historique": [
+        "2026-10-14",
+        "2026-10-16",
+        "2026-10-18",
+        "2026-10-20",
+        "2026-10-21",
+        "2026-10-22",
+        "2026-10-23",
+        "2026-10-24",
+        "2026-10-26",
+        "2026-10-27",
+        "2026-10-29",
+        "2026-10-30",
+        "2026-10-31",
+        "2026-11-01",
+        "2026-11-02",
+        "2026-11-04",
+        "2026-11-05",
+        "2026-11-06",
+        "2026-11-07",
+        "2026-11-08",
+        "2026-11-09",
+        "2026-11-10",
+        "2026-11-11",
+        "2026-11-12",
+        "2026-11-13",
+        "2026-11-14",
+        "2026-11-15",
+        "2026-11-16",
+        "2026-11-18",
+        "2026-11-20",
+        "2026-11-22",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27"
+      ]
+    },
+    {
+      "id": "eau",
+      "nom": "Boire 1,5 L d'eau",
+      "icone": "💧",
+      "couleur": "#0ea5e9",
+      "objectif_hebdo": 7,
+      "historique": [
+        "2026-10-14",
+        "2026-10-15",
+        "2026-10-16",
+        "2026-10-17",
+        "2026-10-18",
+        "2026-10-19",
+        "2026-10-20",
+        "2026-10-21",
+        "2026-10-22",
+        "2026-10-23",
+        "2026-10-24",
+        "2026-10-27",
+        "2026-10-28",
+        "2026-10-29",
+        "2026-10-30",
+        "2026-11-01",
+        "2026-11-02",
+        "2026-11-04",
+        "2026-11-06",
+        "2026-11-08",
+        "2026-11-09",
+        "2026-11-10",
+        "2026-11-12",
+        "2026-11-13",
+        "2026-11-15",
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-20",
+        "2026-11-21",
+        "2026-11-22",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27"
+      ]
+    },
+    {
+      "id": "coucher",
+      "nom": "Coucher avant 23 h",
+      "icone": "🌙",
+      "couleur": "#f59e0b",
+      "objectif_hebdo": 5,
+      "historique": [
+        "2026-10-14",
+        "2026-10-16",
+        "2026-10-21",
+        "2026-10-24",
+        "2026-10-25",
+        "2026-10-26",
+        "2026-10-27",
+        "2026-10-28",
+        "2026-10-29",
+        "2026-10-31",
+        "2026-11-03",
+        "2026-11-10",
+        "2026-11-12",
+        "2026-11-16",
+        "2026-11-18",
+        "2026-11-20",
+        "2026-11-21",
+        "2026-11-22",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27"
+      ]
+    }
+  ],
+  "planning": {
+    "semaine_du": "2026-11-23",
+    "jours": {
+      "2026-11-23": {
+        "creneaux": [
+          {
+            "debut": "07:30",
+            "fin": "08:00",
+            "titre": "Sport – footing 30 min",
+            "categorie": "sante"
+          },
+          {
+            "debut": "09:00",
+            "fin": "12:00",
+            "titre": "Bloc travail concentré",
+            "categorie": "travail"
+          },
+          {
+            "debut": "14:00",
+            "fin": "15:00",
+            "titre": "Réunion d'équipe",
+            "categorie": "travail"
+          },
+          {
+            "debut": "18:30",
+            "fin": "19:30",
+            "titre": "Révisions BIA – aérodynamique",
+            "categorie": "etude"
+          }
+        ],
+        "priorites": [
+          {
+            "id": "2026-11-23-p1",
+            "titre": "Envoyer le dossier administratif",
+            "niveau": "haute"
+          },
+          {
+            "id": "2026-11-23-p2",
+            "titre": "Préparer la semaine",
+            "niveau": "moyenne"
+          }
+        ]
+      },
+      "2026-11-24": {
+        "creneaux": [
+          {
+            "debut": "09:00",
+            "fin": "12:00",
+            "titre": "Bloc travail concentré",
+            "categorie": "travail"
+          },
+          {
+            "debut": "12:30",
+            "fin": "13:30",
+            "titre": "Déjeuner avec Léa",
+            "categorie": "perso"
+          },
+          {
+            "debut": "19:00",
+            "fin": "20:00",
+            "titre": "Lecture",
+            "categorie": "perso"
+          }
+        ],
+        "priorites": [
+          {
+            "id": "2026-11-24-p1",
+            "titre": "Appeler la banque",
+            "niveau": "haute"
+          }
+        ]
+      },
+      "2026-11-25": {
+        "creneaux": [
+          {
+            "debut": "07:30",
+            "fin": "08:00",
+            "titre": "Sport – renforcement",
+            "categorie": "sante"
+          },
+          {
+            "debut": "10:00",
+            "fin": "11:00",
+            "titre": "Point projet",
+            "categorie": "travail"
+          },
+          {
+            "debut": "18:30",
+            "fin": "19:30",
+            "titre": "Révisions BIA – météorologie",
+            "categorie": "etude"
+          }
+        ],
+        "priorites": [
+          {
+            "id": "2026-11-25-p1",
+            "titre": "Payer la facture d'électricité",
+            "niveau": "haute"
+          },
+          {
+            "id": "2026-11-25-p2",
+            "titre": "Trier les photos",
+            "niveau": "basse"
+          }
+        ]
+      },
+      "2026-11-26": {
+        "creneaux": [
+          {
+            "debut": "09:00",
+            "fin": "12:00",
+            "titre": "Bloc travail concentré",
+            "categorie": "travail"
+          },
+          {
+            "debut": "17:00",
+            "fin": "18:00",
+            "titre": "Dentiste",
+            "categorie": "sante"
+          }
+        ],
+        "priorites": [
+          {
+            "id": "2026-11-26-p1",
+            "titre": "Relire le compte rendu",
+            "niveau": "moyenne"
+          }
+        ]
+      },
+      "2026-11-27": {
+        "creneaux": [
+          {
+            "debut": "07:30",
+            "fin": "08:00",
+            "titre": "Sport – footing",
+            "categorie": "sante"
+          },
+          {
+            "debut": "14:00",
+            "fin": "16:00",
+            "titre": "Atelier",
+            "categorie": "travail"
+          },
+          {
+            "debut": "20:00",
+            "fin": "23:00",
+            "titre": "Soirée amis",
+            "categorie": "perso"
+          }
+        ],
+        "priorites": [
+          {
+            "id": "2026-11-27-p1",
+            "titre": "Réserver le train de décembre",
+            "niveau": "haute"
+          }
+        ]
+      },
+      "2026-11-28": {
+        "creneaux": [
+          {
+            "debut": "08:30",
+            "fin": "09:15",
+            "titre": "Footing 5 km",
+            "categorie": "sante"
+          },
+          {
+            "debut": "09:30",
+            "fin": "10:00",
+            "titre": "Inventaire frigo",
+            "categorie": "maison"
+          },
+          {
+            "debut": "10:30",
+            "fin": "12:00",
+            "titre": "Marché & courses d'appoint",
+            "categorie": "maison"
+          },
+          {
+            "debut": "14:00",
+            "fin": "16:00",
+            "titre": "Révisions BIA – navigation",
+            "categorie": "etude"
+          },
+          {
+            "debut": "17:00",
+            "fin": "18:00",
+            "titre": "Ménage & lessive",
+            "categorie": "maison"
+          },
+          {
+            "debut": "20:30",
+            "fin": "22:00",
+            "titre": "Film",
+            "categorie": "perso"
+          }
+        ],
+        "priorites": [
+          {
+            "id": "2026-11-28-p1",
+            "titre": "Faire l'inventaire du frigo",
+            "niveau": "haute"
+          },
+          {
+            "id": "2026-11-28-p2",
+            "titre": "Réviser le chapitre navigation BIA",
+            "niveau": "haute"
+          },
+          {
+            "id": "2026-11-28-p3",
+            "titre": "Répondre au mail du lycée",
+            "niveau": "moyenne"
+          }
+        ]
+      },
+      "2026-11-29": {
+        "creneaux": [
+          {
+            "debut": "10:00",
+            "fin": "11:30",
+            "titre": "Brunch famille",
+            "categorie": "perso"
+          },
+          {
+            "debut": "15:00",
+            "fin": "16:00",
+            "titre": "Préparer la semaine",
+            "categorie": "maison"
+          },
+          {
+            "debut": "18:00",
+            "fin": "19:30",
+            "titre": "Batch cooking",
+            "categorie": "maison"
+          }
+        ],
+        "priorites": [
+          {
+            "id": "2026-11-29-p1",
+            "titre": "Valider le menu de la semaine",
+            "niveau": "haute"
+          },
+          {
+            "id": "2026-11-29-p2",
+            "titre": "Faire les courses",
+            "niveau": "haute"
+          }
+        ]
+      }
+    }
+  },
+  "repas": {
+    "semaine_du": "2026-11-23",
+    "genere_le": "2026-11-22T18:00:00+01:00",
+    "menu": [
+      {
+        "date": "2026-11-23",
+        "jour": "lundi",
+        "petit_dejeuner": "Porridge avoine, banane",
+        "dejeuner": "Bowl poulet, riz, brocolis",
+        "diner": "Soupe potiron & tartines chèvre"
+      },
+      {
+        "date": "2026-11-24",
+        "jour": "mardi",
+        "petit_dejeuner": "Yaourt, granola, pomme",
+        "dejeuner": "Salade de lentilles, œuf mollet",
+        "diner": "Saumon au four, haricots verts"
+      },
+      {
+        "date": "2026-11-25",
+        "jour": "mercredi",
+        "petit_dejeuner": "Tartines complètes, beurre de cacahuète",
+        "dejeuner": "Restes saumon en wrap",
+        "diner": "Curry de pois chiches, riz basmati"
+      },
+      {
+        "date": "2026-11-26",
+        "jour": "jeudi",
+        "petit_dejeuner": "Porridge avoine, poire",
+        "dejeuner": "Quiche poireaux, salade verte",
+        "diner": "Omelette champignons, pommes de terre"
+      },
+      {
+        "date": "2026-11-27",
+        "jour": "vendredi",
+        "petit_dejeuner": "Fromage blanc, miel, noix",
+        "dejeuner": "Pâtes complètes pesto, tomates cerises",
+        "diner": "Pizza maison légumes grillés"
+      },
+      {
+        "date": "2026-11-28",
+        "jour": "samedi",
+        "petit_dejeuner": "Pancakes avoine, myrtilles",
+        "dejeuner": "Croque-monsieur & soupe de légumes",
+        "diner": "Poulet rôti, carottes au cumin"
+      },
+      {
+        "date": "2026-11-29",
+        "jour": "dimanche",
+        "petit_dejeuner": "Œufs brouillés, pain de seigle",
+        "dejeuner": "Restes poulet rôti en salade",
+        "diner": "Gratin de courgettes, jambon"
+      }
+    ]
+  },
+  "courses": {
+    "genere_le": "2026-11-22T18:05:00+01:00",
+    "base_sur": {
+      "menu_semaine_du": "2026-11-23",
+      "inventaire_du": "2026-11-21"
+    },
+    "rayons": [
+      {
+        "nom": "Fruits & légumes",
+        "icone": "🥕",
+        "articles": [
+          {
+            "id": "fl-1",
+            "nom": "Bananes",
+            "quantite": "6"
+          },
+          {
+            "id": "fl-2",
+            "nom": "Brocolis",
+            "quantite": "2"
+          },
+          {
+            "id": "fl-3",
+            "nom": "Potiron",
+            "quantite": "1 petit"
+          },
+          {
+            "id": "fl-4",
+            "nom": "Haricots verts",
+            "quantite": "500 g"
+          },
+          {
+            "id": "fl-5",
+            "nom": "Poireaux",
+            "quantite": "3"
+          },
+          {
+            "id": "fl-6",
+            "nom": "Courgettes",
+            "quantite": "4"
+          },
+          {
+            "id": "fl-7",
+            "nom": "Tomates cerises",
+            "quantite": "250 g"
+          },
+          {
+            "id": "fl-8",
+            "nom": "Myrtilles",
+            "quantite": "125 g"
+          }
+        ]
+      },
+      {
+        "nom": "Boucherie & poisson",
+        "icone": "🐟",
+        "articles": [
+          {
+            "id": "bp-1",
+            "nom": "Filets de saumon",
+            "quantite": "4"
+          },
+          {
+            "id": "bp-2",
+            "nom": "Poulet entier",
+            "quantite": "1"
+          },
+          {
+            "id": "bp-3",
+            "nom": "Jambon blanc",
+            "quantite": "4 tranches"
+          }
+        ]
+      },
+      {
+        "nom": "Crèmerie",
+        "icone": "🧀",
+        "articles": [
+          {
+            "id": "cr-1",
+            "nom": "Œufs",
+            "quantite": "12"
+          },
+          {
+            "id": "cr-2",
+            "nom": "Fromage blanc",
+            "quantite": "1 kg"
+          },
+          {
+            "id": "cr-3",
+            "nom": "Chèvre frais",
+            "quantite": "1"
+          },
+          {
+            "id": "cr-4",
+            "nom": "Gruyère râpé",
+            "quantite": "200 g"
+          }
+        ]
+      },
+      {
+        "nom": "Épicerie",
+        "icone": "🥫",
+        "articles": [
+          {
+            "id": "ep-1",
+            "nom": "Flocons d'avoine",
+            "quantite": "1 kg"
+          },
+          {
+            "id": "ep-2",
+            "nom": "Pois chiches",
+            "quantite": "2 boîtes"
+          },
+          {
+            "id": "ep-3",
+            "nom": "Lait de coco",
+            "quantite": "1"
+          },
+          {
+            "id": "ep-4",
+            "nom": "Pâtes complètes",
+            "quantite": "500 g"
+          },
+          {
+            "id": "ep-5",
+            "nom": "Lentilles vertes",
+            "quantite": "500 g"
+          }
+        ]
+      },
+      {
+        "nom": "Boulangerie",
+        "icone": "🥖",
+        "articles": [
+          {
+            "id": "bo-1",
+            "nom": "Pain de seigle",
+            "quantite": "1"
+          },
+          {
+            "id": "bo-2",
+            "nom": "Pâte à pizza",
+            "quantite": "1"
+          }
+        ]
+      },
+      {
+        "nom": "Maison & hygiène",
+        "icone": "🧴",
+        "articles": [
+          {
+            "id": "mh-1",
+            "nom": "Liquide vaisselle",
+            "quantite": "1"
+          },
+          {
+            "id": "mh-2",
+            "nom": "Papier toilette",
+            "quantite": "1 pack"
+          }
+        ]
+      }
+    ]
+  },
+  "frigo": {
+    "date_inventaire": "2026-11-28",
+    "articles": [
+      {
+        "nom": "Yaourts nature",
+        "quantite": "4",
+        "peremption": "2026-12-03"
+      },
+      {
+        "nom": "Lait demi-écrémé",
+        "quantite": "1 L",
+        "peremption": "2026-12-01"
+      },
+      {
+        "nom": "Carottes",
+        "quantite": "6",
+        "peremption": null
+      },
+      {
+        "nom": "Beurre",
+        "quantite": "½ plaquette",
+        "peremption": "2026-12-20"
+      },
+      {
+        "nom": "Restes de curry",
+        "quantite": "1 portion",
+        "peremption": "2026-11-29"
+      },
+      {
+        "nom": "Champignons de Paris",
+        "quantite": "250 g",
+        "peremption": "2026-11-30"
+      },
+      {
+        "nom": "Moutarde",
+        "quantite": "1 pot",
+        "peremption": null
+      }
+    ],
+    "notes": "Penser à finir le curry dimanche midi."
+  },
+  "mails": {
+    "dernier_tri": "2026-11-28T15:00:00+01:00",
+    "intervalle_heures": 5,
+    "stats": {
+      "analyses": 37,
+      "urgents": 1,
+      "importants": 3,
+      "info": 6,
+      "ignores": 27
+    },
+    "items": [
+      {
+        "id": "m-101",
+        "priorite": "urgent",
+        "expediteur": "Vie scolaire du lycée",
+        "objet": "Autorisation de sortie à signer",
+        "resume": "Document à retourner signé avant lundi 30/11 pour la sortie du 4 décembre.",
+        "action": "Signer et renvoyer",
+        "echeance": "2026-11-30",
+        "recu_le": "2026-11-28T11:42:00+01:00"
+      },
+      {
+        "id": "m-102",
+        "priorite": "important",
+        "expediteur": "Banque – Espace client",
+        "objet": "Nouveau relevé disponible",
+        "resume": "Relevé de novembre disponible. Un prélèvement inhabituel de 49,90 € est à vérifier.",
+        "action": "Vérifier le prélèvement",
+        "echeance": null,
+        "recu_le": "2026-11-28T09:15:00+01:00"
+      },
+      {
+        "id": "m-103",
+        "priorite": "important",
+        "expediteur": "Aéroclub",
+        "objet": "Planning des vols de découverte – décembre",
+        "resume": "Inscriptions ouvertes pour les créneaux du 12 et 19 décembre. Places limitées.",
+        "action": "Choisir un créneau",
+        "echeance": "2026-12-05",
+        "recu_le": "2026-11-27T18:03:00+01:00"
+      },
+      {
+        "id": "m-104",
+        "priorite": "important",
+        "expediteur": "Assurance habitation",
+        "objet": "Échéance annuelle",
+        "resume": "Renouvellement au 1er janvier, cotisation en hausse de 4 %.",
+        "action": "Comparer avant le 15/12",
+        "echeance": "2026-12-15",
+        "recu_le": "2026-11-27T10:20:00+01:00"
+      },
+      {
+        "id": "m-105",
+        "priorite": "info",
+        "expediteur": "Transporteur",
+        "objet": "Colis livré",
+        "resume": "Votre colis a été déposé en point relais.",
+        "action": null,
+        "echeance": null,
+        "recu_le": "2026-11-28T13:10:00+01:00"
+      }
+    ]
+  },
+  "veille_bia": {
+    "intitule": "Inscription BIA 2027 – Académie de Bordeaux",
+    "statut": "bientot",
+    "message": "Inscriptions pas encore ouvertes. Ouverture habituellement communiquée en décembre via l'établissement et le site de l'académie.",
+    "dernier_controle": "2026-11-28T08:00:00+01:00",
+    "prochain_controle": "2026-11-29T08:00:00+01:00",
+    "source_url": "https://www.ac-bordeaux.fr",
+    "dates_cles": [
+      {
+        "libelle": "Ouverture des inscriptions (estimée)",
+        "date": "2026-12-07",
+        "confirmee": false
+      },
+      {
+        "libelle": "Clôture des inscriptions (estimée)",
+        "date": "2027-02-12",
+        "confirmee": false
+      },
+      {
+        "libelle": "Épreuve écrite du BIA (estimée)",
+        "date": "2027-05-19",
+        "confirmee": false
+      }
+    ],
+    "historique": [
+      {
+        "date": "2026-11-28T08:00:00+01:00",
+        "statut": "bientot",
+        "note": "Aucune publication nouvelle."
+      },
+      {
+        "date": "2026-11-27T08:00:00+01:00",
+        "statut": "bientot",
+        "note": "Aucune publication nouvelle."
+      }
+    ]
+  },
+  "prix": {
+    "dernier_controle": "2026-11-28T14:00:00+01:00",
+    "produits": [
+      {
+        "id": "casque",
+        "nom": "Casque Sony WH-1000XM5",
+        "marchand": "Amazon",
+        "url": "https://www.amazon.fr/s?k=sony+wh-1000xm5",
+        "prix_actuel": 279.0,
+        "prix_cible": 280.0,
+        "devise": "EUR",
+        "historique": [
+          {
+            "date": "2026-11-01",
+            "prix": 349.0
+          },
+          {
+            "date": "2026-11-10",
+            "prix": 329.0
+          },
+          {
+            "date": "2026-11-20",
+            "prix": 319.0
+          },
+          {
+            "date": "2026-11-27",
+            "prix": 299.0
+          },
+          {
+            "date": "2026-11-28",
+            "prix": 279.0
+          }
+        ]
+      },
+      {
+        "id": "montre",
+        "nom": "Garmin Forerunner 265",
+        "marchand": "Fnac",
+        "url": "https://www.fnac.com/SearchResult/ResultList.aspx?Search=garmin+forerunner+265",
+        "prix_actuel": 329.99,
+        "prix_cible": 299.0,
+        "devise": "EUR",
+        "historique": [
+          {
+            "date": "2026-11-01",
+            "prix": 379.99
+          },
+          {
+            "date": "2026-11-15",
+            "prix": 349.99
+          },
+          {
+            "date": "2026-11-27",
+            "prix": 349.99
+          },
+          {
+            "date": "2026-11-28",
+            "prix": 329.99
+          }
+        ]
+      },
+      {
+        "id": "livre",
+        "nom": "Manuel BIA – édition 2027",
+        "marchand": "Cultura",
+        "url": "https://www.cultura.com/search/results?search_query=manuel+bia",
+        "prix_actuel": 32.0,
+        "prix_cible": 25.0,
+        "devise": "EUR",
+        "historique": [
+          {
+            "date": "2026-11-01",
+            "prix": 29.9
+          },
+          {
+            "date": "2026-11-15",
+            "prix": 32.0
+          },
+          {
+            "date": "2026-11-28",
+            "prix": 32.0
+          }
+        ]
+      },
+      {
+        "id": "airfryer",
+        "nom": "Airfryer Philips 3000",
+        "marchand": "Darty",
+        "url": "https://www.darty.com/nav/recherche?text=airfryer+philips",
+        "prix_actuel": 89.99,
+        "prix_cible": 79.0,
+        "devise": "EUR",
+        "historique": [
+          {
+            "date": "2026-11-01",
+            "prix": 99.99
+          },
+          {
+            "date": "2026-11-20",
+            "prix": 84.99
+          },
+          {
+            "date": "2026-11-28",
+            "prix": 89.99
+          }
+        ]
+      }
+    ]
+  }
+}
