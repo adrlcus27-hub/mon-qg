@@ -3,7 +3,7 @@
  * - donnees.json : « network-first » → toujours la version la plus fraîche, la copie en cache sert hors ligne.
  * Pensez à incrémenter VERSION quand vous modifiez index.html, styles.css ou app.js.
  */
-const VERSION = 'monqg-v2';
+const VERSION = 'monqg-v3';
 const COQUILLE = [
   './', 'index.html', 'styles.css', 'app.js', 'manifest.json',
   'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png',

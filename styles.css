@@ -595,3 +595,10 @@ dialog::backdrop { background: rgba(0, 0, 0, .3); }
 
 .toast { background: rgba(30, 30, 30, .88); color: #fff; border-radius: 14px; }
 .hors-ligne { border-radius: 12px; }
+
+/* État vide « en attente de synchronisation » */
+.attente { display: flex; gap: 12px; align-items: center; padding: 14px 4px; color: var(--muted); font-size: 15px; }
+.attente > span { font-size: 18px; opacity: .7; }
+.attente small { display: block; font-size: 13px; color: var(--muted); opacity: .85; margin-top: 2px; }
+.tone-idle .ico { background: var(--surface-3); filter: grayscale(1); }
+.tone-idle strong { color: var(--muted); font-weight: 500; }

@@ -25,11 +25,13 @@ const jourCourt = (s) => { const d = parse(s); return `${JOURS[d.getDay()]} ${d.
 const jourLong = (s) => { const d = parse(s); return `${JOURS[d.getDay()]} ${d.getDate()} ${MOIS_LONG[d.getMonth()]} ${d.getFullYear()}`; };
 const heure = (s) => { const d = new Date(s); return isNaN(d) ? '' : `${pad(d.getHours())}:${pad(d.getMinutes())}`; };
 const dateHeure = (s) => {
+  if (!s) return '—';
   const d = new Date(s); if (isNaN(d)) return '—';
   const j = iso(d) === aujourdhui() ? "aujourd'hui" : iso(d) === addDays(aujourdhui(), -1) ? 'hier' : jourCourt(iso(d));
   return `${j} à ${heure(s)}`;
 };
 const ilYa = (s) => {
+  if (!s) return '';
   const m = Math.round((Date.now() - new Date(s)) / 60000);
   if (isNaN(m)) return '';
   if (m < 1) return "à l'instant";
@@ -42,6 +44,10 @@ const maintenantLocal = () => { const d = new Date(); return `${iso(d)}T${pad(d.
 const uid = (p) => `${p}-${Date.now().toString(36)}${Math.random().toString(36).slice(2, 5)}`;
 // ?date=AAAA-MM-JJ permet de simuler un autre jour (pratique pour tester)
 const aujourdhui = () => new URLSearchParams(location.search).get('date') || iso(new Date());
+
+/** État vide discret pour une rubrique pas encore remplie par une tâche planifiée. */
+const ATTENTE_TXT = 'En attente de la prochaine synchronisation';
+const attente = (detail = '') => `<div class="attente"><span aria-hidden="true">⏳</span><div>${ATTENTE_TXT}${detail ? `<small>${esc(detail)}</small>` : ''}</div></div>`;
 
 const SVG_CHECK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
 
@@ -166,7 +172,7 @@ function baissesPrix() {
 }
 const BIA_LIB = { ouvert: 'Ouvert', ferme: 'Fermé', bientot: 'Bientôt', inconnu: 'Inconnu' };
 function prochaineDateBia() {
-  return (DATA.veille_bia?.dates_cles || []).filter((d) => d.date >= aujourdhui()).sort((a, b) => a.date.localeCompare(b.date))[0];
+  return (DATA.veille_bia?.dates_cles || []).filter((d) => d.date && d.date >= aujourdhui()).sort((a, b) => a.date.localeCompare(b.date))[0];
 }
 
 /* ====================================================================== */
@@ -179,32 +185,44 @@ function enteteJour() {
   return `<header class="page-head"><p class="eyebrow">${esc(jourLong(aujourdhui()))}</p><h1>${salut} 👋</h1></header>`;
 }
 
+/* Une rubrique est « remplie » dès qu'une tâche planifiée y a écrit quelque chose. */
+const rempli = {
+  mails: () => !!DATA.mails?.dernier_tri || (DATA.mails?.items || []).length > 0,
+  bia: () => !!DATA.veille_bia?.dernier_controle,
+  prix: () => !!DATA.prix?.dernier_controle || (DATA.prix?.produits || []).length > 0,
+  planning: () => Object.keys(DATA.planning?.jours || {}).length > 0,
+  menu: () => (DATA.repas?.menu || []).length > 0,
+  courses: () => !!DATA.courses?.genere_le || (DATA.courses?.rayons || []).some((r) => (r.articles || []).length),
+};
+
 function blocAlertes() {
-  const m = DATA.mails || {};
-  const urg = (m.items || []).filter((x) => x.priorite === 'urgent').length;
-  const imp = (m.items || []).filter((x) => x.priorite === 'important').length;
-  const b = DATA.veille_bia || {};
-  const st = b.statut || 'inconnu';
-  const nb = prochaineDateBia();
-  const baisses = baissesPrix();
-  const top = baisses[0];
-  return `<section class="alertes" aria-label="Alertes rapides">
-    <a class="alerte ${urg ? 'tone-danger' : imp ? 'tone-warn' : 'tone-ok'}" href="#veilles">
-      <span class="ico">✉️</span>
-      <div><strong>${urg || imp ? `${urg ? `${urg} urgent${urg > 1 ? 's' : ''}` : ''}${urg && imp ? ' · ' : ''}${imp ? `${imp} important${imp > 1 ? 's' : ''}` : ''}` : 'Boîte au calme'}</strong>
-      <span>Dernier tri ${m.dernier_tri ? esc(ilYa(m.dernier_tri)) : '—'}</span></div>
-    </a>
-    <a class="alerte ${st === 'ouvert' ? 'tone-ok' : st === 'bientot' ? 'tone-warn' : 'tone-info'}" href="#veilles">
-      <span class="ico">✈️</span>
-      <div><strong>BIA 2027 : ${BIA_LIB[st] || st}</strong>
-      <span>${nb ? `${esc(nb.libelle.replace(/\s*\(.*\)/, ''))} · ${esc(jourCourt(nb.date))}` : `Contrôle ${b.dernier_controle ? esc(ilYa(b.dernier_controle)) : '—'}`}</span></div>
-    </a>
-    <a class="alerte ${baisses.length ? 'tone-ok' : 'tone-info'}" href="#veilles">
-      <span class="ico">📉</span>
-      <div><strong>${baisses.length ? `${baisses.length} baisse${baisses.length > 1 ? 's' : ''} de prix` : 'Aucune baisse'}</strong>
-      <span>${top ? `${esc(top.nom)} : ${euros(top.prix_actuel, top.devise)}` : `${(DATA.prix?.produits || []).length} produits suivis`}</span></div>
-    </a>
-  </section>`;
+  const alerte = (tone, ico, titre, sous) => `<a class="alerte ${tone}" href="#veilles"><span class="ico">${ico}</span><div><strong>${titre}</strong><span>${sous}</span></div></a>`;
+  const enAttente = (ico, titre) => alerte('tone-idle', ico, titre, 'En attente de synchronisation');
+  let mail, bia, prix;
+
+  if (rempli.mails()) {
+    const m = DATA.mails;
+    const urg = (m.items || []).filter((x) => x.priorite === 'urgent').length;
+    const imp = (m.items || []).filter((x) => x.priorite === 'important').length;
+    const titre = urg || imp ? [urg && `${urg} urgent${urg > 1 ? 's' : ''}`, imp && `${imp} important${imp > 1 ? 's' : ''}`].filter(Boolean).join(' · ') : 'Rien d\'important';
+    mail = alerte(urg ? 'tone-danger' : imp ? 'tone-warn' : 'tone-ok', '✉️', titre, m.dernier_tri ? `Dernier tri ${esc(ilYa(m.dernier_tri))}` : 'Tri des mails');
+  } else mail = enAttente('✉️', 'Tri des mails');
+
+  if (rempli.bia()) {
+    const b = DATA.veille_bia, st = b.statut || 'inconnu', nb = prochaineDateBia();
+    bia = alerte(st === 'ouvert' ? 'tone-ok' : st === 'bientot' ? 'tone-warn' : st === 'ferme' ? 'tone-danger' : 'tone-info', '✈️',
+      `BIA 2027 : ${esc(BIA_LIB[st] || st)}`,
+      nb ? `${esc(String(nb.libelle || '').replace(/\s*\(.*\)/, ''))} · ${esc(jourCourt(nb.date))}` : `Contrôle ${esc(ilYa(b.dernier_controle))}`);
+  } else bia = enAttente('✈️', 'Veille BIA 2027');
+
+  if (rempli.prix()) {
+    const baisses = baissesPrix(), top = baisses[0], n = (DATA.prix.produits || []).length;
+    prix = alerte(baisses.length ? 'tone-ok' : 'tone-info', '📉',
+      baisses.length ? `${baisses.length} baisse${baisses.length > 1 ? 's' : ''} de prix` : 'Aucune baisse',
+      top ? `${esc(top.nom)} : ${euros(top.prix_actuel, top.devise)}` : `${n} produit${n > 1 ? 's' : ''} suivi${n > 1 ? 's' : ''}`);
+  } else prix = enAttente('📉', 'Surveillance de prix');
+
+  return `<section class="alertes" aria-label="Alertes rapides">${mail}${bia}${prix}</section>`;
 }
 
 function carteHabitude(h) {
@@ -258,9 +276,9 @@ function cartePlanningDuJour() {
   const reste = (j.priorites || []).filter((p) => !prioriteFaite(p)).length;
   return `<section class="card">
     <div class="card-head"><span class="emoji">🗓️</span><h2>Planning du jour</h2><span class="meta">${reste ? `${reste} tâche${reste > 1 ? 's' : ''} à faire` : ''}</span></div>
-    ${listeCreneaux(j.creneaux, aujourdhui())}
+    ${!rempli.planning() ? attente() : `${listeCreneaux(j.creneaux, aujourdhui())}
     <h3 class="subhead">Tâches prioritaires</h3>
-    ${listePriorites(j.priorites)}
+    ${listePriorites(j.priorites)}`}
   </section>`;
 }
 
@@ -272,7 +290,7 @@ function carteRepasDuJour() {
       <div class="meal"><span class="ico">🥣</span><div><small>Petit-déjeuner</small>${esc(r.petit_dejeuner || '—')}</div></div>
       <div class="meal"><span class="ico">🥗</span><div><small>Déjeuner</small>${esc(r.dejeuner || '—')}</div></div>
       <div class="meal"><span class="ico">🍲</span><div><small>Dîner</small>${esc(r.diner || '—')}</div></div>
-    </div>` : '<p class="empty">Pas de menu pour aujourd\'hui. Il sera généré dimanche.</p>'}
+    </div>` : rempli.menu() ? '<p class="empty">Pas de menu prévu pour aujourd\'hui.</p>' : attente('Le menu est généré le dimanche.')}
   </section>`;
 }
 
@@ -293,7 +311,7 @@ function vueRepas() {
   const nbCoches = tous.filter(coche).length;
   const f = frigo();
   const sem = DATA.repas?.semaine_du;
-  return `<header class="page-head"><p class="eyebrow">Repas &amp; courses</p><h1>Semaine ${sem ? `du ${esc(jourCourt(sem).replace(/^\S+ /, ''))}` : ''}</h1>
+  return `<header class="page-head"><p class="eyebrow">${sem ? 'Repas &amp; courses' : 'Menu, courses et frigo'}</p><h1>${sem ? `Semaine du ${esc(jourCourt(sem).replace(/^\S+ /, ''))}` : 'Repas &amp; courses'}</h1>
     ${DATA.repas?.genere_le ? `<p class="sub">Menu généré ${esc(dateHeure(DATA.repas.genere_le))}</p>` : ''}</header>
   <div class="grid">
     <section class="card">
@@ -301,17 +319,17 @@ function vueRepas() {
       ${menu.length ? `<div class="menu-week">${menu.map((m) => `<article class="mday ${m.date === aujourdhui() ? 'today' : ''}" ${m.date === aujourdhui() ? 'id="menu-auj"' : ''}>
         <h3>${esc(jourCourt(m.date))}</h3>
         <dl><dt>Petit-déj.</dt><dd>${esc(m.petit_dejeuner || '—')}</dd><dt>Déjeuner</dt><dd>${esc(m.dejeuner || '—')}</dd><dt>Dîner</dt><dd>${esc(m.diner || '—')}</dd></dl>
-      </article>`).join('')}</div>` : '<p class="empty">Aucun menu pour le moment.</p>'}
+      </article>`).join('')}</div>` : attente('Le menu de la semaine est généré le dimanche.')}
     </section>
 
     <div class="grid cols-2">
       <section class="card">
-        <div class="card-head"><span class="emoji">🛒</span><h2>Liste de courses</h2><span class="meta">${nbCoches}/${tous.length}</span></div>
-        <div class="bar" style="--c:var(--ok);margin-top:-4px"><span style="width:${tous.length ? Math.round((nbCoches / tous.length) * 100) : 0}%"></span></div>
+        <div class="card-head"><span class="emoji">🛒</span><h2>Liste de courses</h2><span class="meta">${tous.length ? `${nbCoches}/${tous.length}` : ''}</span></div>
+        ${tous.length ? `<div class="bar" style="--c:var(--ok);margin-top:-4px"><span style="width:${Math.round((nbCoches / tous.length) * 100)}%"></span></div>
         <div class="row" style="margin:10px 0 4px">
           <button class="btn sm" data-action="masquer-coches">${ETAT.masquer_coches ? 'Afficher les articles pris' : 'Masquer les articles pris'}</button>
           ${nbCoches ? '<button class="btn sm ghost" data-action="tout-decocher">Tout décocher</button>' : ''}
-        </div>
+        </div>` : ''}
         ${rs.length ? rs.map((r) => {
           const arts = r.articles.filter((a) => !(ETAT.masquer_coches && coche(a)));
           const n = r.articles.filter(coche).length;
@@ -321,7 +339,7 @@ function vueRepas() {
               <button class="ck ${coche(a) ? 'on' : ''}" data-action="course" data-id="${esc(a.id)}" aria-pressed="${coche(a)}"><span class="box">${SVG_CHECK}</span><span class="lbl">${esc(a.nom)}</span><span class="qte">${esc(a.quantite || '')}</span></button>
               ${a.ajout ? `<button class="del" data-action="suppr-course" data-id="${esc(a.id)}" aria-label="Retirer ${esc(a.nom)}">×</button>` : ''}
             </li>`).join('')}</ul></div>`;
-        }).join('') : '<p class="empty">La liste sera générée dimanche à partir du menu et du frigo.</p>'}
+        }).join('') : attente('La liste est générée le dimanche à partir du menu et du frigo.')}
         <form class="add-form" data-form="course">
           <input type="text" name="nom" placeholder="Ajouter un article" required aria-label="Article">
           <select name="rayon" aria-label="Rayon">${[...new Set([...rs.map((r) => r.nom), 'Divers'])].map((n) => `<option>${esc(n)}</option>`).join('')}</select>
@@ -331,14 +349,14 @@ function vueRepas() {
       </section>
 
       <section class="card">
-        <div class="card-head"><span class="emoji">🧊</span><h2>Inventaire frigo</h2><span class="meta">${f.date_inventaire ? `Samedi ${esc(jourCourt(f.date_inventaire).replace(/^\S+ /, ''))}` : ''}</span></div>
+        <div class="card-head"><span class="emoji">🧊</span><h2>Inventaire frigo</h2><span class="meta">${f.date_inventaire ? `Inventaire du ${esc(jourCourt(f.date_inventaire).replace(/^\S+ /, ''))}` : ''}</span></div>
         <p class="small muted" style="margin:-4px 0 8px">À remplir le samedi : la liste de courses du dimanche en tiendra compte.</p>
         ${(f.articles || []).length ? `<ul class="frigo-list">${f.articles.map((a, i) => {
           const urgent = a.peremption && a.peremption <= addDays(aujourdhui(), 2);
           return `<li><span class="n">${esc(a.nom)}</span><span class="q">${esc(a.quantite || '')}</span>
             ${a.peremption ? `<span class="tag ${urgent ? 'urgent' : ''}">${urgent ? 'À finir · ' : ''}${esc(jourCourt(a.peremption).replace(/^\S+ /, ''))}</span>` : ''}
             <button class="del" data-action="suppr-frigo" data-i="${i}" aria-label="Retirer ${esc(a.nom)}">×</button></li>`;
-        }).join('')}</ul>` : '<p class="empty">Frigo vide (ou pas encore inventorié).</p>'}
+        }).join('')}</ul>` : '<p class="empty">Aucun produit noté pour l\'instant.</p>'}
         <form class="add-form" data-form="frigo">
           <input type="text" name="nom" placeholder="Produit" required aria-label="Produit">
           <input type="text" name="quantite" placeholder="Qté" style="flex:0 1 90px" aria-label="Quantité">
@@ -385,14 +403,14 @@ function vuePlanning() {
   <div class="grid">
     <section class="card">
       <div class="card-head"><span class="emoji">🗓️</span><h2>Vue de la semaine</h2></div>
-      <div class="week">${jours.map((d) => {
+      ${!rempli.planning() ? attente('Le planning de la semaine est généré le dimanche.') : `<div class="week">${jours.map((d) => {
         const j = jourPlanning(d);
         const prios = j.priorites || [];
         return `<div class="wday ${d === a ? 'today' : ''}"><h3>${esc(jourCourt(d))}${d === a ? '<span class="tag info">Aujourd\'hui</span>' : ''}</h3>
           ${(j.creneaux || []).length ? `<ul class="slots">${[...j.creneaux].sort((x, y) => x.debut.localeCompare(y.debut)).map((c) => `<li class="cat-${esc(c.categorie || 'autre')}"><time>${esc(c.debut)}</time><span>${esc(c.titre)}</span></li>`).join('')}</ul>` : '<p class="empty" style="padding:0">Rien de prévu</p>'}
           ${prios.length ? `<div style="margin-top:8px">${listePriorites(prios)}</div>` : ''}
         </div>`;
-      }).join('')}</div>
+      }).join('')}</div>`}
     </section>
     <section class="card">
       <div class="card-head"><span class="emoji">📈</span><h2>Suivi des habitudes</h2>
@@ -446,8 +464,8 @@ function vueVeilles() {
   <div class="grid cols-2">
     <section class="card span-2">
       <div class="card-head"><span class="emoji">✉️</span><h2>Tri des mails</h2>
-        <span class="meta">Dernier tri ${m.dernier_tri ? esc(dateHeure(m.dernier_tri)) : '—'}${prochain ? `<br>Prochain vers ${heure(prochain)}` : ''}</span></div>
-      <div class="kpis">
+        ${m.dernier_tri ? `<span class="meta">Dernier tri ${esc(dateHeure(m.dernier_tri))}${prochain ? `<br>Prochain vers ${heure(prochain)}` : ''}</span>` : ''}</div>
+      ${!rempli.mails() ? attente(`Le tri des mails a lieu toutes les ${m.intervalle_heures || 5} h.`) : `<div class="kpis">
         <div class="kpi danger"><b>${st.urgents ?? items.filter((x) => x.priorite === 'urgent').length}</b><span>urgents</span></div>
         <div class="kpi warn"><b>${st.importants ?? items.filter((x) => x.priorite === 'important').length}</b><span>importants</span></div>
         <div class="kpi"><b>${st.info ?? '—'}</b><span>infos</span></div>
@@ -458,26 +476,26 @@ function vueVeilles() {
         <p><strong>${esc(x.objet)}</strong></p>
         ${x.resume ? `<p class="muted">${esc(x.resume)}</p>` : ''}
         ${x.action ? `<div class="act">→ ${esc(x.action)}${x.echeance ? ` · avant le ${esc(jourCourt(x.echeance))}` : ''}</div>` : ''}
-      </div>`).join('') : '<p class="empty">Rien d\'important à signaler.</p>'}
+      </div>`).join('') : '<p class="empty">Rien d\'important à signaler.</p>'}`}
     </section>
 
     <section class="card">
       <div class="card-head"><span class="emoji">✈️</span><h2>${esc(b.intitule || 'Veille BIA 2027')}</h2></div>
-      <div class="row"><span class="status ${esc(s)}">${esc(BIA_LIB[s] || s)}</span>
+      ${!rempli.bia() ? attente('La veille vérifie chaque jour l\'ouverture des inscriptions.') : `<div class="row"><span class="status ${esc(s)}">${esc(BIA_LIB[s] || s)}</span>
         <span class="small muted">Contrôlé ${b.dernier_controle ? esc(dateHeure(b.dernier_controle)) : '—'}</span></div>
       ${b.message ? `<p class="small" style="margin:12px 0 0">${esc(b.message)}</p>` : ''}
-      ${(b.dates_cles || []).length ? `<ul class="dates">${[...b.dates_cles].sort((x, y) => x.date.localeCompare(y.date)).map((d) => {
+      ${(b.dates_cles || []).filter((d) => d.date).length ? `<ul class="dates">${b.dates_cles.filter((d) => d.date).sort((x, y) => x.date.localeCompare(y.date)).map((d) => {
         const dt = parse(d.date);
         return `<li class="${d.date < aujourdhui() ? 'passe' : ''}"><div class="d"><b>${dt.getDate()}</b><span>${MOIS[dt.getMonth()]} ${String(dt.getFullYear()).slice(2)}</span></div>
           <div class="l">${esc(d.libelle)}</div><span class="tag ${d.confirmee ? 'ok' : ''}">${d.confirmee ? 'Confirmée' : 'Estimée'}</span></li>`;
       }).join('')}</ul>` : ''}
-      ${b.source_url ? `<p style="margin:12px 0 0"><a href="${esc(b.source_url)}" target="_blank" rel="noopener noreferrer">Site de l'académie ↗</a></p>` : ''}
+      ${b.source_url ? `<p style="margin:12px 0 0"><a href="${esc(b.source_url)}" target="_blank" rel="noopener noreferrer">Site de l'académie ↗</a></p>` : ''}`}
     </section>
 
     <section class="card">
       <div class="card-head"><span class="emoji">🏷️</span><h2>Surveillance de prix</h2>
         <span class="meta">${pr.dernier_controle ? `Contrôle ${esc(ilYa(pr.dernier_controle))}` : ''}</span></div>
-      ${(pr.produits || []).length ? `<div class="produits" style="grid-template-columns:1fr">${pr.produits.map(carteProduit).join('')}</div>` : '<p class="empty">Aucun produit suivi.</p>'}
+      ${(pr.produits || []).length ? `<div class="produits" style="grid-template-columns:1fr">${pr.produits.map(carteProduit).join('')}</div>` : rempli.prix() ? '<p class="empty">Aucun produit suivi.</p>' : attente('Les prix sont contrôlés une fois par jour.')}
     </section>
   </div>`;
 }

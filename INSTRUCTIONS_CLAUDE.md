@@ -15,6 +15,20 @@ Toute tâche planifiée qui met à jour l'app doit respecter les règles ci-dess
 6. Écriture **atomique** si possible : écrire dans `donnees.json.tmp`, valider (`python3 -m json.tool donnees.json.tmp`), puis renommer.
 7. Les champs marqués *(optionnel)* peuvent être absents ou `null` ; l'app gère leur absence.
 
+### Rubriques vides
+Au départ, toutes les rubriques sont vides (`null`, `[]` ou `{}`) : l'app affiche alors « En attente de la prochaine synchronisation » au lieu d'inventer du contenu. Une rubrique est considérée comme remplie dès que :
+
+| Rubrique | Condition |
+|---|---|
+| `mails` | `dernier_tri` renseigné (ou au moins un élément dans `items`) |
+| `veille_bia` | `dernier_controle` renseigné |
+| `prix` | `dernier_controle` renseigné (ou au moins un produit) |
+| `planning` | au moins un jour dans `jours` |
+| `repas` | au moins une entrée dans `menu` |
+| `courses` | `genere_le` renseigné (ou au moins un article) |
+
+Ne remplissez jamais une rubrique avec des valeurs inventées ou d'exemple : écrivez uniquement ce que la tâche a réellement constaté.
+
 ### Ce que l'app stocke elle-même (localStorage)
 L'utilisateur coche ses habitudes, priorités et courses, édite le frigo et ses habitudes **sur l'appareil**. Ces actions **ne sont pas écrites** dans `donnees.json` automatiquement. Elles y arrivent uniquement si l'utilisateur utilise **Export & sync → Exporter donnees.json** (fichier fusionné) et remplace le fichier. Conséquences :
 - Si un `donnees.json` exporté par l'app est présent (`meta.exporte_depuis == "app"`), **conservez** les champs `historique`, `coche`, `fait` et `frigo` qu'il contient.
