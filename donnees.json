@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-11-30T11:13:00+01:00",
+    "derniere_mise_a_jour": "2026-11-30T16:14:00+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -618,19 +618,30 @@
     "notes": "Pousses d'épinards à utiliser dimanche soir et dans le dahl. Kimchi : vérifier l'étiquette (crevettes fermentées = allergie crustacés). Lait d'avoine / crème soja ouverts : 3 à 5 jours au frigo."
   },
   "mails": {
-    "dernier_tri": "2026-11-30T11:13:00+01:00",
+    "dernier_tri": "2026-11-30T16:14:00+01:00",
     "intervalle_heures": 5,
     "stats": {
-      "analyses": 11,
+      "analyses": 8,
       "urgents": 0,
       "importants": 0,
-      "info": 2,
-      "ignores": 1,
-      "supprimes": 8,
-      "gardes_pub_a_verifier": 2,
+      "info": 3,
+      "ignores": 0,
+      "supprimes": 5,
+      "gardes_pub_a_verifier": 3,
       "mal_classes": 0
     },
     "items": [
+      {
+        "id": "m-1a22c3f30aa54b4f",
+        "priorite": "info",
+        "expediteur": "Léonie sur TikTok",
+        "objet": "Léonie a envoyé un message sur ton chat de groupe",
+        "resume": "Notification d'un message d'une vraie personne dans un chat de groupe TikTok. Gardé dans « pub à vérifier ».",
+        "action": "Répondre sur TikTok",
+        "echeance": null,
+        "recu_le": "2026-11-30T12:37:47+01:00",
+        "lien": "https://mail.google.com/mail/#all/thread-f:1883283042817362767"
+      },
       {
         "id": "m-1a228660006ba620",
         "priorite": "info",
