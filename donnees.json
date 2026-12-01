@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-01T01:14:00+01:00",
+    "derniere_mise_a_jour": "2026-12-01T05:56:07+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -102,9 +102,15 @@
             "categorie": "travail"
           },
           {
+            "debut": "12:30",
+            "fin": "12:50",
+            "titre": "💻 Réserver le RDV au CEMPN de Toulouse en ligne",
+            "categorie": "perso"
+          },
+          {
             "debut": "14:45",
             "fin": "16:15",
-            "titre": "BIA – Ch. II · p. 86–90 (orbites, fin du chapitre)",
+            "titre": "BIA – Ch. II · p. 47 + p. 84–90 (orbites, fin du chapitre)",
             "categorie": "etude"
           },
           {
@@ -214,6 +220,23 @@
             "debut": "18:00",
             "fin": "18:45",
             "titre": "BIA – Révision Ch. II · p. 68–75",
+            "categorie": "etude"
+          }
+        ],
+        "priorites": []
+      },
+      "2026-12-08": {
+        "creneaux": [
+          {
+            "debut": "07:50",
+            "fin": "17:10",
+            "titre": "Travail · Caroline Aigle, Mérignac",
+            "categorie": "travail"
+          },
+          {
+            "debut": "18:00",
+            "fin": "19:00",
+            "titre": "BIA – Révision Ch. II · p. 75–90",
             "categorie": "etude"
           }
         ],
