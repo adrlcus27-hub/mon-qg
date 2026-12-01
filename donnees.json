@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-01T11:13:27+01:00",
+    "derniere_mise_a_jour": "2026-12-01T16:14:45+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -641,19 +641,41 @@
     "notes": "Pousses d'épinards à utiliser dimanche soir et dans le dahl. Kimchi : vérifier l'étiquette (crevettes fermentées = allergie crustacés). Lait d'avoine / crème soja ouverts : 3 à 5 jours au frigo."
   },
   "mails": {
-    "dernier_tri": "2026-12-01T11:13:27+01:00",
+    "dernier_tri": "2026-12-01T16:14:45+01:00",
     "intervalle_heures": 5,
     "stats": {
-      "analyses": 4,
+      "analyses": 16,
       "urgents": 0,
       "importants": 0,
-      "info": 3,
-      "ignores": 1,
-      "supprimes": 1,
-      "gardes_pub_a_verifier": 3,
+      "info": 5,
+      "ignores": 9,
+      "supprimes": 9,
+      "gardes_pub_a_verifier": 5,
       "mal_classes": 0
     },
     "items": [
+      {
+        "id": "m-1a2321f66eedb924",
+        "priorite": "info",
+        "expediteur": "La Mutuelle Verte",
+        "objet": "Votre nouvelle messagerie est en ligne !",
+        "resume": "Annonce d'une nouvelle messagerie pour contacter la mutuelle. Gardé dans « pub à vérifier » (doute).",
+        "action": null,
+        "echeance": null,
+        "recu_le": "2026-12-01T16:00:44+01:00",
+        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1883386411477743908"
+      },
+      {
+        "id": "m-1a232101b083f5f2",
+        "priorite": "info",
+        "expediteur": "Collective (Colibee)",
+        "objet": "[Adrien x Colibee] Nouvelle opportunité",
+        "resume": "Alerte offre « Responsable d'Affaires (H/F) ». Gardé dans « pub à vérifier » (doute).",
+        "action": "Regarder l'offre si pertinent",
+        "echeance": null,
+        "recu_le": "2026-12-01T15:44:05+01:00",
+        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1883385360311121394"
+      },
       {
         "id": "m-1a23045f8fcf6924",
         "priorite": "info",
