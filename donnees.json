@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-01T21:13:47+01:00",
+    "derniere_mise_a_jour": "2026-12-02T01:13:48+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -641,16 +641,16 @@
     "notes": "Pousses d'épinards à utiliser dimanche soir et dans le dahl. Kimchi : vérifier l'étiquette (crevettes fermentées = allergie crustacés). Lait d'avoine / crème soja ouverts : 3 à 5 jours au frigo."
   },
   "mails": {
-    "dernier_tri": "2026-12-01T21:13:47+01:00",
+    "dernier_tri": "2026-12-02T01:13:48+01:00",
     "intervalle_heures": 5,
     "stats": {
-      "analyses": 2,
+      "analyses": 4,
       "urgents": 0,
       "importants": 0,
-      "info": 2,
+      "info": 3,
       "ignores": 0,
-      "supprimes": 0,
-      "gardes_pub_a_verifier": 2,
+      "supprimes": 1,
+      "gardes_pub_a_verifier": 3,
       "mal_classes": 0
     },
     "items": [
@@ -675,6 +675,17 @@
         "echeance": null,
         "recu_le": "2026-11-26T14:44:09+01:00",
         "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1882928606909968610"
+      },
+      {
+        "id": "m-1a12174244acf497",
+        "priorite": "info",
+        "expediteur": "Pablo Limo (limoseries.com)",
+        "objet": "il granello 1.2 is out :)",
+        "resume": "Ancienne annonce de mise à jour gratuite d'Il Granello (1.2). Gardé dans « pub à vérifier ».",
+        "action": null,
+        "echeance": null,
+        "recu_le": "2026-10-09T18:17:02+02:00",
+        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1878589567954384023"
       }
     ]
   },
