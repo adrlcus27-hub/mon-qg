@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-02T06:13:46+01:00",
+    "derniere_mise_a_jour": "2026-12-02T08:00:00+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -722,11 +722,16 @@
     "intitule": "Inscription BIA 2027 – Académie de Bordeaux",
     "statut": "bientot",
     "message": "Aucune annonce officielle pour l'inscription au BIA 2027 (académie de Bordeaux) ni de note de service au BO pour la session 2027 (la note 2026 était parue le 11 décembre 2025). Pour référence, en 2026 : inscriptions du 28 janvier au 11 mars, examen le 20 mai.",
-    "dernier_controle": "2026-12-01T07:56:22+01:00",
-    "prochain_controle": "2026-12-02T08:00:00+01:00",
+    "dernier_controle": "2026-12-02T08:00:00+01:00",
+    "prochain_controle": "2026-12-03T08:00:00+01:00",
     "source_url": "https://ent2d.ac-bordeaux.fr/disciplines/ciras/preparer-le-bia/sinscrire-a-lexamen-bia/",
     "dates_cles": [],
     "historique": [
+      {
+        "date": "2026-12-02T08:00:00+01:00",
+        "statut": "bientot",
+        "note": "Aucune publication nouvelle (recherche web CIRAS Bordeaux, BO : pas de note de service session 2027 ; site CIRAS non joignable directement)."
+      },
       {
         "date": "2026-12-01T07:56:22+01:00",
         "statut": "bientot",
