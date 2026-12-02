@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-02T11:13:15+01:00",
+    "derniere_mise_a_jour": "2026-12-02T16:15:00+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -670,29 +670,29 @@
     "notes": "Pousses d'épinards à utiliser dimanche soir et dans le dahl. Kimchi : vérifier l'étiquette (crevettes fermentées = allergie crustacés). Lait d'avoine / crème soja ouverts : 3 à 5 jours au frigo."
   },
   "mails": {
-    "dernier_tri": "2026-12-02T11:13:15+01:00",
+    "dernier_tri": "2026-12-02T16:15:00+01:00",
     "intervalle_heures": 5,
     "stats": {
-      "analyses": 9,
+      "analyses": 7,
       "urgents": 0,
-      "importants": 0,
-      "info": 4,
-      "ignores": 1,
-      "supprimes": 4,
+      "importants": 1,
+      "info": 3,
+      "ignores": 0,
+      "supprimes": 3,
       "gardes_pub_a_verifier": 4,
       "mal_classes": 0
     },
     "items": [
       {
-        "id": "m-1a23607417c7a04a",
-        "priorite": "info",
-        "expediteur": "TikTok (xela)",
-        "objet": "xela t'a envoyé un message",
-        "resume": "Notification de message d'une vraie personne sur TikTok. Gardé dans « pub à vérifier ».",
-        "action": "Répondre sur TikTok",
-        "echeance": null,
-        "recu_le": "2026-12-02T10:12:54+01:00",
-        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1883455120902430794"
+        "id": "m-1a2365c9c2171d45",
+        "priorite": "important",
+        "expediteur": "Cdiscount Avantages",
+        "objet": "Votre bon d'achat fait ses valises ⌛",
+        "resume": "Bon d'achat Cdiscount valable jusqu'à demain. Gardé dans « pub à vérifier ».",
+        "action": "Utiliser le bon avant expiration",
+        "echeance": "2026-12-03",
+        "recu_le": "2026-12-02T11:46:07+01:00",
+        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1883460986390125893"
       },
       {
         "id": "m-1a22dbca673b881a",
