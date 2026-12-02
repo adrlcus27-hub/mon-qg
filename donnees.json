@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-02T16:15:00+01:00",
+    "derniere_mise_a_jour": "2026-12-02T21:13:00+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -670,16 +670,16 @@
     "notes": "Pousses d'épinards à utiliser dimanche soir et dans le dahl. Kimchi : vérifier l'étiquette (crevettes fermentées = allergie crustacés). Lait d'avoine / crème soja ouverts : 3 à 5 jours au frigo."
   },
   "mails": {
-    "dernier_tri": "2026-12-02T16:15:00+01:00",
+    "dernier_tri": "2026-12-02T21:13:00+01:00",
     "intervalle_heures": 5,
     "stats": {
       "analyses": 7,
       "urgents": 0,
-      "importants": 1,
+      "importants": 2,
       "info": 3,
       "ignores": 0,
-      "supprimes": 3,
-      "gardes_pub_a_verifier": 4,
+      "supprimes": 5,
+      "gardes_pub_a_verifier": 5,
       "mal_classes": 0
     },
     "items": [
@@ -693,6 +693,17 @@
         "echeance": "2026-12-03",
         "recu_le": "2026-12-02T11:46:07+01:00",
         "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1883460986390125893"
+      },
+      {
+        "id": "m-1a237d90c36cd68f",
+        "priorite": "important",
+        "expediteur": "LinkedIn",
+        "objet": "Vous avez 1 invitation en attente",
+        "resume": "Une personne a pris contact avec vous sur LinkedIn. Gardé dans « pub à vérifier ».",
+        "action": "Consulter l'invitation",
+        "echeance": null,
+        "recu_le": "2026-12-02T18:41:40+01:00",
+        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1883487129878451855"
       },
       {
         "id": "m-1a22dbca673b881a",
