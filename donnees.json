@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-03T01:13:00+01:00",
+    "derniere_mise_a_jour": "2026-12-03T05:56:00+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -132,8 +132,20 @@
           },
           {
             "debut": "18:00",
-            "fin": "19:00",
+            "fin": "18:45",
             "titre": "BIA – Révision Ch. II · p. 47–55 (polaire, finesse)",
+            "categorie": "etude"
+          },
+          {
+            "debut": "18:45",
+            "fin": "19:45",
+            "titre": "AMF – Examen blanc (1/2)",
+            "categorie": "etude"
+          },
+          {
+            "debut": "19:45",
+            "fin": "20:45",
+            "titre": "AMF – Examen blanc (2/2)",
             "categorie": "etude"
           }
         ],
@@ -154,9 +166,21 @@
             "categorie": "travail"
           },
           {
-            "debut": "19:40",
-            "fin": "20:25",
+            "debut": "18:00",
+            "fin": "18:45",
             "titre": "BIA – Révision Ch. II · p. 55–61",
+            "categorie": "etude"
+          },
+          {
+            "debut": "18:45",
+            "fin": "19:45",
+            "titre": "AMF – Examen blanc (1/2)",
+            "categorie": "etude"
+          },
+          {
+            "debut": "19:45",
+            "fin": "20:45",
+            "titre": "AMF – Examen blanc (2/2)",
             "categorie": "etude"
           }
         ],
@@ -165,6 +189,12 @@
       "2026-12-05": {
         "creneaux": [
           {
+            "debut": "13:00",
+            "fin": "14:00",
+            "titre": "AMF – Examen blanc (1/2)",
+            "categorie": "etude"
+          },
+          {
             "debut": "14:15",
             "fin": "15:15",
             "titre": "BIA – Révision Ch. II · p. 61–68",
@@ -172,15 +202,15 @@
           },
           {
             "debut": "15:30",
-            "fin": "16:00",
-            "titre": "Couture",
-            "categorie": "perso"
+            "fin": "16:30",
+            "titre": "AMF – Examen blanc (2/2)",
+            "categorie": "etude"
           },
           {
-            "debut": "16:30",
-            "fin": "18:30",
-            "titre": "FL Studio",
-            "categorie": "perso"
+            "debut": "16:45",
+            "fin": "17:45",
+            "titre": "AMF – Correction de la semaine + modules faibles",
+            "categorie": "etude"
           }
         ],
         "priorites": []
@@ -188,16 +218,22 @@
       "2026-12-06": {
         "creneaux": [
           {
-            "debut": "17:00",
-            "fin": "17:30",
-            "titre": "Couture",
-            "categorie": "perso"
+            "debut": "15:00",
+            "fin": "16:00",
+            "titre": "AMF – Examen blanc (1/2)",
+            "categorie": "etude"
+          },
+          {
+            "debut": "16:15",
+            "fin": "17:15",
+            "titre": "AMF – Examen blanc (2/2)",
+            "categorie": "etude"
           },
           {
             "debut": "17:30",
-            "fin": "19:30",
-            "titre": "FL Studio",
-            "categorie": "perso"
+            "fin": "18:30",
+            "titre": "AMF – Correction + modules faibles",
+            "categorie": "etude"
           }
         ],
         "priorites": []
@@ -221,6 +257,18 @@
             "fin": "18:45",
             "titre": "BIA – Révision Ch. II · p. 68–75",
             "categorie": "etude"
+          },
+          {
+            "debut": "18:45",
+            "fin": "19:45",
+            "titre": "AMF – Examen blanc (1/2)",
+            "categorie": "etude"
+          },
+          {
+            "debut": "19:45",
+            "fin": "20:45",
+            "titre": "AMF – Examen blanc (2/2)",
+            "categorie": "etude"
           }
         ],
         "priorites": []
@@ -235,8 +283,20 @@
           },
           {
             "debut": "18:00",
-            "fin": "19:00",
+            "fin": "18:45",
             "titre": "BIA – Révision Ch. II · p. 75–90",
+            "categorie": "etude"
+          },
+          {
+            "debut": "18:45",
+            "fin": "19:45",
+            "titre": "AMF – Examen blanc (1/2)",
+            "categorie": "etude"
+          },
+          {
+            "debut": "19:45",
+            "fin": "20:45",
+            "titre": "AMF – Examen blanc (2/2)",
             "categorie": "etude"
           }
         ],
@@ -249,6 +309,12 @@
             "fin": "11:00",
             "titre": "Travail · Caroline Aigle, Mérignac",
             "categorie": "travail"
+          },
+          {
+            "debut": "12:00",
+            "fin": "13:00",
+            "titre": "AMF – Examen blanc (1/2)",
+            "categorie": "etude"
           },
           {
             "debut": "14:10",
@@ -264,9 +330,44 @@
           },
           {
             "debut": "17:15",
-            "fin": "17:45",
-            "titre": "Couture",
-            "categorie": "perso"
+            "fin": "18:15",
+            "titre": "AMF – Examen blanc (2/2)",
+            "categorie": "etude"
+          },
+          {
+            "debut": "18:30",
+            "fin": "19:15",
+            "titre": "AMF – Correction + modules faibles",
+            "categorie": "etude"
+          }
+        ],
+        "priorites": []
+      },
+      "2026-12-10": {
+        "creneaux": [
+          {
+            "debut": "07:50",
+            "fin": "17:10",
+            "titre": "Travail · Caroline Aigle, Mérignac",
+            "categorie": "travail"
+          },
+          {
+            "debut": "18:00",
+            "fin": "18:45",
+            "titre": "BIA – Correction QCM + points faibles Ch. II",
+            "categorie": "etude"
+          },
+          {
+            "debut": "18:45",
+            "fin": "19:45",
+            "titre": "AMF – Examen blanc (1/2)",
+            "categorie": "etude"
+          },
+          {
+            "debut": "19:45",
+            "fin": "20:45",
+            "titre": "AMF – Examen blanc (2/2)",
+            "categorie": "etude"
           }
         ],
         "priorites": []
