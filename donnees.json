@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-04T06:13:14+01:00",
+    "derniere_mise_a_jour": "2026-12-04T07:56:20+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -886,11 +886,21 @@
   "veille_bia": {
     "intitule": "Inscription BIA 2027 – Académie de Bordeaux",
     "statut": "bientot",
-    "message": "Nouveau : la note de service du BO n° 44 du 19 novembre 2026 fixe l'épreuve du BIA 2027 au mercredi 26 mai 2027 (14 h – 16 h 30, heure de Paris). Les dates d'inscription pour l'académie de Bordeaux ne sont pas encore publiées (en 2026 : du 28 janvier au 11 mars, via Cyclades).",
-    "dernier_controle": "2026-12-03T07:57:05+01:00",
-    "prochain_controle": "2026-12-04T08:00:00+01:00",
+    "message": "Dates publiées : la note de service du BO n° 44 du 19/11/2026 fixe les inscriptions au BIA 2027 (métropole, dont Bordeaux) du mercredi 27 janvier au jeudi 11 mars 2027 sur Cyclades, et l'épreuve au mercredi 26 mai 2027 (14 h – 16 h 30).",
+    "dernier_controle": "2026-12-04T07:56:20+01:00",
+    "prochain_controle": "2026-12-05T08:00:00+01:00",
     "source_url": "https://www.education.gouv.fr/bo/2026/Hebdo44/MENE2626554N",
     "dates_cles": [
+      {
+        "libelle": "Ouverture des inscriptions (Cyclades)",
+        "date": "2027-01-27",
+        "confirmee": true
+      },
+      {
+        "libelle": "Clôture des inscriptions et dépôt de la confirmation signée",
+        "date": "2027-03-11",
+        "confirmee": true
+      },
       {
         "libelle": "Épreuve écrite du BIA 2027 (14 h – 16 h 30)",
         "date": "2027-05-26",
@@ -898,6 +908,11 @@
       }
     ],
     "historique": [
+      {
+        "date": "2026-12-04T07:56:20+01:00",
+        "statut": "bientot",
+        "note": "Dates d'inscription publiées (BO n° 44 du 19/11/2026, confirmé par l'académie de Normandie) : du 27/01 au 11/03/2027 pour la métropole. Sites officiels non joignables directement, vérifié via recherche web."
+      },
       {
         "date": "2026-12-03T07:57:05+01:00",
         "statut": "bientot",
