@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-03T21:13:39+01:00",
+    "derniere_mise_a_jour": "2026-12-04T01:13:03+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -771,15 +771,15 @@
     "notes": "Pousses d'épinards à utiliser dimanche soir et dans le dahl. Kimchi : vérifier l'étiquette (crevettes fermentées = allergie crustacés). Lait d'avoine / crème soja ouverts : 3 à 5 jours au frigo."
   },
   "mails": {
-    "dernier_tri": "2026-12-03T21:13:39+01:00",
+    "dernier_tri": "2026-12-04T01:13:03+01:00",
     "intervalle_heures": 5,
     "stats": {
-      "analyses": 5,
+      "analyses": 7,
       "urgents": 0,
       "importants": 2,
       "info": 3,
-      "ignores": 4,
-      "supprimes": 4,
+      "ignores": 2,
+      "supprimes": 2,
       "gardes_pub_a_verifier": 5,
       "mal_classes": 0
     },
