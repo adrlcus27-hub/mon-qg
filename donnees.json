@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-05T07:55:59+01:00",
+    "derniere_mise_a_jour": "2026-12-05T11:13:15+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -853,40 +853,29 @@
     "notes": "Pousses d'épinards à utiliser dimanche soir et dans le dahl. Kimchi : vérifier l'étiquette (crevettes fermentées = allergie crustacés). Lait d'avoine / crème soja ouverts : 3 à 5 jours au frigo."
   },
   "mails": {
-    "dernier_tri": "2026-12-05T06:13:16+01:00",
+    "dernier_tri": "2026-12-05T11:13:15+01:00",
     "intervalle_heures": 5,
     "stats": {
       "analyses": 7,
       "urgents": 0,
       "importants": 2,
-      "info": 4,
-      "ignores": 1,
-      "supprimes": 1,
-      "gardes_pub_a_verifier": 6,
+      "info": 3,
+      "ignores": 2,
+      "supprimes": 2,
+      "gardes_pub_a_verifier": 4,
       "mal_classes": 0
     },
     "items": [
       {
-        "id": "m-1a2426efd7da60c2",
+        "id": "m-1a24554a284ff015",
         "priorite": "important",
-        "expediteur": "LinkedIn",
-        "objet": "Vous avez 1 invitation en attente",
-        "resume": "Une personne a pris contact avec toi sur LinkedIn. Gardé dans « pub à vérifier ».",
-        "action": "Regarder l'invitation sur LinkedIn",
+        "expediteur": "Votre CAF",
+        "objet": "Rappel : une information manque à votre dossier",
+        "resume": "La CAF attend toujours des informations complémentaires demandées le 20/10 pour étudier ton dossier.",
+        "action": "Compléter le dossier sur caf.fr",
         "echeance": null,
-        "recu_le": "2026-12-04T20:01:38+01:00",
-        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1883673355708162242"
-      },
-      {
-        "id": "m-1a24271cb75eccdf",
-        "priorite": "info",
-        "expediteur": "Uber Eats",
-        "objet": "Votre promotion de -25% expire bientôt !",
-        "resume": "Promotion Uber Eats de -25 % qui expire bientôt. Gardé dans « pub à vérifier ».",
-        "action": "Utiliser avant expiration si besoin",
-        "echeance": null,
-        "recu_le": "2026-12-04T20:04:43+01:00",
-        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1883673548436720863"
+        "recu_le": "2026-12-05T09:31:39+01:00",
+        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1883724321139978261"
       },
       {
         "id": "m-1a23af5ec38edbf5",
