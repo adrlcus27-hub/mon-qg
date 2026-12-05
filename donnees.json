@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-05T01:13:09+01:00",
+    "derniere_mise_a_jour": "2026-12-05T05:55:59+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -420,6 +420,35 @@
             "debut": "19:45",
             "fin": "20:45",
             "titre": "AMF – Examen blanc (2/2)",
+            "categorie": "etude"
+          }
+        ],
+        "priorites": []
+      },
+      "2026-12-12": {
+        "creneaux": [
+          {
+            "debut": "13:00",
+            "fin": "14:00",
+            "titre": "AMF – Examen blanc (1/2)",
+            "categorie": "etude"
+          },
+          {
+            "debut": "14:15",
+            "fin": "15:15",
+            "titre": "BIA – QCM chapitre II n°2",
+            "categorie": "etude"
+          },
+          {
+            "debut": "15:30",
+            "fin": "16:30",
+            "titre": "AMF – Examen blanc (2/2)",
+            "categorie": "etude"
+          },
+          {
+            "debut": "16:45",
+            "fin": "17:45",
+            "titre": "AMF – Correction de la semaine + modules faibles",
             "categorie": "etude"
           }
         ],
