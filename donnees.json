@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-06T01:12:58+01:00",
+    "derniere_mise_a_jour": "2026-12-06T05:56:09+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -230,6 +230,18 @@
       "2026-12-06": {
         "creneaux": [
           {
+            "debut": "13:30",
+            "fin": "13:40",
+            "titre": "📝 Refaire la démarche ANTS",
+            "categorie": "perso"
+          },
+          {
+            "debut": "13:45",
+            "fin": "14:45",
+            "titre": "💼 Finir le projet d'équipe",
+            "categorie": "travail"
+          },
+          {
             "debut": "15:00",
             "fin": "16:00",
             "titre": "AMF – Examen blanc (1/2)",
@@ -245,12 +257,6 @@
             "debut": "17:30",
             "fin": "18:30",
             "titre": "AMF – Correction + modules faibles",
-            "categorie": "etude"
-          },
-          {
-            "debut": "18:45",
-            "fin": "19:45",
-            "titre": "AMF – Examen blanc (2/2)",
             "categorie": "etude"
           }
         ],
@@ -273,7 +279,7 @@
           {
             "debut": "18:00",
             "fin": "18:45",
-            "titre": "BIA – Révision Ch. II · p. 68–75",
+            "titre": "BIA – Révision Ch. II · p. 55–61 (voilure, stabilité)",
             "categorie": "etude"
           },
           {
@@ -302,7 +308,7 @@
           {
             "debut": "18:00",
             "fin": "18:45",
-            "titre": "BIA – Révision Ch. II · p. 75–90",
+            "titre": "BIA – Révision Ch. II · p. 61–68 (écoulement, traînée induite)",
             "categorie": "etude"
           },
           {
@@ -343,7 +349,7 @@
           {
             "debut": "15:30",
             "fin": "17:00",
-            "titre": "BIA – QCM chapitre II",
+            "titre": "BIA – Révision Ch. II · p. 68–79 (vol stabilisé, aérostation)",
             "categorie": "etude"
           },
           {
@@ -372,7 +378,7 @@
           {
             "debut": "18:00",
             "fin": "18:45",
-            "titre": "BIA – Correction QCM + points faibles Ch. II",
+            "titre": "BIA – Révision Ch. II · p. 79–90 (vol spatial, orbites)",
             "categorie": "etude"
           },
           {
@@ -407,7 +413,7 @@
           {
             "debut": "18:00",
             "fin": "18:45",
-            "titre": "BIA – Fiche de synthèse Ch. II (formules)",
+            "titre": "BIA – QCM chapitre II",
             "categorie": "etude"
           },
           {
@@ -436,7 +442,7 @@
           {
             "debut": "14:15",
             "fin": "15:15",
-            "titre": "BIA – QCM chapitre II n°2",
+            "titre": "BIA – Correction QCM + fiche de synthèse Ch. II (formules)",
             "categorie": "etude"
           },
           {
@@ -449,6 +455,29 @@
             "debut": "16:45",
             "fin": "17:45",
             "titre": "AMF – Correction de la semaine + modules faibles",
+            "categorie": "etude"
+          }
+        ],
+        "priorites": []
+      },
+      "2026-12-13": {
+        "creneaux": [
+          {
+            "debut": "15:00",
+            "fin": "16:00",
+            "titre": "AMF – Examen blanc (1/2)",
+            "categorie": "etude"
+          },
+          {
+            "debut": "16:15",
+            "fin": "17:15",
+            "titre": "AMF – Examen blanc (2/2)",
+            "categorie": "etude"
+          },
+          {
+            "debut": "17:30",
+            "fin": "18:30",
+            "titre": "AMF – Correction + modules faibles",
             "categorie": "etude"
           }
         ],
