@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-07T01:13:09+01:00",
+    "derniere_mise_a_jour": "2026-12-07T05:56:06+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -40,228 +40,8 @@
     }
   ],
   "planning": {
-    "semaine_du": "2026-11-30",
+    "semaine_du": "2026-12-07",
     "jours": {
-      "2026-11-30": {
-        "creneaux": [
-          {
-            "debut": "07:50",
-            "fin": "17:10",
-            "titre": "Travail · Caroline Aigle, Mérignac",
-            "categorie": "travail"
-          },
-          {
-            "debut": "12:30",
-            "fin": "12:45",
-            "titre": "📞 Appeler le CEMPN de Toulouse · 05 61 71 06 71",
-            "categorie": "perso"
-          },
-          {
-            "debut": "18:00",
-            "fin": "18:45",
-            "titre": "AMF – Relecture légère des fiches d'erreurs (veille d'examen)",
-            "categorie": "etude"
-          },
-          {
-            "debut": "18:45",
-            "fin": "19:30",
-            "titre": "BIA – Ch. II · p. 47 (intro) + p. 84–86",
-            "categorie": "etude"
-          }
-        ],
-        "priorites": []
-      },
-      "2026-12-01": {
-        "creneaux": [
-          {
-            "debut": "00:00",
-            "titre": "🎯 EXAMEN AMF — Journée entière",
-            "categorie": "etude"
-          },
-          {
-            "debut": "05:00",
-            "fin": "06:00",
-            "titre": "Salle de sport",
-            "categorie": "sante"
-          },
-          {
-            "debut": "07:50",
-            "fin": "17:10",
-            "titre": "Travail · Caroline Aigle, Mérignac",
-            "categorie": "travail"
-          }
-        ],
-        "priorites": []
-      },
-      "2026-12-02": {
-        "creneaux": [
-          {
-            "debut": "07:50",
-            "fin": "11:00",
-            "titre": "Travail · Caroline Aigle, Mérignac",
-            "categorie": "travail"
-          },
-          {
-            "debut": "12:30",
-            "fin": "12:50",
-            "titre": "💻 Réserver le RDV au CEMPN de Toulouse en ligne",
-            "categorie": "perso"
-          },
-          {
-            "debut": "14:45",
-            "fin": "16:15",
-            "titre": "BIA – Ch. II · p. 47 + p. 84–90 (orbites, fin du chapitre)",
-            "categorie": "etude"
-          },
-          {
-            "debut": "17:00",
-            "fin": "17:30",
-            "titre": "Couture",
-            "categorie": "perso"
-          }
-        ],
-        "priorites": []
-      },
-      "2026-12-03": {
-        "creneaux": [
-          {
-            "debut": "07:50",
-            "fin": "17:10",
-            "titre": "Travail · Caroline Aigle, Mérignac",
-            "categorie": "travail"
-          },
-          {
-            "debut": "18:00",
-            "fin": "18:45",
-            "titre": "BIA – Révision Ch. II · p. 47–55 (polaire, finesse)",
-            "categorie": "etude"
-          },
-          {
-            "debut": "18:45",
-            "fin": "19:45",
-            "titre": "AMF – Examen blanc (1/2)",
-            "categorie": "etude"
-          },
-          {
-            "debut": "19:45",
-            "fin": "20:45",
-            "titre": "AMF – Examen blanc (2/2)",
-            "categorie": "etude"
-          }
-        ],
-        "priorites": []
-      },
-      "2026-12-04": {
-        "creneaux": [
-          {
-            "debut": "05:00",
-            "fin": "06:00",
-            "titre": "Salle de sport",
-            "categorie": "sante"
-          },
-          {
-            "debut": "07:50",
-            "fin": "17:10",
-            "titre": "Travail · Caroline Aigle, Mérignac",
-            "categorie": "travail"
-          },
-          {
-            "debut": "18:00",
-            "fin": "18:45",
-            "titre": "BIA – Révision Ch. II · p. 55–61",
-            "categorie": "etude"
-          },
-          {
-            "debut": "18:45",
-            "fin": "19:45",
-            "titre": "AMF – Examen blanc (1/2)",
-            "categorie": "etude"
-          },
-          {
-            "debut": "19:45",
-            "fin": "20:45",
-            "titre": "AMF – Examen blanc (2/2)",
-            "categorie": "etude"
-          }
-        ],
-        "priorites": []
-      },
-      "2026-12-05": {
-        "creneaux": [
-          {
-            "debut": "13:00",
-            "fin": "14:00",
-            "titre": "AMF – Examen blanc (1/2)",
-            "categorie": "etude"
-          },
-          {
-            "debut": "14:15",
-            "fin": "15:15",
-            "titre": "BIA – Révision Ch. II · p. 61–68",
-            "categorie": "etude"
-          },
-          {
-            "debut": "15:30",
-            "fin": "16:30",
-            "titre": "AMF – Examen blanc (2/2)",
-            "categorie": "etude"
-          },
-          {
-            "debut": "16:45",
-            "fin": "17:45",
-            "titre": "AMF – Correction de la semaine + modules faibles",
-            "categorie": "etude"
-          },
-          {
-            "debut": "18:00",
-            "fin": "18:45",
-            "titre": "BIA – Révision Ch. II · p. 47–55 (polaire, finesse)",
-            "categorie": "etude"
-          },
-          {
-            "debut": "19:00",
-            "fin": "20:00",
-            "titre": "AMF – Examen blanc (1/2)",
-            "categorie": "etude"
-          }
-        ],
-        "priorites": []
-      },
-      "2026-12-06": {
-        "creneaux": [
-          {
-            "debut": "13:30",
-            "fin": "13:40",
-            "titre": "📝 Refaire la démarche ANTS",
-            "categorie": "perso"
-          },
-          {
-            "debut": "13:45",
-            "fin": "14:45",
-            "titre": "💼 Finir le projet d'équipe",
-            "categorie": "travail"
-          },
-          {
-            "debut": "15:00",
-            "fin": "16:00",
-            "titre": "AMF – Examen blanc (1/2)",
-            "categorie": "etude"
-          },
-          {
-            "debut": "16:15",
-            "fin": "17:15",
-            "titre": "AMF – Examen blanc (2/2)",
-            "categorie": "etude"
-          },
-          {
-            "debut": "17:30",
-            "fin": "18:30",
-            "titre": "AMF – Correction + modules faibles",
-            "categorie": "etude"
-          }
-        ],
-        "priorites": []
-      },
       "2026-12-07": {
         "creneaux": [
           {
@@ -478,6 +258,35 @@
             "debut": "17:30",
             "fin": "18:30",
             "titre": "AMF – Correction + modules faibles",
+            "categorie": "etude"
+          }
+        ],
+        "priorites": []
+      },
+      "2026-12-14": {
+        "creneaux": [
+          {
+            "debut": "05:00",
+            "fin": "06:00",
+            "titre": "Salle de sport",
+            "categorie": "sante"
+          },
+          {
+            "debut": "18:00",
+            "fin": "18:45",
+            "titre": "BIA – Ch. III · p. 91–92",
+            "categorie": "etude"
+          },
+          {
+            "debut": "18:45",
+            "fin": "19:45",
+            "titre": "AMF – Examen blanc (1/2)",
+            "categorie": "etude"
+          },
+          {
+            "debut": "19:45",
+            "fin": "20:45",
+            "titre": "AMF – Examen blanc (2/2)",
             "categorie": "etude"
           }
         ],
