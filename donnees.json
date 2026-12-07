@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-07T16:15:00+01:00",
+    "derniere_mise_a_jour": "2026-12-07T20:30:00+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -620,19 +620,41 @@
     "notes": "Fromage râpé et beurre : à utiliser seulement s'ils sont bien sans lactose. Aucun produit frais entamé à écouler cette semaine."
   },
   "mails": {
-    "dernier_tri": "2026-12-07T16:15:00+01:00",
+    "dernier_tri": "2026-12-07T20:30:00+01:00",
     "intervalle_heures": 5,
     "stats": {
-      "analyses": 6,
+      "analyses": 7,
       "urgents": 0,
-      "importants": 3,
+      "importants": 5,
       "info": 3,
-      "ignores": 0,
-      "supprimes": 1,
-      "gardes_pub_a_verifier": 4,
+      "ignores": 1,
+      "supprimes": 4,
+      "gardes_pub_a_verifier": 6,
       "mal_classes": 0
     },
     "items": [
+      {
+        "id": "m-1a251e1a42507366",
+        "priorite": "important",
+        "expediteur": "LinkedIn",
+        "objet": "Vous avez 1 invitation en attente",
+        "resume": "Une personne t'a envoyé une invitation sur LinkedIn. Gardé dans « pub à vérifier ».",
+        "action": "Regarder l'invitation sur LinkedIn",
+        "echeance": null,
+        "recu_le": "2026-12-07T20:01:11+01:00",
+        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1883945117254972262"
+      },
+      {
+        "id": "m-1a2519834b21a84f",
+        "priorite": "important",
+        "expediteur": "Collective",
+        "objet": "[Adrien x Lynk House] Nouvelle opportunité",
+        "resume": "Nouvelle offre (responsable développement commercial) proposée via Collective. Gardé dans « pub à vérifier ».",
+        "action": "Regarder l'offre si elle t'intéresse",
+        "echeance": null,
+        "recu_le": "2026-12-07T18:40:57+01:00",
+        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1883940070816327759"
+      },
       {
         "id": "m-1a250d1e722e5706",
         "priorite": "important",
