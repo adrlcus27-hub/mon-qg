@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-07T05:56:06+01:00",
+    "derniere_mise_a_jour": "2026-12-07T06:13:11+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -620,16 +620,16 @@
     "notes": "Fromage râpé et beurre : à utiliser seulement s'ils sont bien sans lactose. Aucun produit frais entamé à écouler cette semaine."
   },
   "mails": {
-    "dernier_tri": "2026-12-07T01:13:09+01:00",
+    "dernier_tri": "2026-12-07T06:13:11+01:00",
     "intervalle_heures": 5,
     "stats": {
-      "analyses": 9,
+      "analyses": 4,
       "urgents": 0,
-      "importants": 5,
+      "importants": 2,
       "info": 3,
-      "ignores": 2,
-      "supprimes": 2,
-      "gardes_pub_a_verifier": 7,
+      "ignores": 0,
+      "supprimes": 0,
+      "gardes_pub_a_verifier": 4,
       "mal_classes": 0
     },
     "items": [
@@ -643,39 +643,6 @@
         "echeance": null,
         "recu_le": "2026-12-05T09:31:39+01:00",
         "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1883724321139978261"
-      },
-      {
-        "id": "m-1a24ca96f2cbc973",
-        "priorite": "important",
-        "expediteur": "LinkedIn",
-        "objet": "Vous avez 1 invitation en attente",
-        "resume": "Une nouvelle personne a pris contact avec toi sur LinkedIn. Gardé dans « pub à vérifier ».",
-        "action": "Regarder l'invitation sur LinkedIn",
-        "echeance": null,
-        "recu_le": "2026-12-06T19:41:41+01:00",
-        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1883853293815056755"
-      },
-      {
-        "id": "m-1a247883ac458b9f",
-        "priorite": "important",
-        "expediteur": "LinkedIn",
-        "objet": "Vous avez 1 invitation en attente",
-        "resume": "Une personne a pris contact avec toi sur LinkedIn. Gardé dans « pub à vérifier ».",
-        "action": "Regarder l'invitation sur LinkedIn",
-        "echeance": null,
-        "recu_le": "2026-12-05T19:47:19+01:00",
-        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1883763051073997727"
-      },
-      {
-        "id": "m-1a2476691e6fbd52",
-        "priorite": "important",
-        "expediteur": "Collective",
-        "objet": "[Adrien x Mateerz] Nouvelle opportunité",
-        "resume": "Nouvelle offre (Business Associate / B2B Business Developer) proposée via Collective. Gardé dans « pub à vérifier ».",
-        "action": "Regarder l'offre si elle t'intéresse",
-        "echeance": null,
-        "recu_le": "2026-12-05T19:10:33+01:00",
-        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1883760738001993042"
       },
       {
         "id": "m-1a23af5ec38edbf5",
