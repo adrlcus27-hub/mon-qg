@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-08T16:12:57+01:00",
+    "derniere_mise_a_jour": "2026-12-08T21:13:00+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -608,19 +608,30 @@
     "notes": "Fromage râpé et beurre : à utiliser seulement s'ils sont bien sans lactose. Aucun produit frais entamé à écouler cette semaine."
   },
   "mails": {
-    "dernier_tri": "2026-12-08T16:12:57+01:00",
+    "dernier_tri": "2026-12-08T21:13:00+01:00",
     "intervalle_heures": 5,
     "stats": {
-      "analyses": 4,
+      "analyses": 10,
       "urgents": 0,
-      "importants": 4,
+      "importants": 5,
       "info": 3,
-      "ignores": 0,
-      "supprimes": 0,
-      "gardes_pub_a_verifier": 4,
+      "ignores": 2,
+      "supprimes": 7,
+      "gardes_pub_a_verifier": 5,
       "mal_classes": 0
     },
     "items": [
+      {
+        "id": "m-1a25715b1efec6dc",
+        "priorite": "important",
+        "expediteur": "LinkedIn",
+        "objet": "Vous avez 1 invitation en attente",
+        "resume": "Une personne a pris contact avec toi sur LinkedIn. Gardé dans « pub à vérifier ».",
+        "action": "Voir l'invitation sur LinkedIn",
+        "echeance": null,
+        "recu_le": "2026-12-08T20:16:08+01:00",
+        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884036655300396764"
+      },
       {
         "id": "m-1a254ac1aec25db4",
         "priorite": "important",
