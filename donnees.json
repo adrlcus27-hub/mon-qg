@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-08T01:13:00+01:00",
+    "derniere_mise_a_jour": "2026-12-08T05:56:06+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -42,41 +42,6 @@
   "planning": {
     "semaine_du": "2026-12-07",
     "jours": {
-      "2026-12-07": {
-        "creneaux": [
-          {
-            "debut": "05:00",
-            "fin": "06:00",
-            "titre": "Salle de sport",
-            "categorie": "sante"
-          },
-          {
-            "debut": "07:50",
-            "fin": "17:10",
-            "titre": "Travail · Caroline Aigle, Mérignac",
-            "categorie": "travail"
-          },
-          {
-            "debut": "18:00",
-            "fin": "18:45",
-            "titre": "BIA – Révision Ch. II · p. 55–61 (voilure, stabilité)",
-            "categorie": "etude"
-          },
-          {
-            "debut": "18:45",
-            "fin": "19:45",
-            "titre": "AMF – Examen blanc (1/2)",
-            "categorie": "etude"
-          },
-          {
-            "debut": "19:45",
-            "fin": "20:45",
-            "titre": "AMF – Examen blanc (2/2)",
-            "categorie": "etude"
-          }
-        ],
-        "priorites": []
-      },
       "2026-12-08": {
         "creneaux": [
           {
@@ -275,6 +240,29 @@
             "debut": "18:00",
             "fin": "18:45",
             "titre": "BIA – Ch. III · p. 91–92",
+            "categorie": "etude"
+          },
+          {
+            "debut": "18:45",
+            "fin": "19:45",
+            "titre": "AMF – Examen blanc (1/2)",
+            "categorie": "etude"
+          },
+          {
+            "debut": "19:45",
+            "fin": "20:45",
+            "titre": "AMF – Examen blanc (2/2)",
+            "categorie": "etude"
+          }
+        ],
+        "priorites": []
+      },
+      "2026-12-15": {
+        "creneaux": [
+          {
+            "debut": "18:00",
+            "fin": "18:45",
+            "titre": "BIA – Ch. III · p. 93–94",
             "categorie": "etude"
           },
           {
