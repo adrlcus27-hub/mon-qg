@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-08T07:55:52+01:00",
+    "derniere_mise_a_jour": "2026-12-08T11:12:59+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -608,19 +608,30 @@
     "notes": "Fromage râpé et beurre : à utiliser seulement s'ils sont bien sans lactose. Aucun produit frais entamé à écouler cette semaine."
   },
   "mails": {
-    "dernier_tri": "2026-12-08T06:13:03+01:00",
+    "dernier_tri": "2026-12-08T11:12:59+01:00",
     "intervalle_heures": 5,
     "stats": {
-      "analyses": 7,
+      "analyses": 2,
       "urgents": 0,
-      "importants": 5,
+      "importants": 6,
       "info": 3,
-      "ignores": 1,
+      "ignores": 0,
       "supprimes": 1,
       "gardes_pub_a_verifier": 6,
       "mal_classes": 0
     },
     "items": [
+      {
+        "id": "m-1a254ac1aec25db4",
+        "priorite": "important",
+        "expediteur": "Votre Assurance Maladie",
+        "objet": "Réponse à votre demande du 04/12/2026",
+        "resume": "Nouvelle réponse de ta caisse d'Assurance Maladie disponible dans la messagerie ameli.",
+        "action": "Lire la réponse sur ameli.fr",
+        "echeance": null,
+        "recu_le": "2026-12-08T07:36:12+01:00",
+        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1883994214845537716"
+      },
       {
         "id": "m-1a251e1a42507366",
         "priorite": "important",
