@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-10T05:55:57+01:00",
+    "derniere_mise_a_jour": "2026-12-10T06:13:18+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -565,19 +565,30 @@
     "notes": "Fromage râpé et beurre : à utiliser seulement s'ils sont bien sans lactose. Aucun produit frais entamé à écouler cette semaine."
   },
   "mails": {
-    "dernier_tri": "2026-12-10T01:13:00+01:00",
+    "dernier_tri": "2026-12-10T06:13:18+01:00",
     "intervalle_heures": 5,
     "stats": {
-      "analyses": 3,
+      "analyses": 10,
       "urgents": 0,
-      "importants": 6,
+      "importants": 7,
       "info": 3,
-      "ignores": 2,
-      "supprimes": 2,
-      "gardes_pub_a_verifier": 6,
+      "ignores": 3,
+      "supprimes": 3,
+      "gardes_pub_a_verifier": 7,
       "mal_classes": 0
     },
     "items": [
+      {
+        "id": "m-1a25d6bd70014819",
+        "priorite": "important",
+        "expediteur": "Image-Line (FL Studio)",
+        "objet": "Important security fix in FL Studio 2026.2 - Please update!",
+        "resume": "Correctif de sécurité gratuit : les versions jusqu'à 2026.1 ont une faille, mise à jour vers 2026.2 recommandée. Gardé dans « pub à vérifier ».",
+        "action": "Mettre à jour FL Studio",
+        "echeance": null,
+        "recu_le": "2026-12-10T01:47:57+01:00",
+        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884148128240715801"
+      },
       {
         "id": "m-1a25c2d1d3c35a50",
         "priorite": "important",
