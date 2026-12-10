@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-10T16:13:15+01:00",
+    "derniere_mise_a_jour": "2026-12-10T20:15:00+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -565,19 +565,41 @@
     "notes": "Fromage râpé et beurre : à utiliser seulement s'ils sont bien sans lactose. Aucun produit frais entamé à écouler cette semaine."
   },
   "mails": {
-    "dernier_tri": "2026-12-10T16:13:15+01:00",
+    "dernier_tri": "2026-12-10T20:15:00+01:00",
     "intervalle_heures": 5,
     "stats": {
       "analyses": 7,
       "urgents": 0,
-      "importants": 7,
-      "info": 3,
-      "ignores": 1,
-      "supprimes": 6,
-      "gardes_pub_a_verifier": 7,
+      "importants": 9,
+      "info": 1,
+      "ignores": 2,
+      "supprimes": 3,
+      "gardes_pub_a_verifier": 9,
       "mal_classes": 0
     },
     "items": [
+      {
+        "id": "m-1a26152963815bcc",
+        "priorite": "important",
+        "expediteur": "LinkedIn",
+        "objet": "Vous avez 1 invitation en attente",
+        "resume": "Nouvelle invitation : une personne a pris contact avec toi sur LinkedIn. Gardé dans « pub à vérifier ».",
+        "action": "Voir l'invitation sur LinkedIn",
+        "echeance": null,
+        "recu_le": "2026-12-10T19:58:52+01:00",
+        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884216761608395724"
+      },
+      {
+        "id": "m-1a260c1a07f5de85",
+        "priorite": "important",
+        "expediteur": "Collective",
+        "objet": "[Adrien x Comeetli] Nouvelle opportunité",
+        "resume": "Nouvelle offre (responsable du développement commercial) proposée via Collective. Gardé dans « pub à vérifier ».",
+        "action": "Regarder l'offre si elle t'intéresse",
+        "echeance": null,
+        "recu_le": "2026-12-10T17:20:30+01:00",
+        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884206800043368069"
+      },
       {
         "id": "m-1a25d6bd70014819",
         "priorite": "important",
@@ -665,28 +687,6 @@
         "echeance": null,
         "recu_le": "2026-11-30T19:34:27+01:00",
         "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1883309256556120090"
-      },
-      {
-        "id": "m-1a218197804a30e2",
-        "priorite": "info",
-        "expediteur": "L'Identité Numérique La Poste",
-        "objet": "Application Android : disponible sur les versions 13 et plus",
-        "resume": "L'application ne fonctionnera plus que sur Android 13 ou plus récent. Gardé dans « pub à vérifier ».",
-        "action": "Vérifier la version d'Android",
-        "echeance": null,
-        "recu_le": "2026-11-26T14:44:09+01:00",
-        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1882928606909968610"
-      },
-      {
-        "id": "m-1a12174244acf497",
-        "priorite": "info",
-        "expediteur": "Pablo Limo (limoseries.com)",
-        "objet": "il granello 1.2 is out :)",
-        "resume": "Ancienne annonce de mise à jour gratuite d'Il Granello (1.2). Gardé dans « pub à vérifier ».",
-        "action": null,
-        "echeance": null,
-        "recu_le": "2026-10-09T18:17:02+02:00",
-        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1878589567954384023"
       }
     ]
   },
