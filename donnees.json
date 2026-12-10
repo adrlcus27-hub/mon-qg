@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-10T01:13:00+01:00",
+    "derniere_mise_a_jour": "2026-12-10T05:55:57+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -42,29 +42,6 @@
   "planning": {
     "semaine_du": "2026-12-07",
     "jours": {
-      "2026-12-09": {
-        "creneaux": [
-          {
-            "debut": "07:50",
-            "fin": "11:00",
-            "titre": "Travail · Caroline Aigle, Mérignac",
-            "categorie": "travail"
-          },
-          {
-            "debut": "14:10",
-            "fin": "14:40",
-            "titre": "Mairie – Rendez-vous carte d'identité",
-            "categorie": "perso"
-          },
-          {
-            "debut": "15:30",
-            "fin": "17:00",
-            "titre": "BIA – Révision Ch. II · p. 68–79 (vol stabilisé, aérostation)",
-            "categorie": "etude"
-          }
-        ],
-        "priorites": []
-      },
       "2026-12-10": {
         "creneaux": [
           {
@@ -76,7 +53,7 @@
           {
             "debut": "18:00",
             "fin": "18:45",
-            "titre": "BIA – Révision Ch. II · p. 79–90 (vol spatial, orbites)",
+            "titre": "BIA – Révision Ch. II · p. 70–79 (vol stabilisé, aérostation)",
             "categorie": "etude"
           },
           {
@@ -111,7 +88,7 @@
           {
             "debut": "18:00",
             "fin": "18:45",
-            "titre": "BIA – QCM chapitre II",
+            "titre": "BIA – Révision Ch. II · p. 79–90 (vol spatial, orbites)",
             "categorie": "etude"
           },
           {
@@ -140,7 +117,7 @@
           {
             "debut": "14:15",
             "fin": "15:15",
-            "titre": "BIA – Correction QCM + fiche de synthèse Ch. II (formules)",
+            "titre": "BIA – QCM chapitre II + correction",
             "categorie": "etude"
           },
           {
@@ -244,6 +221,17 @@
             "debut": "14:45",
             "fin": "16:15",
             "titre": "BIA – Ch. III · p. 95–97",
+            "categorie": "etude"
+          }
+        ],
+        "priorites": []
+      },
+      "2026-12-17": {
+        "creneaux": [
+          {
+            "debut": "18:00",
+            "fin": "19:00",
+            "titre": "BIA – Ch. III · p. 98–100",
             "categorie": "etude"
           }
         ],
