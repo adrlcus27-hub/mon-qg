@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-10T11:13:02+01:00",
+    "derniere_mise_a_jour": "2026-12-10T16:13:15+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -565,15 +565,15 @@
     "notes": "Fromage râpé et beurre : à utiliser seulement s'ils sont bien sans lactose. Aucun produit frais entamé à écouler cette semaine."
   },
   "mails": {
-    "dernier_tri": "2026-12-10T11:13:02+01:00",
+    "dernier_tri": "2026-12-10T16:13:15+01:00",
     "intervalle_heures": 5,
     "stats": {
-      "analyses": 11,
+      "analyses": 7,
       "urgents": 0,
       "importants": 7,
       "info": 3,
-      "ignores": 4,
-      "supprimes": 4,
+      "ignores": 1,
+      "supprimes": 6,
       "gardes_pub_a_verifier": 7,
       "mal_classes": 0
     },
