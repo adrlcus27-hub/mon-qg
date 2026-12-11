@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-11T16:13:00+01:00",
+    "derniere_mise_a_jour": "2026-12-11T21:13:00+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -559,19 +559,52 @@
     "notes": "Fromage râpé et beurre : à utiliser seulement s'ils sont bien sans lactose. Aucun produit frais entamé à écouler cette semaine."
   },
   "mails": {
-    "dernier_tri": "2026-12-11T16:13:00+01:00",
+    "dernier_tri": "2026-12-11T21:13:00+01:00",
     "intervalle_heures": 5,
     "stats": {
-      "analyses": 2,
-      "urgents": 0,
-      "importants": 9,
+      "analyses": 11,
+      "urgents": 1,
+      "importants": 8,
       "info": 1,
-      "ignores": 2,
-      "supprimes": 2,
-      "gardes_pub_a_verifier": 5,
-      "mal_classes": 0
+      "ignores": 8,
+      "supprimes": 8,
+      "gardes_pub_a_verifier": 7,
+      "mal_classes": 1
     },
     "items": [
+      {
+        "id": "m-1a26677d2838987e",
+        "priorite": "urgent",
+        "expediteur": "iCloud (Apple)",
+        "objet": "Votre espace de stockage iCloud est saturé",
+        "resume": "Forfait iCloud dépassé : documents, contacts et données des appareils ne sont plus sauvegardés. Classé dans « apple ».",
+        "action": "Libérer de l'espace ou changer de forfait iCloud",
+        "echeance": null,
+        "recu_le": "2026-12-11T19:57:38+01:00",
+        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884307281344501886"
+      },
+      {
+        "id": "m-1a266726949260db",
+        "priorite": "important",
+        "expediteur": "LinkedIn",
+        "objet": "Vous avez 1 invitation en attente",
+        "resume": "Nouvelle invitation : une personne a pris contact avec toi sur LinkedIn. Gardé dans « pub à vérifier ».",
+        "action": "Voir l'invitation sur LinkedIn",
+        "echeance": null,
+        "recu_le": "2026-12-11T19:51:43+01:00",
+        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884306909500170459"
+      },
+      {
+        "id": "m-1a26663ccb616dc2",
+        "priorite": "info",
+        "expediteur": "Lyft",
+        "objet": "Nous mettons à jour nos conditions d'utilisation",
+        "resume": "Mise à jour des CGU et de la politique de confidentialité Lyft. Gardé dans « pub à vérifier ».",
+        "action": null,
+        "echeance": null,
+        "recu_le": "2026-12-11T19:35:45+01:00",
+        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884305905397362114"
+      },
       {
         "id": "m-1a26152963815bcc",
         "priorite": "important",
@@ -648,39 +681,6 @@
         "echeance": null,
         "recu_le": "2026-12-07T13:42:31+01:00",
         "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1883926443540240134"
-      },
-      {
-        "id": "m-1a24554a284ff015",
-        "priorite": "important",
-        "expediteur": "Votre CAF",
-        "objet": "Rappel : une information manque à votre dossier",
-        "resume": "La CAF attend toujours des informations complémentaires demandées le 20/10 pour étudier ton dossier.",
-        "action": "Compléter le dossier sur caf.fr",
-        "echeance": null,
-        "recu_le": "2026-12-05T09:31:39+01:00",
-        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1883724321139978261"
-      },
-      {
-        "id": "m-1a23af5ec38edbf5",
-        "priorite": "important",
-        "expediteur": "Collective",
-        "objet": "[Adrien x Taste] Nouvelle opportunité",
-        "resume": "Nouvelle offre de stage (chargé de développement) proposée via Collective. Gardé dans « pub à vérifier ».",
-        "action": "Regarder l'offre si elle t'intéresse",
-        "echeance": null,
-        "recu_le": "2026-12-03T09:12:04+01:00",
-        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1883541890713705461"
-      },
-      {
-        "id": "m-1a22dbca673b881a",
-        "priorite": "info",
-        "expediteur": "Pablo Limo (limoseries.com)",
-        "objet": "Il Granello 1.3 is out!",
-        "resume": "Mise à jour gratuite d'Il Granello (sons à partir de vidéos). Gardé dans « pub à vérifier ».",
-        "action": "Télécharger la mise à jour",
-        "echeance": null,
-        "recu_le": "2026-11-30T19:34:27+01:00",
-        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1883309256556120090"
       }
     ]
   },
