@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-11T01:13:00+01:00",
+    "derniere_mise_a_jour": "2026-12-11T05:55:54+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -42,35 +42,6 @@
   "planning": {
     "semaine_du": "2026-12-07",
     "jours": {
-      "2026-12-10": {
-        "creneaux": [
-          {
-            "debut": "07:50",
-            "fin": "17:10",
-            "titre": "Travail · Caroline Aigle, Mérignac",
-            "categorie": "travail"
-          },
-          {
-            "debut": "18:00",
-            "fin": "18:45",
-            "titre": "BIA – Révision Ch. II · p. 70–79 (vol stabilisé, aérostation)",
-            "categorie": "etude"
-          },
-          {
-            "debut": "18:45",
-            "fin": "19:45",
-            "titre": "AMF – Examen blanc (1/2)",
-            "categorie": "etude"
-          },
-          {
-            "debut": "19:45",
-            "fin": "20:45",
-            "titre": "AMF – Examen blanc (2/2)",
-            "categorie": "etude"
-          }
-        ],
-        "priorites": []
-      },
       "2026-12-11": {
         "creneaux": [
           {
@@ -84,12 +55,6 @@
             "fin": "17:10",
             "titre": "Travail · Caroline Aigle, Mérignac",
             "categorie": "travail"
-          },
-          {
-            "debut": "18:00",
-            "fin": "18:45",
-            "titre": "BIA – Révision Ch. II · p. 79–90 (vol spatial, orbites)",
-            "categorie": "etude"
           },
           {
             "debut": "18:45",
@@ -117,7 +82,7 @@
           {
             "debut": "14:15",
             "fin": "15:15",
-            "titre": "BIA – QCM chapitre II + correction",
+            "titre": "BIA – Révision Ch. II · p. 70–79 (vol stabilisé, aérostation)",
             "categorie": "etude"
           },
           {
@@ -130,6 +95,18 @@
             "debut": "16:45",
             "fin": "17:45",
             "titre": "AMF – Correction de la semaine + modules faibles",
+            "categorie": "etude"
+          },
+          {
+            "debut": "18:00",
+            "fin": "19:00",
+            "titre": "BIA – Révision Ch. II · p. 79–90 (vol spatial, orbites)",
+            "categorie": "etude"
+          },
+          {
+            "debut": "19:15",
+            "fin": "20:15",
+            "titre": "BIA – QCM chapitre II + correction",
             "categorie": "etude"
           }
         ],
@@ -232,6 +209,23 @@
             "debut": "18:00",
             "fin": "19:00",
             "titre": "BIA – Ch. III · p. 98–100",
+            "categorie": "etude"
+          }
+        ],
+        "priorites": []
+      },
+      "2026-12-18": {
+        "creneaux": [
+          {
+            "debut": "05:00",
+            "fin": "06:00",
+            "titre": "Salle de sport",
+            "categorie": "sante"
+          },
+          {
+            "debut": "19:40",
+            "fin": "20:25",
+            "titre": "BIA – Ch. III · p. 101",
             "categorie": "etude"
           }
         ],
