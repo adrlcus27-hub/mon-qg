@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-12T01:13:00+01:00",
+    "derniere_mise_a_jour": "2026-12-12T05:55:59+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -42,35 +42,6 @@
   "planning": {
     "semaine_du": "2026-12-07",
     "jours": {
-      "2026-12-11": {
-        "creneaux": [
-          {
-            "debut": "05:00",
-            "fin": "06:00",
-            "titre": "Salle de sport",
-            "categorie": "sante"
-          },
-          {
-            "debut": "07:50",
-            "fin": "17:10",
-            "titre": "Travail · Caroline Aigle, Mérignac",
-            "categorie": "travail"
-          },
-          {
-            "debut": "18:45",
-            "fin": "19:45",
-            "titre": "AMF – Examen blanc (1/2)",
-            "categorie": "etude"
-          },
-          {
-            "debut": "19:45",
-            "fin": "20:45",
-            "titre": "AMF – Examen blanc (2/2)",
-            "categorie": "etude"
-          }
-        ],
-        "priorites": []
-      },
       "2026-12-12": {
         "creneaux": [
           {
@@ -226,6 +197,17 @@
             "debut": "19:40",
             "fin": "20:25",
             "titre": "BIA – Ch. III · p. 101",
+            "categorie": "etude"
+          }
+        ],
+        "priorites": []
+      },
+      "2026-12-19": {
+        "creneaux": [
+          {
+            "debut": "14:15",
+            "fin": "15:15",
+            "titre": "BIA – Ch. III · p. 102–104",
             "categorie": "etude"
           }
         ],
