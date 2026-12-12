@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-12T07:55:52+01:00",
+    "derniere_mise_a_jour": "2026-12-12T11:13:00+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -541,17 +541,17 @@
     "notes": "Fromage râpé et beurre : à utiliser seulement s'ils sont bien sans lactose. Aucun produit frais entamé à écouler cette semaine."
   },
   "mails": {
-    "dernier_tri": "2026-12-12T06:13:00+01:00",
+    "dernier_tri": "2026-12-12T11:13:00+01:00",
     "intervalle_heures": 5,
     "stats": {
       "analyses": 10,
       "urgents": 1,
-      "importants": 8,
-      "info": 1,
-      "ignores": 2,
-      "supprimes": 1,
+      "importants": 7,
+      "info": 2,
+      "ignores": 0,
+      "supprimes": 2,
       "gardes_pub_a_verifier": 7,
-      "mal_classes": 0
+      "mal_classes": 1
     },
     "items": [
       {
@@ -564,6 +564,17 @@
         "echeance": null,
         "recu_le": "2026-12-11T19:57:38+01:00",
         "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884307281344501886"
+      },
+      {
+        "id": "m-1a267b4a946a67d2",
+        "priorite": "info",
+        "expediteur": "Uber",
+        "objet": "Votre course de samedi matin en Uber",
+        "resume": "Reçu de la course du 12/12 (total 19,99 € avec pourboire), non trié : rangé dans « factures & paiements ».",
+        "action": null,
+        "echeance": null,
+        "recu_le": "2026-12-12T09:19:45+01:00",
+        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884329054348928978"
       },
       {
         "id": "m-1a266726949260db",
@@ -652,17 +663,6 @@
         "echeance": null,
         "recu_le": "2026-12-08T07:36:12+01:00",
         "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1883994214845537716"
-      },
-      {
-        "id": "m-1a250d1e722e5706",
-        "priorite": "important",
-        "expediteur": "Votre Assurance Maladie",
-        "objet": "Réponse à votre demande du 04/12/2026",
-        "resume": "La réponse de ta caisse d'Assurance Maladie est disponible dans la messagerie de ton compte ameli.",
-        "action": "Lire la réponse sur ameli.fr",
-        "echeance": null,
-        "recu_le": "2026-12-07T13:42:31+01:00",
-        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1883926443540240134"
       }
     ]
   },
