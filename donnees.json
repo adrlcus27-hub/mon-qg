@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-12T16:12:54+01:00",
+    "derniere_mise_a_jour": "2026-12-12T21:05:00+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -216,65 +216,65 @@
     }
   },
   "repas": {
-    "semaine_du": "2026-12-07",
-    "genere_le": "2026-12-05T21:35:00+01:00",
+    "semaine_du": "2026-12-14",
+    "genere_le": "2026-12-12T21:05:00+01:00",
     "menu": [
       {
-        "date": "2026-12-06",
+        "date": "2026-12-13",
         "jour": "dimanche",
         "petit_dejeuner": null,
-        "dejeuner": "Batch cooking (2 h)",
-        "diner": "Velouté express de carottes au curry + tartine gratinée au fromage sans lactose"
+        "dejeuner": "Courses le matin + batch cooking (1 h)",
+        "diner": "Riz sauté au kimchi, lardons et œuf au plat (20 min)"
       },
       {
-        "date": "2026-12-07",
+        "date": "2026-12-14",
         "jour": "lundi",
-        "petit_dejeuner": "Frittata au four poireau-brocoli-jambon (2 carrés) + 1 orange (frigo)",
+        "petit_dejeuner": "Porridge au four pomme-banane-cannelle (1 part) + 1 clémentine — Frigo",
         "dejeuner": "Au travail",
-        "diner": "Saumon laqué soja-miel, riz et brocoli rôti — Frigo"
+        "diner": "Cabillaud à la moutarde sur fondue de poireaux, riz — Frigo"
       },
       {
-        "date": "2026-12-08",
+        "date": "2026-12-15",
         "jour": "mardi",
-        "petit_dejeuner": "Frittata au four poireau-brocoli-jambon (2 carrés) + 1 orange (frigo)",
+        "petit_dejeuner": "Porridge au four pomme-banane-cannelle (1 part) + 1 clémentine — Frigo",
         "dejeuner": "Au travail",
-        "diner": "Chili con carne doux (bœuf, haricots rouges, carotte), riz — Frigo"
+        "diner": "Dahl de lentilles corail, carottes et épinards, riz — Frigo"
       },
       {
-        "date": "2026-12-09",
+        "date": "2026-12-16",
         "jour": "mercredi",
-        "petit_dejeuner": "Frittata au four poireau-brocoli-jambon (2 carrés) + 1 orange (frigo)",
+        "petit_dejeuner": "Porridge au four pomme-banane-cannelle (1 part) + 1 clémentine — Frigo",
         "dejeuner": "Au travail",
-        "diner": "Émincé de dinde crème d'avoine, poireaux et champignons, pâtes — Frigo"
+        "diner": "Poulet rôti au paprika, butternut et chou-fleur rôtis, semoule — Frigo"
       },
       {
-        "date": "2026-12-10",
+        "date": "2026-12-17",
         "jour": "jeudi",
-        "petit_dejeuner": "Frittata au four poireau-brocoli-jambon (2 carrés) + 1 orange (congélateur → frigo mercredi soir)",
+        "petit_dejeuner": "Porridge au four pomme-banane-cannelle (1 part) + 1 clémentine — Congélateur (passer au frigo mercredi soir)",
         "dejeuner": "Au travail",
-        "diner": "Chili con carne doux, riz — Congélateur (passer au frigo mercredi soir)"
+        "diner": "Dahl de lentilles corail, carottes et épinards, riz — Congélateur (passer au frigo mercredi soir)"
       },
       {
-        "date": "2026-12-11",
+        "date": "2026-12-18",
         "jour": "vendredi",
-        "petit_dejeuner": "Frittata au four poireau-brocoli-jambon (2 carrés) + 1 orange (congélateur → frigo jeudi soir)",
+        "petit_dejeuner": "Porridge au four pomme-banane-cannelle (1 part) + 1 clémentine — Congélateur (passer au frigo jeudi soir)",
         "dejeuner": "Au travail",
-        "diner": "Émincé de dinde, poireaux et champignons, pâtes — Congélateur (passer au frigo jeudi soir)"
+        "diner": "Poulet rôti au paprika, butternut et chou-fleur, semoule — Congélateur (passer au frigo jeudi soir)"
       },
       {
-        "date": "2026-12-12",
+        "date": "2026-12-19",
         "jour": "samedi",
         "petit_dejeuner": null,
         "dejeuner": null,
-        "diner": "Pâtes au thon, tomate et herbes de Provence (20 min)"
+        "diner": "Shakshuka d'hiver aux épinards et pain grillé (25 min)"
       }
     ]
   },
   "courses": {
-    "genere_le": "2026-12-05T21:35:00+01:00",
+    "genere_le": "2026-12-12T21:05:00+01:00",
     "base_sur": {
-      "menu_semaine_du": "2026-12-07",
-      "inventaire_du": "2026-12-05"
+      "menu_semaine_du": "2026-12-14",
+      "inventaire_du": "2026-12-12"
     },
     "rayons": [
       {
@@ -283,45 +283,63 @@
         "articles": [
           {
             "id": "fl-1",
-            "nom": "Oranges (ou 10 clémentines)",
-            "quantite": "5",
-            "coche": false
-          },
-          {
-            "id": "fl-2",
-            "nom": "Brocoli",
-            "quantite": "1 petit (env. 350 g)",
-            "coche": false
-          },
-          {
-            "id": "fl-3",
             "nom": "Poireaux",
-            "quantite": "3",
-            "coche": false
-          },
-          {
-            "id": "fl-4",
-            "nom": "Champignons de Paris",
-            "quantite": "200 g",
-            "coche": false
-          },
-          {
-            "id": "fl-5",
-            "nom": "Carottes",
-            "quantite": "4 (env. 500 g)",
-            "coche": false
-          },
-          {
-            "id": "fl-6",
-            "nom": "Oignons jaunes",
             "quantite": "2",
             "coche": false
           },
           {
-            "id": "fl-7",
-            "nom": "Ail",
-            "quantite": "1 tête",
+            "id": "fl-2",
+            "nom": "Chou-fleur",
+            "quantite": "1 petit (on en utilise env. 350 g)",
             "coche": false
+          },
+          {
+            "id": "fl-3",
+            "nom": "Butternut en cubes prêts à cuire (ou 1/2 petite butternut)",
+            "quantite": "300 g",
+            "coche": false
+          },
+          {
+            "id": "fl-4",
+            "nom": "Pommes",
+            "quantite": "2",
+            "coche": false
+          },
+          {
+            "id": "fl-5",
+            "nom": "Bananes bien mûres",
+            "quantite": "2",
+            "coche": false
+          },
+          {
+            "id": "fl-6",
+            "nom": "Clémentines",
+            "quantite": "1 kg (env. 10)",
+            "coche": false
+          },
+          {
+            "id": "fl-7",
+            "nom": "Oignon jaune",
+            "quantite": "1",
+            "coche": false
+          },
+          {
+            "id": "fl-8",
+            "nom": "Carottes (vous l'avez déjà)",
+            "quantite": "3",
+            "coche": true
+          },
+          {
+            "id": "fl-9",
+            "nom": "Oignon jaune (vous l'avez déjà)",
+            "quantite": "1",
+            "coche": true
+          },
+          {
+            "id": "fl-10",
+            "nom": "Ail (vous l'avez déjà)",
+            "quantite": "1 tête (4 gousses utilisées)",
+            "coche": true
           }
         ]
       },
@@ -331,27 +349,21 @@
         "articles": [
           {
             "id": "bp-1",
-            "nom": "Pavé de saumon frais sans peau",
+            "nom": "Dos de cabillaud frais sans peau",
             "quantite": "1 (130-150 g)",
             "coche": false
           },
           {
             "id": "bp-2",
-            "nom": "Bœuf haché 5 % MG",
-            "quantite": "250 g",
-            "coche": false
-          },
-          {
-            "id": "bp-3",
-            "nom": "Escalopes ou émincé de dinde",
+            "nom": "Hauts de cuisse de poulet désossés sans peau (ou filets)",
             "quantite": "300 g",
             "coche": false
           },
           {
-            "id": "bp-4",
-            "nom": "Dés de jambon blanc (ou de dinde)",
-            "quantite": "1 barquette de 100 g",
-            "coche": false
+            "id": "bp-3",
+            "nom": "Lardons (vous l'avez déjà — vérifier la date)",
+            "quantite": "1/2 barquette",
+            "coche": true
           }
         ]
       },
@@ -368,25 +380,19 @@
           {
             "id": "cr-2",
             "nom": "Crème d'avoine cuisine",
-            "quantite": "1 brique 25 cl",
+            "quantite": "1 brique 20-25 cl",
             "coche": false
           },
           {
             "id": "cr-3",
-            "nom": "Lait d'avoine enrichi en calcium sans sucres ajoutés (si plus en stock)",
-            "quantite": "1 L",
-            "coche": false
-          },
-          {
-            "id": "cr-4",
             "nom": "Œufs (vous l'avez déjà)",
-            "quantite": "4",
+            "quantite": "2",
             "coche": true
           },
           {
-            "id": "cr-5",
-            "nom": "Fromage râpé sans lactose (vous l'avez déjà — vérifier l'étiquette)",
-            "quantite": "60 g",
+            "id": "cr-4",
+            "nom": "Lait d'avoine (vous l'avez déjà — il en faut 40 cl, sinon 1 L)",
+            "quantite": "40 cl",
             "coche": true
           }
         ]
@@ -397,69 +403,105 @@
         "articles": [
           {
             "id": "ep-1",
-            "nom": "Haricots rouges en boîte",
-            "quantite": "1 boîte 400 g",
+            "nom": "Flocons d'avoine (complément)",
+            "quantite": "1 paquet 500 g (150 g utilisés)",
             "coche": false
           },
           {
             "id": "ep-2",
-            "nom": "Tomates concassées",
-            "quantite": "1 boîte 400 g + 1 petite boîte 200-250 g",
+            "nom": "Lentilles corail",
+            "quantite": "1 paquet 500 g (150 g utilisés)",
             "coche": false
           },
           {
             "id": "ep-3",
-            "nom": "Thon au naturel",
-            "quantite": "1 boîte (140 g)",
+            "nom": "Semoule de blé moyenne",
+            "quantite": "1 paquet 500 g (120 g utilisés)",
             "coche": false
           },
           {
             "id": "ep-4",
-            "nom": "Pâtes (penne ou fusilli)",
-            "quantite": "1 paquet 500 g (250 g utilisés)",
+            "nom": "Tomates concassées",
+            "quantite": "1 boîte 400 g",
             "coche": false
           },
           {
             "id": "ep-5",
-            "nom": "Cumin moulu",
-            "quantite": "1 petit pot",
+            "nom": "Graines de courge",
+            "quantite": "1 sachet (45 g utilisés)",
             "coche": false
           },
           {
             "id": "ep-6",
+            "nom": "Levure chimique",
+            "quantite": "1 sachet",
+            "coche": false
+          },
+          {
+            "id": "ep-7",
             "nom": "Huile d'olive (si plus en stock)",
             "quantite": "1 bouteille",
             "coche": false
           },
           {
-            "id": "ep-7",
-            "nom": "Riz (vous l'avez déjà)",
-            "quantite": "210 g",
-            "coche": true
-          },
-          {
             "id": "ep-8",
             "nom": "Flocons d'avoine (vous l'avez déjà)",
-            "quantite": "60 g",
+            "quantite": "100 g",
             "coche": true
           },
           {
             "id": "ep-9",
-            "nom": "Cubes de bouillon (vous l'avez déjà)",
-            "quantite": "2",
+            "nom": "Riz (vous l'avez déjà)",
+            "quantite": "270 g",
             "coche": true
           },
           {
             "id": "ep-10",
-            "nom": "Sauce soja, miel (vous l'avez déjà)",
-            "quantite": "—",
+            "nom": "Sauce tomate (vous l'avez déjà)",
+            "quantite": "200 g",
             "coche": true
           },
           {
             "id": "ep-11",
-            "nom": "Épices : paprika, curry, thym, laurier, herbes de Provence (vous l'avez déjà)",
+            "nom": "Moutarde (vous l'avez déjà)",
+            "quantite": "1 c. à café",
+            "coche": true
+          },
+          {
+            "id": "ep-12",
+            "nom": "Kimchi (vous l'avez déjà — vérifier : sans crevettes ni fruits de mer)",
+            "quantite": "80 g",
+            "coche": true
+          }
+        ]
+      },
+      {
+        "nom": "Épices",
+        "icone": "🌶️",
+        "articles": [
+          {
+            "id": "es-1",
+            "nom": "Curry, cumin, paprika, cannelle (à racheter seulement s'il n'y en a plus)",
+            "quantite": "1 petit pot de chaque",
+            "coche": false
+          },
+          {
+            "id": "es-2",
+            "nom": "Sel, poivre",
             "quantite": "—",
             "coche": true
+          }
+        ]
+      },
+      {
+        "nom": "Surgelés",
+        "icone": "🧊",
+        "articles": [
+          {
+            "id": "su-1",
+            "nom": "Épinards hachés en palets",
+            "quantite": "1 sachet (300 g utilisés)",
+            "coche": false
           }
         ]
       },
@@ -469,7 +511,7 @@
         "articles": [
           {
             "id": "bo-1",
-            "nom": "Petit pain complet (dimanche soir)",
+            "nom": "Petit pain complet (pour samedi, à congeler)",
             "quantite": "1",
             "coche": false
           }
@@ -481,6 +523,12 @@
         "articles": [
           {
             "id": "mh-1",
+            "nom": "Boîtes hermétiques en verre compatibles micro-ondes (si besoin)",
+            "quantite": "10",
+            "coche": false
+          },
+          {
+            "id": "mh-2",
             "nom": "Étiquettes ou feutre pour congélation (si plus en stock)",
             "quantite": "1",
             "coche": false
@@ -490,21 +538,31 @@
     ]
   },
   "frigo": {
-    "date_inventaire": "2026-12-05",
+    "date_inventaire": "2026-12-12",
     "articles": [
       {
         "nom": "Œufs",
-        "quantite": "4",
+        "quantite": "2",
         "peremption": null
       },
       {
-        "nom": "Fromage râpé (vérifier : sans lactose)",
-        "quantite": "1 sachet",
+        "nom": "Lardons (barquette entamée)",
+        "quantite": "1/2 barquette",
         "peremption": null
       },
       {
-        "nom": "Beurre (vérifier : sans lactose)",
-        "quantite": "1 plaquette",
+        "nom": "Carottes",
+        "quantite": "3",
+        "peremption": null
+      },
+      {
+        "nom": "Ail",
+        "quantite": "1 tête",
+        "peremption": null
+      },
+      {
+        "nom": "Oignon jaune",
+        "quantite": "1",
         "peremption": null
       },
       {
@@ -513,32 +571,32 @@
         "peremption": null
       },
       {
-        "nom": "Flocons d'avoine",
-        "quantite": "1 paquet",
+        "nom": "Sauce tomate",
+        "quantite": "1",
         "peremption": null
       },
       {
-        "nom": "Bouillon",
-        "quantite": "3 cubes",
+        "nom": "Lait d'avoine",
+        "quantite": "1",
         "peremption": null
       },
       {
-        "nom": "Miel",
+        "nom": "Moutarde",
         "quantite": "1 pot",
         "peremption": null
       },
       {
-        "nom": "Sauce soja",
-        "quantite": "1 bouteille",
+        "nom": "Kimchi",
+        "quantite": "1 pot",
         "peremption": null
       },
       {
-        "nom": "Épices : paprika, curry, herbes de Provence, thym, cannelle, laurier",
-        "quantite": "placard",
+        "nom": "Flocons d'avoine",
+        "quantite": "100 g",
         "peremption": null
       }
     ],
-    "notes": "Fromage râpé et beurre : à utiliser seulement s'ils sont bien sans lactose. Aucun produit frais entamé à écouler cette semaine."
+    "notes": "Lardons entamés : à finir dimanche soir (riz sauté au kimchi), à jeter si ouverts depuis plus de 3-4 jours ou date dépassée. Kimchi : vérifier l'étiquette (pas de crevettes ni de fruits de mer)."
   },
   "mails": {
     "dernier_tri": "2026-12-12T16:12:54+01:00",
