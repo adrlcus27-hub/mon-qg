@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-12T21:05:00+01:00",
+    "derniere_mise_a_jour": "2026-12-12T21:12:00+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -599,16 +599,16 @@
     "notes": "Lardons entamés : à finir dimanche soir (riz sauté au kimchi), à jeter si ouverts depuis plus de 3-4 jours ou date dépassée. Kimchi : vérifier l'étiquette (pas de crevettes ni de fruits de mer)."
   },
   "mails": {
-    "dernier_tri": "2026-12-12T16:12:54+01:00",
+    "dernier_tri": "2026-12-12T21:12:00+01:00",
     "intervalle_heures": 5,
     "stats": {
-      "analyses": 12,
+      "analyses": 11,
       "urgents": 1,
-      "importants": 6,
-      "info": 3,
+      "importants": 7,
+      "info": 2,
       "ignores": 0,
-      "supprimes": 4,
-      "gardes_pub_a_verifier": 8,
+      "supprimes": 2,
+      "gardes_pub_a_verifier": 9,
       "mal_classes": 0
     },
     "items": [
@@ -622,6 +622,17 @@
         "echeance": null,
         "recu_le": "2026-12-11T19:57:38+01:00",
         "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884307281344501886"
+      },
+      {
+        "id": "m-1a26b94c84fcc42c",
+        "priorite": "important",
+        "expediteur": "LinkedIn",
+        "objet": "Vous avez 1 invitation en attente",
+        "resume": "Nouvelle invitation LinkedIn reçue ce soir (une personne a pris contact avec toi). Gardé dans « pub à vérifier ».",
+        "action": "Voir l'invitation sur LinkedIn",
+        "echeance": null,
+        "recu_le": "2026-12-12T19:47:22+01:00",
+        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884397232400942124"
       },
       {
         "id": "m-1a26a07f6ab16786",
@@ -699,17 +710,6 @@
         "echeance": null,
         "recu_le": "2026-12-11T19:35:45+01:00",
         "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884305905397362114"
-      },
-      {
-        "id": "m-1a218197804a30e2",
-        "priorite": "info",
-        "expediteur": "L'Identité Numérique La Poste",
-        "objet": "Application Android : disponible sur les versions 13 et plus",
-        "resume": "L'app Identité Numérique nécessite désormais Android 13 ou plus. Gardé dans « pub à vérifier ».",
-        "action": null,
-        "echeance": null,
-        "recu_le": "2026-11-26T14:44:09+01:00",
-        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1882928606909968610"
       },
       {
         "id": "m-1a267b4a946a67d2",
