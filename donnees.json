@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-12T06:13:00+01:00",
+    "derniere_mise_a_jour": "2026-12-12T07:55:52+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -670,8 +670,8 @@
     "intitule": "Inscription BIA 2027 – Académie de Bordeaux",
     "statut": "bientot",
     "message": "Dates publiées : la note de service du BO n° 44 du 19/11/2026 fixe les inscriptions au BIA 2027 (métropole, dont Bordeaux) du mercredi 27 janvier au jeudi 11 mars 2027 sur Cyclades, et l'épreuve au mercredi 26 mai 2027 (14 h – 16 h 30).",
-    "dernier_controle": "2026-12-11T07:55:53+01:00",
-    "prochain_controle": "2026-12-12T08:00:00+01:00",
+    "dernier_controle": "2026-12-12T07:55:52+01:00",
+    "prochain_controle": "2026-12-13T08:00:00+01:00",
     "source_url": "https://www.education.gouv.fr/bo/2026/Hebdo44/MENE2626554N",
     "dates_cles": [
       {
@@ -691,6 +691,11 @@
       }
     ],
     "historique": [
+      {
+        "date": "2026-12-12T07:55:52+01:00",
+        "statut": "bientot",
+        "note": "Rien de nouveau : dates inchangées (BO n° 44 du 19/11/2026) — inscriptions Cyclades du 27/01 au 11/03/2027, épreuve le 26/05/2027. Pas encore ouvertes (site CIRAS non joignable directement, vérifié via recherche web)."
+      },
       {
         "date": "2026-12-11T07:55:53+01:00",
         "statut": "bientot",
