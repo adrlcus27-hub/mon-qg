@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-13T16:13:00+01:00",
+    "derniere_mise_a_jour": "2026-12-13T21:12:00+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -617,16 +617,16 @@
     "notes": "Lardons entamés : à finir dimanche soir (riz sauté au kimchi), à jeter si ouverts depuis plus de 3-4 jours ou date dépassée. Kimchi : vérifier l'étiquette (pas de crevettes ni de fruits de mer)."
   },
   "mails": {
-    "dernier_tri": "2026-12-13T16:12:00+01:00",
+    "dernier_tri": "2026-12-13T21:12:00+01:00",
     "intervalle_heures": 5,
     "stats": {
-      "analyses": 11,
+      "analyses": 14,
       "urgents": 1,
-      "importants": 7,
-      "info": 2,
-      "ignores": 2,
-      "supprimes": 2,
-      "gardes_pub_a_verifier": 9,
+      "importants": 8,
+      "info": 1,
+      "ignores": 1,
+      "supprimes": 3,
+      "gardes_pub_a_verifier": 10,
       "mal_classes": 0
     },
     "items": [
@@ -640,6 +640,17 @@
         "echeance": null,
         "recu_le": "2026-12-11T19:57:38+01:00",
         "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884307281344501886"
+      },
+      {
+        "id": "m-1a270b5fabd8d264",
+        "priorite": "important",
+        "expediteur": "LinkedIn",
+        "objet": "Vous avez 1 invitation en attente",
+        "resume": "Nouvelle invitation LinkedIn reçue ce soir (une personne a pris contact avec toi). Gardé dans « pub à vérifier ».",
+        "action": "Voir l'invitation sur LinkedIn",
+        "echeance": null,
+        "recu_le": "2026-12-13T19:41:43+01:00",
+        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884487474610754148"
       },
       {
         "id": "m-1a26b94c84fcc42c",
@@ -728,17 +739,6 @@
         "echeance": null,
         "recu_le": "2026-12-11T19:35:45+01:00",
         "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884305905397362114"
-      },
-      {
-        "id": "m-1a267b4a946a67d2",
-        "priorite": "info",
-        "expediteur": "Uber",
-        "objet": "Votre course de samedi matin en Uber",
-        "resume": "Reçu de la course du 12/12 (total 19,99 € avec pourboire), non trié : rangé dans « factures & paiements ».",
-        "action": null,
-        "echeance": null,
-        "recu_le": "2026-12-12T09:19:45+01:00",
-        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884329054348928978"
       }
     ]
   },
