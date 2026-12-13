@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-13T01:12:00+01:00",
+    "derniere_mise_a_jour": "2026-12-13T05:57:00+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -42,47 +42,6 @@
   "planning": {
     "semaine_du": "2026-12-07",
     "jours": {
-      "2026-12-12": {
-        "creneaux": [
-          {
-            "debut": "13:00",
-            "fin": "14:00",
-            "titre": "AMF – Examen blanc (1/2)",
-            "categorie": "etude"
-          },
-          {
-            "debut": "14:15",
-            "fin": "15:15",
-            "titre": "BIA – Révision Ch. II · p. 70–79 (vol stabilisé, aérostation)",
-            "categorie": "etude"
-          },
-          {
-            "debut": "15:30",
-            "fin": "16:30",
-            "titre": "AMF – Examen blanc (2/2)",
-            "categorie": "etude"
-          },
-          {
-            "debut": "16:45",
-            "fin": "17:45",
-            "titre": "AMF – Correction de la semaine + modules faibles",
-            "categorie": "etude"
-          },
-          {
-            "debut": "18:00",
-            "fin": "19:00",
-            "titre": "BIA – Révision Ch. II · p. 79–90 (vol spatial, orbites)",
-            "categorie": "etude"
-          },
-          {
-            "debut": "19:15",
-            "fin": "20:15",
-            "titre": "BIA – QCM chapitre II + correction",
-            "categorie": "etude"
-          }
-        ],
-        "priorites": []
-      },
       "2026-12-13": {
         "creneaux": [
           {
@@ -115,10 +74,16 @@
             "categorie": "sante"
           },
           {
-            "debut": "18:00",
-            "fin": "18:45",
+            "debut": "07:00",
+            "fin": "07:45",
             "titre": "BIA – Ch. III · p. 91–92",
             "categorie": "etude"
+          },
+          {
+            "debut": "08:50",
+            "fin": "18:00",
+            "titre": "Travail",
+            "categorie": "travail"
           },
           {
             "debut": "18:45",
@@ -138,21 +103,27 @@
       "2026-12-15": {
         "creneaux": [
           {
-            "debut": "18:00",
-            "fin": "18:45",
-            "titre": "BIA – Ch. III · p. 93–94",
-            "categorie": "etude"
+            "debut": "08:50",
+            "fin": "12:30",
+            "titre": "Travail",
+            "categorie": "travail"
           },
           {
-            "debut": "18:45",
-            "fin": "19:45",
+            "debut": "14:00",
+            "fin": "15:00",
             "titre": "AMF – Examen blanc (1/2)",
             "categorie": "etude"
           },
           {
-            "debut": "19:45",
-            "fin": "20:45",
+            "debut": "15:15",
+            "fin": "16:15",
             "titre": "AMF – Examen blanc (2/2)",
+            "categorie": "etude"
+          },
+          {
+            "debut": "16:30",
+            "fin": "17:15",
+            "titre": "BIA – Ch. III · p. 93–94",
             "categorie": "etude"
           }
         ],
@@ -166,8 +137,14 @@
             "categorie": "etude"
           },
           {
-            "debut": "14:45",
-            "fin": "16:15",
+            "debut": "08:50",
+            "fin": "18:00",
+            "titre": "Travail",
+            "categorie": "travail"
+          },
+          {
+            "debut": "18:45",
+            "fin": "19:30",
             "titre": "BIA – Ch. III · p. 95–97",
             "categorie": "etude"
           }
@@ -177,8 +154,14 @@
       "2026-12-17": {
         "creneaux": [
           {
-            "debut": "18:00",
-            "fin": "19:00",
+            "debut": "08:50",
+            "fin": "18:00",
+            "titre": "Travail",
+            "categorie": "travail"
+          },
+          {
+            "debut": "18:45",
+            "fin": "19:30",
             "titre": "BIA – Ch. III · p. 98–100",
             "categorie": "etude"
           }
@@ -194,10 +177,16 @@
             "categorie": "sante"
           },
           {
-            "debut": "19:40",
-            "fin": "20:25",
+            "debut": "07:00",
+            "fin": "07:45",
             "titre": "BIA – Ch. III · p. 101",
             "categorie": "etude"
+          },
+          {
+            "debut": "08:50",
+            "fin": "18:00",
+            "titre": "Travail",
+            "categorie": "travail"
           }
         ],
         "priorites": []
@@ -209,6 +198,35 @@
             "fin": "15:15",
             "titre": "BIA – Ch. III · p. 102–104",
             "categorie": "etude"
+          },
+          {
+            "debut": "16:00",
+            "fin": "16:30",
+            "titre": "Couture",
+            "categorie": "perso"
+          },
+          {
+            "debut": "16:45",
+            "fin": "18:45",
+            "titre": "FL Studio",
+            "categorie": "perso"
+          }
+        ],
+        "priorites": []
+      },
+      "2026-12-20": {
+        "creneaux": [
+          {
+            "debut": "17:00",
+            "fin": "17:30",
+            "titre": "Couture",
+            "categorie": "perso"
+          },
+          {
+            "debut": "17:30",
+            "fin": "19:30",
+            "titre": "FL Studio",
+            "categorie": "perso"
           }
         ],
         "priorites": []
