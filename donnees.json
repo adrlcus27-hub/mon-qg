@@ -617,7 +617,7 @@
     "notes": "Lardons entamés : à finir dimanche soir (riz sauté au kimchi), à jeter si ouverts depuis plus de 3-4 jours ou date dépassée. Kimchi : vérifier l'étiquette (pas de crevettes ni de fruits de mer)."
   },
   "mails": {
-    "dernier_tri": "2026-12-14T11:15:00+01:00",
+    "dernier_tri": "2026-12-14T16:12:00+01:00",
     "intervalle_heures": 5,
     "stats": {
       "analyses": 9,
@@ -625,7 +625,7 @@
       "importants": 4,
       "info": 2,
       "ignores": 3,
-      "supprimes": 1,
+      "supprimes": 4,
       "gardes_pub_a_verifier": 5,
       "mal_classes": 0
     },
