@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-14T11:15:00+01:00",
+    "derniere_mise_a_jour": "2026-12-14T21:12:00+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -617,16 +617,16 @@
     "notes": "Lardons entamés : à finir dimanche soir (riz sauté au kimchi), à jeter si ouverts depuis plus de 3-4 jours ou date dépassée. Kimchi : vérifier l'étiquette (pas de crevettes ni de fruits de mer)."
   },
   "mails": {
-    "dernier_tri": "2026-12-14T16:12:00+01:00",
+    "dernier_tri": "2026-12-14T21:12:00+01:00",
     "intervalle_heures": 5,
     "stats": {
-      "analyses": 9,
+      "analyses": 7,
       "urgents": 2,
-      "importants": 4,
+      "importants": 5,
       "info": 2,
-      "ignores": 3,
-      "supprimes": 4,
-      "gardes_pub_a_verifier": 5,
+      "ignores": 1,
+      "supprimes": 1,
+      "gardes_pub_a_verifier": 6,
       "mal_classes": 0
     },
     "items": [
@@ -651,6 +651,17 @@
         "echeance": null,
         "recu_le": "2026-12-11T19:57:38+01:00",
         "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884307281344501886"
+      },
+      {
+        "id": "m-1a275f08794e6cff",
+        "priorite": "important",
+        "expediteur": "LinkedIn",
+        "objet": "Vous avez 1 invitation en attente",
+        "resume": "Une personne a pris contact avec toi sur LinkedIn (invitation en attente). Gardé dans « pub à vérifier ».",
+        "action": "Voir l'invitation sur LinkedIn",
+        "echeance": null,
+        "recu_le": "2026-12-14T20:03:46+01:00",
+        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884579459077401855"
       },
       {
         "id": "m-1a254ac1aec25db4",
