@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-14T05:55:59+01:00",
+    "derniere_mise_a_jour": "2026-12-14T06:12:00+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -617,16 +617,16 @@
     "notes": "Lardons entamés : à finir dimanche soir (riz sauté au kimchi), à jeter si ouverts depuis plus de 3-4 jours ou date dépassée. Kimchi : vérifier l'étiquette (pas de crevettes ni de fruits de mer)."
   },
   "mails": {
-    "dernier_tri": "2026-12-14T01:12:00+01:00",
+    "dernier_tri": "2026-12-14T06:12:00+01:00",
     "intervalle_heures": 5,
     "stats": {
-      "analyses": 11,
+      "analyses": 5,
       "urgents": 1,
-      "importants": 8,
-      "info": 1,
-      "ignores": 1,
+      "importants": 4,
+      "info": 2,
+      "ignores": 0,
       "supprimes": 0,
-      "gardes_pub_a_verifier": 10,
+      "gardes_pub_a_verifier": 5,
       "mal_classes": 0
     },
     "items": [
@@ -642,48 +642,15 @@
         "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884307281344501886"
       },
       {
-        "id": "m-1a270b5fabd8d264",
+        "id": "m-1a254ac1aec25db4",
         "priorite": "important",
-        "expediteur": "LinkedIn",
-        "objet": "Vous avez 1 invitation en attente",
-        "resume": "Nouvelle invitation LinkedIn reçue ce soir (une personne a pris contact avec toi). Gardé dans « pub à vérifier ».",
-        "action": "Voir l'invitation sur LinkedIn",
+        "expediteur": "Votre Assurance Maladie",
+        "objet": "Réponse à votre demande du 04/12/2026",
+        "resume": "Nouvelle réponse de ta caisse d'Assurance Maladie disponible dans la messagerie ameli.",
+        "action": "Lire la réponse sur ameli.fr",
         "echeance": null,
-        "recu_le": "2026-12-13T19:41:43+01:00",
-        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884487474610754148"
-      },
-      {
-        "id": "m-1a26b94c84fcc42c",
-        "priorite": "important",
-        "expediteur": "LinkedIn",
-        "objet": "Vous avez 1 invitation en attente",
-        "resume": "Nouvelle invitation LinkedIn reçue ce soir (une personne a pris contact avec toi). Gardé dans « pub à vérifier ».",
-        "action": "Voir l'invitation sur LinkedIn",
-        "echeance": null,
-        "recu_le": "2026-12-12T19:47:22+01:00",
-        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884397232400942124"
-      },
-      {
-        "id": "m-1a26a07f6ab16786",
-        "priorite": "important",
-        "expediteur": "TikTok",
-        "objet": "xela t'a envoyé un message",
-        "resume": "Message d'une vraie personne (xela) sur TikTok. Gardé dans « pub à vérifier ».",
-        "action": "Répondre sur TikTok",
-        "echeance": null,
-        "recu_le": "2026-12-12T12:33:56+01:00",
-        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884369963212433286"
-      },
-      {
-        "id": "m-1a266726949260db",
-        "priorite": "important",
-        "expediteur": "LinkedIn",
-        "objet": "Vous avez 1 invitation en attente",
-        "resume": "Nouvelle invitation : une personne a pris contact avec toi sur LinkedIn. Gardé dans « pub à vérifier ».",
-        "action": "Voir l'invitation sur LinkedIn",
-        "echeance": null,
-        "recu_le": "2026-12-11T19:51:43+01:00",
-        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884306909500170459"
+        "recu_le": "2026-12-08T07:36:12+01:00",
+        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1883994214845537716"
       },
       {
         "id": "m-1a25d6bd70014819",
@@ -719,26 +686,26 @@
         "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1883309256556120090"
       },
       {
-        "id": "m-1a254ac1aec25db4",
-        "priorite": "important",
-        "expediteur": "Votre Assurance Maladie",
-        "objet": "Réponse à votre demande du 04/12/2026",
-        "resume": "Nouvelle réponse de ta caisse d'Assurance Maladie disponible dans la messagerie ameli.",
-        "action": "Lire la réponse sur ameli.fr",
+        "id": "m-1a12174244acf497",
+        "priorite": "info",
+        "expediteur": "Pablo Limo (limoseries.com)",
+        "objet": "il granello 1.2 is out :)",
+        "resume": "Mise à jour gratuite d'Il Granello 1.2 (logiciel acheté). Gardé dans « pub à vérifier ».",
+        "action": "Télécharger la mise à jour",
         "echeance": null,
-        "recu_le": "2026-12-08T07:36:12+01:00",
-        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1883994214845537716"
+        "recu_le": "2026-10-09T18:17:02+02:00",
+        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1878589567954384023"
       },
       {
-        "id": "m-1a26663ccb616dc2",
+        "id": "m-1a218197804a30e2",
         "priorite": "info",
-        "expediteur": "Lyft",
-        "objet": "Nous mettons à jour nos conditions d'utilisation",
-        "resume": "Mise à jour des CGU et de la politique de confidentialité Lyft. Gardé dans « pub à vérifier ».",
-        "action": null,
+        "expediteur": "L'Identité Numérique La Poste",
+        "objet": "Application Android : disponible sur les versions 13 et plus",
+        "resume": "L'app L'Identité Numérique ne fonctionnera plus que sur Android 13 et plus. Gardé dans « pub à vérifier ».",
+        "action": "Vérifier la version Android",
         "echeance": null,
-        "recu_le": "2026-12-11T19:35:45+01:00",
-        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884305905397362114"
+        "recu_le": "2026-11-26T14:44:09+01:00",
+        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1882928606909968610"
       }
     ]
   },
