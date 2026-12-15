@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-15T05:57:00+01:00",
+    "derniere_mise_a_jour": "2026-12-15T06:12:00+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -640,17 +640,17 @@
     "notes": "Lardons entamés : à finir dimanche soir (riz sauté au kimchi), à jeter si ouverts depuis plus de 3-4 jours ou date dépassée. Kimchi : vérifier l'étiquette (pas de crevettes ni de fruits de mer)."
   },
   "mails": {
-    "dernier_tri": "2026-12-15T01:13:00+01:00",
+    "dernier_tri": "2026-12-15T06:12:00+01:00",
     "intervalle_heures": 5,
     "stats": {
-      "analyses": 6,
+      "analyses": 7,
       "urgents": 2,
-      "importants": 5,
+      "importants": 6,
       "info": 2,
-      "ignores": 1,
+      "ignores": 0,
       "supprimes": 0,
       "gardes_pub_a_verifier": 6,
-      "mal_classes": 0
+      "mal_classes": 1
     },
     "items": [
       {
@@ -674,6 +674,17 @@
         "echeance": null,
         "recu_le": "2026-12-11T19:57:38+01:00",
         "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884307281344501886"
+      },
+      {
+        "id": "m-1a27763e0483903d",
+        "priorite": "important",
+        "expediteur": "Votre Assurance Maladie",
+        "objet": "Un document important est disponible dans votre compte ameli",
+        "resume": "Nouveau document important à consulter dans ton compte ameli. Classé dans « administratif ».",
+        "action": "Lire le document sur ameli.fr",
+        "echeance": null,
+        "recu_le": "2026-12-15T02:49:21+01:00",
+        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884604977813622845"
       },
       {
         "id": "m-1a275f08794e6cff",
