@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-16T01:12:00+01:00",
+    "derniere_mise_a_jour": "2026-12-16T05:56:00+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -171,6 +171,12 @@
       "2026-12-19": {
         "creneaux": [
           {
+            "debut": "13:30",
+            "fin": "13:45",
+            "titre": "📄 Envoyer les documents pour le RDV IMAGIR",
+            "categorie": "perso"
+          },
+          {
             "debut": "14:15",
             "fin": "15:15",
             "titre": "BIA – Ch. III · p. 102–104",
@@ -250,6 +256,23 @@
             "fin": "16:15",
             "titre": "Couture",
             "categorie": "perso"
+          }
+        ],
+        "priorites": []
+      },
+      "2026-12-23": {
+        "creneaux": [
+          {
+            "debut": "08:50",
+            "fin": "18:00",
+            "titre": "Travail",
+            "categorie": "travail"
+          },
+          {
+            "debut": "18:45",
+            "fin": "19:30",
+            "titre": "BIA – Ch. III · p. 109–111",
+            "categorie": "etude"
           }
         ],
         "priorites": []
