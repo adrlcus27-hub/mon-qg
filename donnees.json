@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-16T11:12:00+01:00",
+    "derniere_mise_a_jour": "2026-12-16T16:12:00+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -663,30 +663,19 @@
     "notes": "Lardons entamés : à finir dimanche soir (riz sauté au kimchi), à jeter si ouverts depuis plus de 3-4 jours ou date dépassée. Kimchi : vérifier l'étiquette (pas de crevettes ni de fruits de mer)."
   },
   "mails": {
-    "dernier_tri": "2026-12-16T11:12:00+01:00",
+    "dernier_tri": "2026-12-16T16:12:00+01:00",
     "intervalle_heures": 5,
     "stats": {
-      "analyses": 8,
-      "urgents": 2,
+      "analyses": 11,
+      "urgents": 1,
       "importants": 7,
-      "info": 1,
-      "ignores": 1,
-      "supprimes": 1,
-      "gardes_pub_a_verifier": 7,
+      "info": 2,
+      "ignores": 3,
+      "supprimes": 3,
+      "gardes_pub_a_verifier": 8,
       "mal_classes": 0
     },
     "items": [
-      {
-        "id": "m-1a273d070899317a",
-        "priorite": "urgent",
-        "expediteur": "leboncoin",
-        "objet": "Plus que 24h pour accepter l'offre de prix",
-        "resume": "Un acheteur t'a fait une offre d'achat à 70 € sur leboncoin, elle expire dans 24 h. Non classé (pas une pub).",
-        "action": "Accepter ou refuser l'offre sur leboncoin",
-        "echeance": "2026-12-15",
-        "recu_le": "2026-12-14T10:09:17+01:00",
-        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884542069496164730"
-      },
       {
         "id": "m-1a26677d2838987e",
         "priorite": "urgent",
@@ -785,6 +774,17 @@
         "echeance": null,
         "recu_le": "2026-11-26T14:44:09+01:00",
         "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1882928606909968610"
+      },
+      {
+        "id": "m-1a27efd349b850ed",
+        "priorite": "info",
+        "expediteur": "Cdiscount",
+        "objet": "Adrien, 5€ pour revenir faire un tour ?",
+        "resume": "Bon de réduction de 5 € proposé par Cdiscount (conditions et date d'expiration non visibles). Gardé dans « pub à vérifier ».",
+        "action": "Vérifier le bon si un achat Cdiscount est prévu",
+        "echeance": null,
+        "recu_le": "2026-12-16T14:14:11+01:00",
+        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884738659831795949"
       }
     ]
   },
