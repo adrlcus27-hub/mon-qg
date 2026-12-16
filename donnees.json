@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-16T07:56:00+01:00",
+    "derniere_mise_a_jour": "2026-12-16T11:12:00+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -663,16 +663,16 @@
     "notes": "Lardons entamés : à finir dimanche soir (riz sauté au kimchi), à jeter si ouverts depuis plus de 3-4 jours ou date dépassée. Kimchi : vérifier l'étiquette (pas de crevettes ni de fruits de mer)."
   },
   "mails": {
-    "dernier_tri": "2026-12-16T06:12:00+01:00",
+    "dernier_tri": "2026-12-16T11:12:00+01:00",
     "intervalle_heures": 5,
     "stats": {
-      "analyses": 7,
+      "analyses": 8,
       "urgents": 2,
-      "importants": 6,
-      "info": 2,
+      "importants": 7,
+      "info": 1,
       "ignores": 1,
       "supprimes": 1,
-      "gardes_pub_a_verifier": 6,
+      "gardes_pub_a_verifier": 7,
       "mal_classes": 0
     },
     "items": [
@@ -697,6 +697,17 @@
         "echeance": null,
         "recu_le": "2026-12-11T19:57:38+01:00",
         "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884307281344501886"
+      },
+      {
+        "id": "m-1a27d965b0f79080",
+        "priorite": "important",
+        "expediteur": "Uber Eats",
+        "objet": "Utilisez vite votre promotion !",
+        "resume": "Réduction personnelle de -30 % sur la prochaine commande Uber Eats (20 € min., 20 € de remise max.), expire le 18/12. Gardé dans « pub à vérifier ».",
+        "action": "Utiliser la promo avant le 18/12 si besoin",
+        "echeance": "2026-12-18",
+        "recu_le": "2026-12-16T07:42:15+01:00",
+        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884713999861780608"
       },
       {
         "id": "m-1a27763e0483903d",
@@ -763,17 +774,6 @@
         "echeance": null,
         "recu_le": "2026-11-30T19:34:27+01:00",
         "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1883309256556120090"
-      },
-      {
-        "id": "m-1a12174244acf497",
-        "priorite": "info",
-        "expediteur": "Pablo Limo (limoseries.com)",
-        "objet": "il granello 1.2 is out :)",
-        "resume": "Mise à jour gratuite d'Il Granello 1.2 (logiciel acheté). Gardé dans « pub à vérifier ».",
-        "action": "Télécharger la mise à jour",
-        "echeance": null,
-        "recu_le": "2026-10-09T18:17:02+02:00",
-        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1878589567954384023"
       },
       {
         "id": "m-1a218197804a30e2",
