@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-17T07:57:00+01:00",
+    "derniere_mise_a_jour": "2026-12-17T11:12:00+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -679,17 +679,17 @@
     "notes": "Lardons entamés : à finir dimanche soir (riz sauté au kimchi), à jeter si ouverts depuis plus de 3-4 jours ou date dépassée. Kimchi : vérifier l'étiquette (pas de crevettes ni de fruits de mer)."
   },
   "mails": {
-    "dernier_tri": "2026-12-17T06:12:00+01:00",
+    "dernier_tri": "2026-12-17T11:12:00+01:00",
     "intervalle_heures": 5,
     "stats": {
       "analyses": 10,
       "urgents": 1,
       "importants": 7,
-      "info": 2,
-      "ignores": 1,
-      "supprimes": 1,
-      "gardes_pub_a_verifier": 9,
-      "mal_classes": 0
+      "info": 0,
+      "ignores": 0,
+      "supprimes": 3,
+      "gardes_pub_a_verifier": 6,
+      "mal_classes": 1
     },
     "items": [
       {
@@ -704,15 +704,15 @@
         "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884307281344501886"
       },
       {
-        "id": "m-1a27d965b0f79080",
+        "id": "m-1a2828834b114706",
         "priorite": "important",
-        "expediteur": "Uber Eats",
-        "objet": "Utilisez vite votre promotion !",
-        "resume": "Réduction personnelle de -30 % sur la prochaine commande Uber Eats (20 € min., 20 € de remise max.), expire le 18/12. Gardé dans « pub à vérifier ».",
-        "action": "Utiliser la promo avant le 18/12 si besoin",
-        "echeance": "2026-12-18",
-        "recu_le": "2026-12-16T07:42:15+01:00",
-        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884713999861780608"
+        "expediteur": "Sosh",
+        "objet": "Votre facture Internet est disponible",
+        "resume": "Facture Internet Sosh du 14/12/2026 disponible en ligne. Classée dans « factures & paiements ».",
+        "action": "Consulter la facture sur l'espace client Sosh",
+        "echeance": null,
+        "recu_le": "2026-12-17T06:44:53+01:00",
+        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884800988419802886"
       },
       {
         "id": "m-1a27763e0483903d",
@@ -779,28 +779,6 @@
         "echeance": null,
         "recu_le": "2026-11-30T19:34:27+01:00",
         "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1883309256556120090"
-      },
-      {
-        "id": "m-1a27efd349b850ed",
-        "priorite": "info",
-        "expediteur": "Cdiscount",
-        "objet": "Adrien, 5€ pour revenir faire un tour ?",
-        "resume": "Bon de réduction de 5 € proposé par Cdiscount (conditions et date d'expiration non visibles). Gardé dans « pub à vérifier ».",
-        "action": "Vérifier le bon si un achat Cdiscount est prévu",
-        "echeance": null,
-        "recu_le": "2026-12-16T14:14:11+01:00",
-        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884738659831795949"
-      },
-      {
-        "id": "m-1a27fcc2ebb6903e",
-        "priorite": "info",
-        "expediteur": "Veepee",
-        "objet": "Psst… on vous offre 10€",
-        "resume": "Bon de 10 € proposé par Veepee (conditions et date d'expiration non visibles). Gardé dans « pub à vérifier » par prudence.",
-        "action": "Vérifier le bon si un achat Veepee est prévu",
-        "echeance": null,
-        "recu_le": "2026-12-16T18:00:16+01:00",
-        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884752883186307134"
       }
     ]
   },
