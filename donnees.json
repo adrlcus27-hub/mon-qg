@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-17T11:12:00+01:00",
+    "derniere_mise_a_jour": "2026-12-17T16:12:00+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -679,17 +679,17 @@
     "notes": "Lardons entamés : à finir dimanche soir (riz sauté au kimchi), à jeter si ouverts depuis plus de 3-4 jours ou date dépassée. Kimchi : vérifier l'étiquette (pas de crevettes ni de fruits de mer)."
   },
   "mails": {
-    "dernier_tri": "2026-12-17T11:12:00+01:00",
+    "dernier_tri": "2026-12-17T16:12:00+01:00",
     "intervalle_heures": 5,
     "stats": {
-      "analyses": 10,
+      "analyses": 16,
       "urgents": 1,
-      "importants": 7,
+      "importants": 9,
       "info": 0,
       "ignores": 0,
-      "supprimes": 3,
-      "gardes_pub_a_verifier": 6,
-      "mal_classes": 1
+      "supprimes": 8,
+      "gardes_pub_a_verifier": 8,
+      "mal_classes": 0
     },
     "items": [
       {
@@ -702,6 +702,28 @@
         "echeance": null,
         "recu_le": "2026-12-11T19:57:38+01:00",
         "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884307281344501886"
+      },
+      {
+        "id": "m-1a2842dee9c7ee92",
+        "priorite": "important",
+        "expediteur": "TikTok (xela)",
+        "objet": "xela t'a envoyé un message",
+        "resume": "Message d'une personne (xela) sur TikTok. Gardé dans « pub à vérifier ».",
+        "action": "Répondre sur TikTok si besoin",
+        "echeance": null,
+        "recu_le": "2026-12-17T14:25:31+01:00",
+        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884829969226919570"
+      },
+      {
+        "id": "m-1a283980ad0a63a1",
+        "priorite": "important",
+        "expediteur": "Spendesk (recrutement)",
+        "objet": "Pouvons-nous vous garder dans notre vivier de talents?",
+        "resume": "Spendesk demande ton accord pour garder ton profil dans son vivier de talents. Gardé dans « pub à vérifier ».",
+        "action": "Accepter ou refuser selon ton intérêt",
+        "echeance": null,
+        "recu_le": "2026-12-17T11:41:48+01:00",
+        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884819668876288929"
       },
       {
         "id": "m-1a2828834b114706",
