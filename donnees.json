@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-18T01:12:00+01:00",
+    "derniere_mise_a_jour": "2026-12-18T05:56:00+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -289,6 +289,22 @@
             "fin": "18:00",
             "titre": "Travail",
             "categorie": "travail"
+          }
+        ],
+        "priorites": []
+      },
+      "2026-12-25": {
+        "creneaux": [
+          {
+            "debut": "00:00",
+            "titre": "Journée entière · Noël",
+            "categorie": "autre"
+          },
+          {
+            "debut": "05:00",
+            "fin": "06:00",
+            "titre": "Salle de sport",
+            "categorie": "sante"
           }
         ],
         "priorites": []
