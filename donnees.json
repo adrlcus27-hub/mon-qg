@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-18T16:12:00+01:00",
+    "derniere_mise_a_jour": "2026-12-18T21:12:00+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -695,16 +695,16 @@
     "notes": "Lardons entamés : à finir dimanche soir (riz sauté au kimchi), à jeter si ouverts depuis plus de 3-4 jours ou date dépassée. Kimchi : vérifier l'étiquette (pas de crevettes ni de fruits de mer)."
   },
   "mails": {
-    "dernier_tri": "2026-12-18T16:12:00+01:00",
+    "dernier_tri": "2026-12-18T21:12:00+01:00",
     "intervalle_heures": 5,
     "stats": {
-      "analyses": 12,
+      "analyses": 15,
       "urgents": 1,
       "importants": 8,
       "info": 1,
-      "ignores": 3,
-      "supprimes": 3,
-      "gardes_pub_a_verifier": 9,
+      "ignores": 4,
+      "supprimes": 4,
+      "gardes_pub_a_verifier": 10,
       "mal_classes": 0
     },
     "items": [
@@ -729,6 +729,17 @@
         "echeance": null,
         "recu_le": "2026-12-17T18:26:26+01:00",
         "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884845125608078417"
+      },
+      {
+        "id": "m-1a28a87260bd5875",
+        "priorite": "important",
+        "expediteur": "LinkedIn",
+        "objet": "Vous avez 1 invitation en attente",
+        "resume": "Nouvelle relance : une personne a pris contact avec toi sur LinkedIn (invitation en attente). Gardé dans « pub à vérifier ».",
+        "action": "Accepter ou ignorer l'invitation sur LinkedIn",
+        "echeance": null,
+        "recu_le": "2026-12-18T20:00:42+01:00",
+        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884941653257312373"
       },
       {
         "id": "m-1a2842dee9c7ee92",
@@ -775,17 +786,6 @@
         "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884604977813622845"
       },
       {
-        "id": "m-1a275f08794e6cff",
-        "priorite": "important",
-        "expediteur": "LinkedIn",
-        "objet": "Vous avez 1 invitation en attente",
-        "resume": "Une personne a pris contact avec toi sur LinkedIn (invitation en attente). Gardé dans « pub à vérifier ».",
-        "action": "Voir l'invitation sur LinkedIn",
-        "echeance": null,
-        "recu_le": "2026-12-14T20:03:46+01:00",
-        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884579459077401855"
-      },
-      {
         "id": "m-1a254ac1aec25db4",
         "priorite": "important",
         "expediteur": "Votre Assurance Maladie",
@@ -808,15 +808,15 @@
         "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884148128240715801"
       },
       {
-        "id": "m-1a284cca1b4cc503",
+        "id": "m-1a289d022003a417",
         "priorite": "info",
-        "expediteur": "Trade Republic",
-        "objet": "Votre taux d'intérêt passe à 2,75 %",
-        "resume": "Changement du taux d'intérêt sur tes liquidités Trade Republic. Gardé dans « pub à vérifier ».",
+        "expediteur": "Maman (Marc LUCAS)",
+        "objet": "Fwd: Raku Suisan (avis), Caretta Shiodome,... - Dernières informations du Japon",
+        "resume": "Ta mère te transfère une newsletter Kanpai avec des photos des illuminations de Noël de la baie de Tokyo. Laissé dans la boîte de réception.",
         "action": null,
         "echeance": null,
-        "recu_le": "2026-12-17T17:18:51+01:00",
-        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884840874979673347"
+        "recu_le": "2026-12-18T16:40:48+01:00",
+        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884929076507157527"
       }
     ]
   },
