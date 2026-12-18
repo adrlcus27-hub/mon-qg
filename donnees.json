@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-17T21:12:00+01:00",
+    "derniere_mise_a_jour": "2026-12-18T01:12:00+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -679,17 +679,17 @@
     "notes": "Lardons entamés : à finir dimanche soir (riz sauté au kimchi), à jeter si ouverts depuis plus de 3-4 jours ou date dépassée. Kimchi : vérifier l'étiquette (pas de crevettes ni de fruits de mer)."
   },
   "mails": {
-    "dernier_tri": "2026-12-17T21:12:00+01:00",
+    "dernier_tri": "2026-12-18T01:12:00+01:00",
     "intervalle_heures": 5,
     "stats": {
-      "analyses": 13,
+      "analyses": 11,
       "urgents": 1,
-      "importants": 9,
-      "info": 0,
+      "importants": 8,
+      "info": 1,
       "ignores": 0,
-      "supprimes": 3,
+      "supprimes": 2,
       "gardes_pub_a_verifier": 9,
-      "mal_classes": 1
+      "mal_classes": 0
     },
     "items": [
       {
