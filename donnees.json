@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-19T01:12:00+01:00",
+    "derniere_mise_a_jour": "2026-12-19T05:58:00+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -305,6 +305,29 @@
             "fin": "06:00",
             "titre": "Salle de sport",
             "categorie": "sante"
+          }
+        ],
+        "priorites": []
+      },
+      "2026-12-26": {
+        "creneaux": [
+          {
+            "debut": "14:15",
+            "fin": "15:15",
+            "titre": "BIA – Ch. III · p. 112–113 (l'hélice)",
+            "categorie": "etude"
+          },
+          {
+            "debut": "16:00",
+            "fin": "16:30",
+            "titre": "Couture",
+            "categorie": "perso"
+          },
+          {
+            "debut": "16:45",
+            "fin": "18:45",
+            "titre": "FL Studio",
+            "categorie": "perso"
           }
         ],
         "priorites": []
