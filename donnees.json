@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-18T21:12:00+01:00",
+    "derniere_mise_a_jour": "2026-12-19T01:12:00+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -695,17 +695,17 @@
     "notes": "Lardons entamés : à finir dimanche soir (riz sauté au kimchi), à jeter si ouverts depuis plus de 3-4 jours ou date dépassée. Kimchi : vérifier l'étiquette (pas de crevettes ni de fruits de mer)."
   },
   "mails": {
-    "dernier_tri": "2026-12-18T21:12:00+01:00",
+    "dernier_tri": "2026-12-19T01:12:00+01:00",
     "intervalle_heures": 5,
     "stats": {
-      "analyses": 15,
+      "analyses": 12,
       "urgents": 1,
-      "importants": 8,
-      "info": 1,
-      "ignores": 4,
-      "supprimes": 4,
+      "importants": 9,
+      "info": 0,
+      "ignores": 1,
+      "supprimes": 1,
       "gardes_pub_a_verifier": 10,
-      "mal_classes": 0
+      "mal_classes": 1
     },
     "items": [
       {
@@ -718,6 +718,17 @@
         "echeance": null,
         "recu_le": "2026-12-11T19:57:38+01:00",
         "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884307281344501886"
+      },
+      {
+        "id": "m-1a28b6762907aa49",
+        "priorite": "important",
+        "expediteur": "Votre Assurance Maladie",
+        "objet": "Rappel : Une information importante vous attend dans la messagerie de votre compte ameli.",
+        "resume": "Rappel : un message important non lu t'attend dans la messagerie ameli. Classé dans « administratif ».",
+        "action": "Lire le message sur ameli.fr",
+        "echeance": null,
+        "recu_le": "2026-12-19T00:05:04+01:00",
+        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884957062665316937"
       },
       {
         "id": "m-1a2850a7c87efc51",
@@ -806,17 +817,6 @@
         "echeance": null,
         "recu_le": "2026-12-10T01:47:57+01:00",
         "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884148128240715801"
-      },
-      {
-        "id": "m-1a289d022003a417",
-        "priorite": "info",
-        "expediteur": "Maman (Marc LUCAS)",
-        "objet": "Fwd: Raku Suisan (avis), Caretta Shiodome,... - Dernières informations du Japon",
-        "resume": "Ta mère te transfère une newsletter Kanpai avec des photos des illuminations de Noël de la baie de Tokyo. Laissé dans la boîte de réception.",
-        "action": null,
-        "echeance": null,
-        "recu_le": "2026-12-18T16:40:48+01:00",
-        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884929076507157527"
       }
     ]
   },
