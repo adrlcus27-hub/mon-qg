@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-19T11:12:00+01:00",
+    "derniere_mise_a_jour": "2026-12-19T16:12:00+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -718,16 +718,16 @@
     "notes": "Lardons entamés : à finir dimanche soir (riz sauté au kimchi), à jeter si ouverts depuis plus de 3-4 jours ou date dépassée. Kimchi : vérifier l'étiquette (pas de crevettes ni de fruits de mer)."
   },
   "mails": {
-    "dernier_tri": "2026-12-19T11:12:00+01:00",
+    "dernier_tri": "2026-12-19T16:12:00+01:00",
     "intervalle_heures": 5,
     "stats": {
-      "analyses": 15,
+      "analyses": 7,
       "urgents": 1,
-      "importants": 9,
-      "info": 0,
-      "ignores": 5,
-      "supprimes": 5,
-      "gardes_pub_a_verifier": 10,
+      "importants": 6,
+      "info": 3,
+      "ignores": 1,
+      "supprimes": 1,
+      "gardes_pub_a_verifier": 5,
       "mal_classes": 0
     },
     "items": [
@@ -763,39 +763,6 @@
         "echeance": null,
         "recu_le": "2026-12-17T18:26:26+01:00",
         "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884845125608078417"
-      },
-      {
-        "id": "m-1a28a87260bd5875",
-        "priorite": "important",
-        "expediteur": "LinkedIn",
-        "objet": "Vous avez 1 invitation en attente",
-        "resume": "Nouvelle relance : une personne a pris contact avec toi sur LinkedIn (invitation en attente). Gardé dans « pub à vérifier ».",
-        "action": "Accepter ou ignorer l'invitation sur LinkedIn",
-        "echeance": null,
-        "recu_le": "2026-12-18T20:00:42+01:00",
-        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884941653257312373"
-      },
-      {
-        "id": "m-1a2842dee9c7ee92",
-        "priorite": "important",
-        "expediteur": "TikTok (xela)",
-        "objet": "xela t'a envoyé un message",
-        "resume": "Message d'une personne (xela) sur TikTok. Gardé dans « pub à vérifier ».",
-        "action": "Répondre sur TikTok si besoin",
-        "echeance": null,
-        "recu_le": "2026-12-17T14:25:31+01:00",
-        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884829969226919570"
-      },
-      {
-        "id": "m-1a283980ad0a63a1",
-        "priorite": "important",
-        "expediteur": "Spendesk (recrutement)",
-        "objet": "Pouvons-nous vous garder dans notre vivier de talents?",
-        "resume": "Spendesk demande ton accord pour garder ton profil dans son vivier de talents. Gardé dans « pub à vérifier ».",
-        "action": "Accepter ou refuser selon ton intérêt",
-        "echeance": null,
-        "recu_le": "2026-12-17T11:41:48+01:00",
-        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884819668876288929"
       },
       {
         "id": "m-1a2828834b114706",
@@ -840,6 +807,39 @@
         "echeance": null,
         "recu_le": "2026-12-10T01:47:57+01:00",
         "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884148128240715801"
+      },
+      {
+        "id": "m-1a22dbca673b881a",
+        "priorite": "info",
+        "expediteur": "Pablo Limo (limoseries.com)",
+        "objet": "Il Granello 1.3 is out!",
+        "resume": "Mise à jour gratuite du plugin Il Granello acheté. Gardé dans « pub à vérifier ».",
+        "action": "Télécharger la mise à jour",
+        "echeance": null,
+        "recu_le": "2026-11-30T19:34:27+01:00",
+        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1883309256556120090"
+      },
+      {
+        "id": "m-1a23af5ec38edbf5",
+        "priorite": "info",
+        "expediteur": "Collective",
+        "objet": "[Adrien x Taste] Nouvelle opportunité",
+        "resume": "Offre de stage « Chargé de développement » proposée. Gardé dans « pub à vérifier ».",
+        "action": "Voir l'offre si intéressant",
+        "echeance": null,
+        "recu_le": "2026-12-03T09:12:04+01:00",
+        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1883541890713705461"
+      },
+      {
+        "id": "m-1a218197804a30e2",
+        "priorite": "info",
+        "expediteur": "L'Identité Numérique La Poste",
+        "objet": "Application Android : disponible sur les versions 13 et plus",
+        "resume": "L'appli Identité Numérique exige désormais Android 13 ou plus. Gardé dans « pub à vérifier ».",
+        "action": null,
+        "echeance": null,
+        "recu_le": "2026-11-26T14:44:09+01:00",
+        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1882928606909968610"
       }
     ]
   },
