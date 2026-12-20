@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-20T01:12:00+01:00",
+    "derniere_mise_a_jour": "2026-12-20T05:57:00+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -40,163 +40,8 @@
     }
   ],
   "planning": {
-    "semaine_du": "2026-12-14",
+    "semaine_du": "2026-12-21",
     "jours": {
-      "2026-12-14": {
-        "creneaux": [
-          {
-            "debut": "05:00",
-            "fin": "06:00",
-            "titre": "Salle de sport",
-            "categorie": "sante"
-          },
-          {
-            "debut": "07:00",
-            "fin": "07:45",
-            "titre": "BIA – Ch. III · p. 91–92",
-            "categorie": "etude"
-          },
-          {
-            "debut": "08:50",
-            "fin": "18:00",
-            "titre": "Travail",
-            "categorie": "travail"
-          },
-          {
-            "debut": "18:45",
-            "fin": "19:45",
-            "titre": "AMF – Examen blanc (1/2)",
-            "categorie": "etude"
-          },
-          {
-            "debut": "19:45",
-            "fin": "20:45",
-            "titre": "AMF – Examen blanc (2/2)",
-            "categorie": "etude"
-          }
-        ],
-        "priorites": []
-      },
-      "2026-12-15": {
-        "creneaux": [
-          {
-            "debut": "08:50",
-            "fin": "12:30",
-            "titre": "Travail",
-            "categorie": "travail"
-          },
-          {
-            "debut": "14:00",
-            "fin": "15:00",
-            "titre": "AMF – Examen blanc (1/2)",
-            "categorie": "etude"
-          },
-          {
-            "debut": "15:15",
-            "fin": "16:15",
-            "titre": "AMF – Examen blanc (2/2)",
-            "categorie": "etude"
-          },
-          {
-            "debut": "16:30",
-            "fin": "17:15",
-            "titre": "BIA – Ch. III · p. 93–94",
-            "categorie": "etude"
-          }
-        ],
-        "priorites": []
-      },
-      "2026-12-16": {
-        "creneaux": [
-          {
-            "debut": "00:00",
-            "titre": "Journée entière · 🎯 EXAMEN AMF (2e passage)",
-            "categorie": "etude"
-          },
-          {
-            "debut": "08:50",
-            "fin": "18:00",
-            "titre": "Travail",
-            "categorie": "travail"
-          },
-          {
-            "debut": "18:45",
-            "fin": "19:30",
-            "titre": "BIA – Ch. III · p. 95–97",
-            "categorie": "etude"
-          }
-        ],
-        "priorites": []
-      },
-      "2026-12-17": {
-        "creneaux": [
-          {
-            "debut": "08:50",
-            "fin": "18:00",
-            "titre": "Travail",
-            "categorie": "travail"
-          },
-          {
-            "debut": "18:45",
-            "fin": "19:30",
-            "titre": "BIA – Ch. III · p. 95–97",
-            "categorie": "etude"
-          }
-        ],
-        "priorites": []
-      },
-      "2026-12-18": {
-        "creneaux": [
-          {
-            "debut": "05:00",
-            "fin": "06:00",
-            "titre": "Salle de sport",
-            "categorie": "sante"
-          },
-          {
-            "debut": "07:00",
-            "fin": "07:45",
-            "titre": "BIA – Ch. III · p. 98–100",
-            "categorie": "etude"
-          },
-          {
-            "debut": "08:50",
-            "fin": "18:00",
-            "titre": "Travail",
-            "categorie": "travail"
-          }
-        ],
-        "priorites": []
-      },
-      "2026-12-19": {
-        "creneaux": [
-          {
-            "debut": "13:30",
-            "fin": "13:45",
-            "titre": "📄 Envoyer les documents pour le RDV IMAGIR",
-            "categorie": "perso"
-          },
-          {
-            "debut": "14:15",
-            "fin": "15:15",
-            "titre": "BIA – Ch. III · p. 101–104",
-            "categorie": "etude"
-          },
-          {
-            "debut": "16:00",
-            "fin": "16:30",
-            "titre": "Couture",
-            "categorie": "perso"
-          },
-          {
-            "debut": "16:45",
-            "fin": "18:45",
-            "titre": "FL Studio",
-            "categorie": "perso"
-          }
-        ],
-        "priorites": []
-      },
       "2026-12-20": {
         "creneaux": [
           {
@@ -326,6 +171,23 @@
           {
             "debut": "16:45",
             "fin": "18:45",
+            "titre": "FL Studio",
+            "categorie": "perso"
+          }
+        ],
+        "priorites": []
+      },
+      "2026-12-27": {
+        "creneaux": [
+          {
+            "debut": "17:00",
+            "fin": "17:30",
+            "titre": "Couture",
+            "categorie": "perso"
+          },
+          {
+            "debut": "17:30",
+            "fin": "19:30",
             "titre": "FL Studio",
             "categorie": "perso"
           }
