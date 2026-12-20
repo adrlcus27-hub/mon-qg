@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-19T22:30:00+01:00",
+    "derniere_mise_a_jour": "2026-12-20T01:12:00+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -685,16 +685,16 @@
     "notes": "Épinards : à utiliser en premier (omelette dimanche soir + bolognaise de mardi). Frais : jeter si les feuilles sont visqueuses, noircies ou sentent mauvais. Beurre non utilisé dans le plan (lactose) : on cuisine à l'huile d'olive."
   },
   "mails": {
-    "dernier_tri": "2026-12-19T21:12:00+01:00",
+    "dernier_tri": "2026-12-20T01:12:00+01:00",
     "intervalle_heures": 5,
     "stats": {
       "analyses": 7,
       "urgents": 1,
       "importants": 6,
       "info": 3,
-      "ignores": 2,
-      "supprimes": 2,
-      "gardes_pub_a_verifier": 5,
+      "ignores": 1,
+      "supprimes": 1,
+      "gardes_pub_a_verifier": 6,
       "mal_classes": 0
     },
     "items": [
