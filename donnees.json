@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-21T16:12:00+01:00",
+    "derniere_mise_a_jour": "2026-12-21T21:13:00+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -553,17 +553,17 @@
     "notes": "Épinards : à utiliser en premier (omelette dimanche soir + bolognaise de mardi). Frais : jeter si les feuilles sont visqueuses, noircies ou sentent mauvais. Beurre non utilisé dans le plan (lactose) : on cuisine à l'huile d'olive."
   },
   "mails": {
-    "dernier_tri": "2026-12-21T16:12:00+01:00",
+    "dernier_tri": "2026-12-21T21:13:00+01:00",
     "intervalle_heures": 5,
     "stats": {
-      "analyses": 5,
+      "analyses": 12,
       "urgents": 1,
-      "importants": 6,
-      "info": 3,
-      "ignores": 0,
-      "supprimes": 0,
-      "gardes_pub_a_verifier": 5,
-      "mal_classes": 0
+      "importants": 7,
+      "info": 2,
+      "ignores": 5,
+      "supprimes": 5,
+      "gardes_pub_a_verifier": 6,
+      "mal_classes": 1
     },
     "items": [
       {
@@ -575,7 +575,18 @@
         "action": "Libérer de l'espace ou changer de forfait iCloud",
         "echeance": null,
         "recu_le": "2026-12-11T19:57:38+01:00",
-        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884307281344501886"
+        "lien": "https://mail.google.com/mail/#all/thread-f:1884307281344501886"
+      },
+      {
+        "id": "m-1a299cfef22bc324",
+        "priorite": "important",
+        "expediteur": "GitHub",
+        "objet": "[GitHub] Your fine-grained personal access token is about to expire",
+        "resume": "Un jeton d'accès GitHub expire dans 7 jours. Classé dans « administratif ».",
+        "action": "Le renouveler sur GitHub s'il sert encore",
+        "echeance": "2026-12-28",
+        "recu_le": "2026-12-21T19:14:29+01:00",
+        "lien": "https://mail.google.com/mail/#all/thread-f:1885210537829843748"
       },
       {
         "id": "m-1a28b6762907aa49",
@@ -586,7 +597,7 @@
         "action": "Lire le message sur ameli.fr",
         "echeance": null,
         "recu_le": "2026-12-19T00:05:04+01:00",
-        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884957062665316937"
+        "lien": "https://mail.google.com/mail/#all/thread-f:1884957062665316937"
       },
       {
         "id": "m-1a2850a7c87efc51",
@@ -597,7 +608,7 @@
         "action": "Vérifier l'achat",
         "echeance": null,
         "recu_le": "2026-12-17T18:26:26+01:00",
-        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884845125608078417"
+        "lien": "https://mail.google.com/mail/#all/thread-f:1884845125608078417"
       },
       {
         "id": "m-1a2828834b114706",
@@ -608,7 +619,7 @@
         "action": "Consulter la facture sur l'espace client Sosh",
         "echeance": null,
         "recu_le": "2026-12-17T06:44:53+01:00",
-        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884800988419802886"
+        "lien": "https://mail.google.com/mail/#all/thread-f:1884800988419802886"
       },
       {
         "id": "m-1a27763e0483903d",
@@ -619,7 +630,7 @@
         "action": "Lire le document sur ameli.fr",
         "echeance": null,
         "recu_le": "2026-12-15T02:49:21+01:00",
-        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884604977813622845"
+        "lien": "https://mail.google.com/mail/#all/thread-f:1884604977813622845"
       },
       {
         "id": "m-1a254ac1aec25db4",
@@ -630,7 +641,7 @@
         "action": "Lire la réponse sur ameli.fr",
         "echeance": null,
         "recu_le": "2026-12-08T07:36:12+01:00",
-        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1883994214845537716"
+        "lien": "https://mail.google.com/mail/#all/thread-f:1883994214845537716"
       },
       {
         "id": "m-1a25d6bd70014819",
@@ -641,7 +652,18 @@
         "action": "Mettre à jour FL Studio",
         "echeance": null,
         "recu_le": "2026-12-10T01:47:57+01:00",
-        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1884148128240715801"
+        "lien": "https://mail.google.com/mail/#all/thread-f:1884148128240715801"
+      },
+      {
+        "id": "m-1a299fd62857b6e3",
+        "priorite": "info",
+        "expediteur": "LinkedIn",
+        "objet": "Vous avez 1 invitation en attente",
+        "resume": "Une personne souhaite entrer en contact sur LinkedIn. Gardé dans « pub à vérifier ».",
+        "action": "Voir l'invitation",
+        "echeance": null,
+        "recu_le": "2026-12-21T20:04:09+01:00",
+        "lien": "https://mail.google.com/mail/#all/thread-f:1885213661179918051"
       },
       {
         "id": "m-1a22dbca673b881a",
@@ -652,29 +674,7 @@
         "action": "Télécharger la mise à jour",
         "echeance": null,
         "recu_le": "2026-11-30T19:34:27+01:00",
-        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1883309256556120090"
-      },
-      {
-        "id": "m-1a23af5ec38edbf5",
-        "priorite": "info",
-        "expediteur": "Collective",
-        "objet": "[Adrien x Taste] Nouvelle opportunité",
-        "resume": "Offre de stage « Chargé de développement » proposée. Gardé dans « pub à vérifier ».",
-        "action": "Voir l'offre si intéressant",
-        "echeance": null,
-        "recu_le": "2026-12-03T09:12:04+01:00",
-        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1883541890713705461"
-      },
-      {
-        "id": "m-1a218197804a30e2",
-        "priorite": "info",
-        "expediteur": "L'Identité Numérique La Poste",
-        "objet": "Application Android : disponible sur les versions 13 et plus",
-        "resume": "L'appli Identité Numérique exige désormais Android 13 ou plus. Gardé dans « pub à vérifier ».",
-        "action": null,
-        "echeance": null,
-        "recu_le": "2026-11-26T14:44:09+01:00",
-        "lien": "https://mail.google.com/mail/?authuser=adr.lcus27@gmail.com#all/thread-f:1882928606909968610"
+        "lien": "https://mail.google.com/mail/#all/thread-f:1883309256556120090"
       }
     ]
   },
