@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-21T01:12:00+01:00",
+    "derniere_mise_a_jour": "2026-12-21T05:55:51+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -42,31 +42,8 @@
   "planning": {
     "semaine_du": "2026-12-21",
     "jours": {
-      "2026-12-20": {
-        "creneaux": [
-          {
-            "debut": "17:00",
-            "fin": "17:30",
-            "titre": "Couture",
-            "categorie": "perso"
-          },
-          {
-            "debut": "17:30",
-            "fin": "19:30",
-            "titre": "FL Studio",
-            "categorie": "perso"
-          }
-        ],
-        "priorites": []
-      },
       "2026-12-21": {
         "creneaux": [
-          {
-            "debut": "05:00",
-            "fin": "06:00",
-            "titre": "Salle de sport",
-            "categorie": "sante"
-          },
           {
             "debut": "07:00",
             "fin": "07:45",
@@ -84,6 +61,12 @@
       },
       "2026-12-22": {
         "creneaux": [
+          {
+            "debut": "05:00",
+            "fin": "06:00",
+            "titre": "Salle de sport",
+            "categorie": "sante"
+          },
           {
             "debut": "08:50",
             "fin": "12:30",
@@ -190,6 +173,29 @@
             "fin": "19:30",
             "titre": "FL Studio",
             "categorie": "perso"
+          }
+        ],
+        "priorites": []
+      },
+      "2026-12-28": {
+        "creneaux": [
+          {
+            "debut": "05:00",
+            "fin": "06:00",
+            "titre": "Salle de sport",
+            "categorie": "sante"
+          },
+          {
+            "debut": "07:00",
+            "fin": "07:45",
+            "titre": "BIA – Ch. III · p. 114–115",
+            "categorie": "etude"
+          },
+          {
+            "debut": "08:50",
+            "fin": "18:00",
+            "titre": "Travail",
+            "categorie": "travail"
           }
         ],
         "priorites": []
