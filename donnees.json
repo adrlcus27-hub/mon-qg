@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-22T01:13:00+01:00",
+    "derniere_mise_a_jour": "2026-12-22T05:55:52+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -196,6 +196,29 @@
             "fin": "18:00",
             "titre": "Travail",
             "categorie": "travail"
+          }
+        ],
+        "priorites": []
+      },
+      "2026-12-29": {
+        "creneaux": [
+          {
+            "debut": "08:50",
+            "fin": "12:30",
+            "titre": "Travail",
+            "categorie": "travail"
+          },
+          {
+            "debut": "14:00",
+            "fin": "15:30",
+            "titre": "BIA – Ch. III · p. 116–117 (turboréacteurs)",
+            "categorie": "etude"
+          },
+          {
+            "debut": "15:45",
+            "fin": "16:15",
+            "titre": "Couture",
+            "categorie": "perso"
           }
         ],
         "priorites": []
