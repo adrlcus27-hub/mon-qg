@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-22T11:12:44+01:00",
+    "derniere_mise_a_jour": "2026-12-22T16:13:08+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -576,16 +576,16 @@
     "notes": "Épinards : à utiliser en premier (omelette dimanche soir + bolognaise de mardi). Frais : jeter si les feuilles sont visqueuses, noircies ou sentent mauvais. Beurre non utilisé dans le plan (lactose) : on cuisine à l'huile d'olive."
   },
   "mails": {
-    "dernier_tri": "2026-12-22T11:12:44+01:00",
+    "dernier_tri": "2026-12-22T16:13:08+01:00",
     "intervalle_heures": 5,
     "stats": {
-      "analyses": 9,
+      "analyses": 11,
       "urgents": 1,
       "importants": 7,
-      "info": 1,
+      "info": 2,
       "ignores": 4,
       "supprimes": 4,
-      "gardes_pub_a_verifier": 5,
+      "gardes_pub_a_verifier": 7,
       "mal_classes": 0
     },
     "items": [
@@ -676,6 +676,17 @@
         "echeance": null,
         "recu_le": "2026-12-10T01:47:57+01:00",
         "lien": "https://mail.google.com/mail/#all/thread-f:1884148128240715801"
+      },
+      {
+        "id": "m-1a29e3fa285b4770",
+        "priorite": "info",
+        "expediteur": "Cdiscount",
+        "objet": "Votre bon de 5€ vous attend 😍",
+        "resume": "Bon d'achat de 5 € annoncé à ton nom, date d'expiration non précisée dans le mail. Gardé dans « pub à vérifier ».",
+        "action": "Vérifier le bon et sa date de fin sur Cdiscount",
+        "echeance": null,
+        "recu_le": "2026-12-22T15:54:58+01:00",
+        "lien": "https://mail.google.com/mail/#all/thread-f:1885288582589663088"
       },
       {
         "id": "m-1a22dbca673b881a",
