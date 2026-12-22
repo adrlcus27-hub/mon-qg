@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-22T07:56:10+01:00",
+    "derniere_mise_a_jour": "2026-12-22T11:12:44+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -576,16 +576,16 @@
     "notes": "Épinards : à utiliser en premier (omelette dimanche soir + bolognaise de mardi). Frais : jeter si les feuilles sont visqueuses, noircies ou sentent mauvais. Beurre non utilisé dans le plan (lactose) : on cuisine à l'huile d'olive."
   },
   "mails": {
-    "dernier_tri": "2026-12-22T06:12:46+01:00",
+    "dernier_tri": "2026-12-22T11:12:44+01:00",
     "intervalle_heures": 5,
     "stats": {
-      "analyses": 7,
+      "analyses": 9,
       "urgents": 1,
       "importants": 7,
-      "info": 2,
-      "ignores": 1,
-      "supprimes": 1,
-      "gardes_pub_a_verifier": 6,
+      "info": 1,
+      "ignores": 4,
+      "supprimes": 4,
+      "gardes_pub_a_verifier": 5,
       "mal_classes": 0
     },
     "items": [
@@ -676,17 +676,6 @@
         "echeance": null,
         "recu_le": "2026-12-10T01:47:57+01:00",
         "lien": "https://mail.google.com/mail/#all/thread-f:1884148128240715801"
-      },
-      {
-        "id": "m-1a299fd62857b6e3",
-        "priorite": "info",
-        "expediteur": "LinkedIn",
-        "objet": "Vous avez 1 invitation en attente",
-        "resume": "Une personne souhaite entrer en contact sur LinkedIn. Gardé dans « pub à vérifier ».",
-        "action": "Voir l'invitation",
-        "echeance": null,
-        "recu_le": "2026-12-21T20:04:09+01:00",
-        "lien": "https://mail.google.com/mail/#all/thread-f:1885213661179918051"
       },
       {
         "id": "m-1a22dbca673b881a",
