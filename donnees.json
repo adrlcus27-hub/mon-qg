@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-22T21:13:00+01:00",
+    "derniere_mise_a_jour": "2026-12-23T01:13:00+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -576,16 +576,16 @@
     "notes": "Épinards : à utiliser en premier (omelette dimanche soir + bolognaise de mardi). Frais : jeter si les feuilles sont visqueuses, noircies ou sentent mauvais. Beurre non utilisé dans le plan (lactose) : on cuisine à l'huile d'olive."
   },
   "mails": {
-    "dernier_tri": "2026-12-22T21:13:00+01:00",
+    "dernier_tri": "2026-12-23T01:13:00+01:00",
     "intervalle_heures": 5,
     "stats": {
-      "analyses": 17,
+      "analyses": 11,
       "urgents": 1,
-      "importants": 8,
-      "info": 1,
-      "ignores": 7,
-      "supprimes": 7,
-      "gardes_pub_a_verifier": 10,
+      "importants": 9,
+      "info": 0,
+      "ignores": 0,
+      "supprimes": 0,
+      "gardes_pub_a_verifier": 11,
       "mal_classes": 0
     },
     "items": [
@@ -599,6 +599,17 @@
         "echeance": null,
         "recu_le": "2026-12-11T19:57:38+01:00",
         "lien": "https://mail.google.com/mail/#all/thread-f:1884307281344501886"
+      },
+      {
+        "id": "m-1a29f6c55264fdd3",
+        "priorite": "important",
+        "expediteur": "leboncoin (messagerie)",
+        "objet": "Nouveau message pour \"AIRBUS. A380 : Michel FRAILE / Michel POLACCO. COMME NEUF\" sur leboncoin",
+        "resume": "Le vendeur du livre A380 à 9 € confirme la remise en main propre. Gardé dans « pub à vérifier ».",
+        "action": "Voir le lieu et l'heure dans la messagerie leboncoin",
+        "echeance": "2026-12-23",
+        "recu_le": "2026-12-22T21:39:19+01:00",
+        "lien": "https://mail.google.com/mail/#all/thread-f:1885309246382603731"
       },
       {
         "id": "m-1a29f0dbb5435e39",
@@ -687,17 +698,6 @@
         "echeance": null,
         "recu_le": "2026-12-10T01:47:57+01:00",
         "lien": "https://mail.google.com/mail/#all/thread-f:1884148128240715801"
-      },
-      {
-        "id": "m-1a29e3fa285b4770",
-        "priorite": "info",
-        "expediteur": "Cdiscount",
-        "objet": "Votre bon de 5€ vous attend 😍",
-        "resume": "Bon d'achat de 5 € annoncé à ton nom, date d'expiration non précisée dans le mail. Gardé dans « pub à vérifier ».",
-        "action": "Vérifier le bon et sa date de fin sur Cdiscount",
-        "echeance": null,
-        "recu_le": "2026-12-22T15:54:58+01:00",
-        "lien": "https://mail.google.com/mail/#all/thread-f:1885288582589663088"
       }
     ]
   },
