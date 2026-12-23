@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-23T11:13:01+01:00",
+    "derniere_mise_a_jour": "2026-12-23T16:13:21+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -593,16 +593,16 @@
     "notes": "Épinards : à utiliser en premier (omelette dimanche soir + bolognaise de mardi). Frais : jeter si les feuilles sont visqueuses, noircies ou sentent mauvais. Beurre non utilisé dans le plan (lactose) : on cuisine à l'huile d'olive."
   },
   "mails": {
-    "dernier_tri": "2026-12-23T11:13:01+01:00",
+    "dernier_tri": "2026-12-23T16:13:21+01:00",
     "intervalle_heures": 5,
     "stats": {
-      "analyses": 16,
+      "analyses": 15,
       "urgents": 1,
       "importants": 8,
       "info": 1,
-      "ignores": 3,
-      "supprimes": 3,
-      "gardes_pub_a_verifier": 13,
+      "ignores": 0,
+      "supprimes": 0,
+      "gardes_pub_a_verifier": 15,
       "mal_classes": 0
     },
     "items": [
@@ -706,15 +706,15 @@
         "lien": "https://mail.google.com/mail/#all/thread-f:1884148128240715801"
       },
       {
-        "id": "m-1a2a0c8b09e5fc64",
+        "id": "m-1a2a27c8707e4144",
         "priorite": "info",
-        "expediteur": "Aroma-Zone",
-        "objet": "Votre avantage fidélité vous attend : 12€ offerts*",
-        "resume": "Bon fidélité personnel : 12 € offerts dès 48 € d'achat, valable jusqu'au 04/01/2027. Code dans le mail. Gardé dans « pub à vérifier ».",
-        "action": "Utiliser le code avant le 4 janvier si besoin",
-        "echeance": "2027-01-04",
-        "recu_le": "2026-12-23T03:43:55+01:00",
-        "lien": "https://mail.google.com/mail/#all/thread-f:1885333185314028644"
+        "expediteur": "Cdiscount Avantages",
+        "objet": "Votre bon d’achat s’impatiente ⏳️",
+        "resume": "Bon d'achat Cdiscount encore valable 7 jours d'après le mail. Gardé dans « pub à vérifier ».",
+        "action": "Utiliser le bon avant le 30 décembre si besoin",
+        "echeance": "2026-12-30",
+        "recu_le": "2026-12-23T11:39:58+01:00",
+        "lien": "https://mail.google.com/mail/#all/thread-f:1885363135842238788"
       }
     ]
   },
