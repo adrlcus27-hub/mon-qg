@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-23T05:55:51+01:00",
+    "derniere_mise_a_jour": "2026-12-23T06:13:00+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -593,16 +593,16 @@
     "notes": "Épinards : à utiliser en premier (omelette dimanche soir + bolognaise de mardi). Frais : jeter si les feuilles sont visqueuses, noircies ou sentent mauvais. Beurre non utilisé dans le plan (lactose) : on cuisine à l'huile d'olive."
   },
   "mails": {
-    "dernier_tri": "2026-12-23T01:13:00+01:00",
+    "dernier_tri": "2026-12-23T06:13:00+01:00",
     "intervalle_heures": 5,
     "stats": {
-      "analyses": 11,
+      "analyses": 12,
       "urgents": 1,
-      "importants": 9,
-      "info": 0,
+      "importants": 8,
+      "info": 1,
       "ignores": 0,
       "supprimes": 0,
-      "gardes_pub_a_verifier": 11,
+      "gardes_pub_a_verifier": 12,
       "mal_classes": 0
     },
     "items": [
@@ -662,17 +662,6 @@
         "lien": "https://mail.google.com/mail/#all/thread-f:1884957062665316937"
       },
       {
-        "id": "m-1a2850a7c87efc51",
-        "priorite": "important",
-        "expediteur": "Apple",
-        "objet": "Votre reçu Apple",
-        "resume": "Reçu d'achat Apple du 17/12/2026. Classé dans « apple ».",
-        "action": "Vérifier l'achat",
-        "echeance": null,
-        "recu_le": "2026-12-17T18:26:26+01:00",
-        "lien": "https://mail.google.com/mail/#all/thread-f:1884845125608078417"
-      },
-      {
         "id": "m-1a2828834b114706",
         "priorite": "important",
         "expediteur": "Sosh",
@@ -715,6 +704,17 @@
         "echeance": null,
         "recu_le": "2026-12-10T01:47:57+01:00",
         "lien": "https://mail.google.com/mail/#all/thread-f:1884148128240715801"
+      },
+      {
+        "id": "m-1a2a0c8b09e5fc64",
+        "priorite": "info",
+        "expediteur": "Aroma-Zone",
+        "objet": "Votre avantage fidélité vous attend : 12€ offerts*",
+        "resume": "Bon fidélité personnel : 12 € offerts dès 48 € d'achat, valable jusqu'au 04/01/2027. Code dans le mail. Gardé dans « pub à vérifier ».",
+        "action": "Utiliser le code avant le 4 janvier si besoin",
+        "echeance": "2027-01-04",
+        "recu_le": "2026-12-23T03:43:55+01:00",
+        "lien": "https://mail.google.com/mail/#all/thread-f:1885333185314028644"
       }
     ]
   },
