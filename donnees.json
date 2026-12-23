@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-23T16:13:21+01:00",
+    "derniere_mise_a_jour": "2026-12-23T21:13:02+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -593,52 +593,19 @@
     "notes": "Épinards : à utiliser en premier (omelette dimanche soir + bolognaise de mardi). Frais : jeter si les feuilles sont visqueuses, noircies ou sentent mauvais. Beurre non utilisé dans le plan (lactose) : on cuisine à l'huile d'olive."
   },
   "mails": {
-    "dernier_tri": "2026-12-23T16:13:21+01:00",
+    "dernier_tri": "2026-12-23T21:13:02+01:00",
     "intervalle_heures": 5,
     "stats": {
-      "analyses": 15,
-      "urgents": 1,
-      "importants": 8,
+      "analyses": 10,
+      "urgents": 0,
+      "importants": 5,
       "info": 1,
-      "ignores": 0,
-      "supprimes": 0,
-      "gardes_pub_a_verifier": 15,
+      "ignores": 3,
+      "supprimes": 3,
+      "gardes_pub_a_verifier": 7,
       "mal_classes": 0
     },
     "items": [
-      {
-        "id": "m-1a26677d2838987e",
-        "priorite": "urgent",
-        "expediteur": "iCloud (Apple)",
-        "objet": "Votre espace de stockage iCloud est saturé",
-        "resume": "Forfait iCloud dépassé : documents, contacts et données des appareils ne sont plus sauvegardés. Classé dans « apple ».",
-        "action": "Libérer de l'espace ou changer de forfait iCloud",
-        "echeance": null,
-        "recu_le": "2026-12-11T19:57:38+01:00",
-        "lien": "https://mail.google.com/mail/#all/thread-f:1884307281344501886"
-      },
-      {
-        "id": "m-1a29f6c55264fdd3",
-        "priorite": "important",
-        "expediteur": "leboncoin (messagerie)",
-        "objet": "Nouveau message pour \"AIRBUS. A380 : Michel FRAILE / Michel POLACCO. COMME NEUF\" sur leboncoin",
-        "resume": "Le vendeur du livre A380 à 9 € confirme la remise en main propre. Gardé dans « pub à vérifier ».",
-        "action": "Voir le lieu et l'heure dans la messagerie leboncoin",
-        "echeance": "2026-12-23",
-        "recu_le": "2026-12-22T21:39:19+01:00",
-        "lien": "https://mail.google.com/mail/#all/thread-f:1885309246382603731"
-      },
-      {
-        "id": "m-1a2a22ba6be51638",
-        "priorite": "important",
-        "expediteur": "leboncoin",
-        "objet": "Tic, tac... Plus que 24h pour accepter l'offre de prix ⌚️",
-        "resume": "Le vendeur du livre A380 affiché à 40 € te le propose à 36 €. L'offre expire environ 24 h après le mail. Gardé dans « pub à vérifier ».",
-        "action": "Accepter l'offre sur leboncoin ou la laisser expirer",
-        "echeance": "2026-12-24",
-        "recu_le": "2026-12-23T10:11:37+01:00",
-        "lien": "https://mail.google.com/mail/#all/thread-f:1885357578077410872"
-      },
       {
         "id": "m-1a299cfef22bc324",
         "priorite": "important",
@@ -684,17 +651,6 @@
         "lien": "https://mail.google.com/mail/#all/thread-f:1884604977813622845"
       },
       {
-        "id": "m-1a254ac1aec25db4",
-        "priorite": "important",
-        "expediteur": "Votre Assurance Maladie",
-        "objet": "Réponse à votre demande du 04/12/2026",
-        "resume": "Nouvelle réponse de ta caisse d'Assurance Maladie disponible dans la messagerie ameli.",
-        "action": "Lire la réponse sur ameli.fr",
-        "echeance": null,
-        "recu_le": "2026-12-08T07:36:12+01:00",
-        "lien": "https://mail.google.com/mail/#all/thread-f:1883994214845537716"
-      },
-      {
         "id": "m-1a25d6bd70014819",
         "priorite": "important",
         "expediteur": "Image-Line (FL Studio)",
@@ -706,15 +662,15 @@
         "lien": "https://mail.google.com/mail/#all/thread-f:1884148128240715801"
       },
       {
-        "id": "m-1a2a27c8707e4144",
+        "id": "m-1a2a444ae2dc95b5",
         "priorite": "info",
-        "expediteur": "Cdiscount Avantages",
-        "objet": "Votre bon d’achat s’impatiente ⏳️",
-        "resume": "Bon d'achat Cdiscount encore valable 7 jours d'après le mail. Gardé dans « pub à vérifier ».",
-        "action": "Utiliser le bon avant le 30 décembre si besoin",
-        "echeance": "2026-12-30",
-        "recu_le": "2026-12-23T11:39:58+01:00",
-        "lien": "https://mail.google.com/mail/#all/thread-f:1885363135842238788"
+        "expediteur": "leboncoin (messagerie)",
+        "objet": "Nouveau message pour \"AIRBUS. A380 : Michel FRAILE / Michel POLACCO. COMME NEUF\" sur leboncoin",
+        "resume": "Le vendeur du livre A380 te remercie après la remise en main propre. Rien à faire. Gardé dans « pub à vérifier ».",
+        "action": null,
+        "echeance": null,
+        "recu_le": "2026-12-23T20:54:51+01:00",
+        "lien": "https://mail.google.com/mail/#all/thread-f:1885394482432349621"
       }
     ]
   },
