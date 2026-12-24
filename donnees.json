@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-24T01:12:47+01:00",
+    "derniere_mise_a_jour": "2026-12-24T05:55:59+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -141,8 +141,8 @@
         "creneaux": [
           {
             "debut": "14:15",
-            "fin": "15:15",
-            "titre": "BIA – Ch. III · p. 112–113 (l'hélice)",
+            "fin": "15:45",
+            "titre": "BIA – Ch. III · p. 109–113 (fin moteur à pistons, hélice)",
             "categorie": "etude"
           },
           {
@@ -236,6 +236,22 @@
             "fin": "19:30",
             "titre": "BIA – Ch. III · p. 118–121",
             "categorie": "etude"
+          }
+        ],
+        "priorites": []
+      },
+      "2026-12-31": {
+        "creneaux": [
+          {
+            "debut": "00:00",
+            "titre": "Journée entière · La Saint-Sylvestre",
+            "categorie": "autre"
+          },
+          {
+            "debut": "08:50",
+            "fin": "18:00",
+            "titre": "Travail",
+            "categorie": "travail"
           }
         ],
         "priorites": []
