@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-24T16:12:59+01:00",
+    "derniere_mise_a_jour": "2026-12-24T21:13:01+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -609,16 +609,16 @@
     "notes": "Épinards : à utiliser en premier (omelette dimanche soir + bolognaise de mardi). Frais : jeter si les feuilles sont visqueuses, noircies ou sentent mauvais. Beurre non utilisé dans le plan (lactose) : on cuisine à l'huile d'olive."
   },
   "mails": {
-    "dernier_tri": "2026-12-24T16:12:59+01:00",
+    "dernier_tri": "2026-12-24T21:13:01+01:00",
     "intervalle_heures": 5,
     "stats": {
-      "analyses": 7,
+      "analyses": 8,
       "urgents": 0,
       "importants": 5,
-      "info": 0,
+      "info": 1,
       "ignores": 2,
       "supprimes": 2,
-      "gardes_pub_a_verifier": 5,
+      "gardes_pub_a_verifier": 6,
       "mal_classes": 0
     },
     "items": [
@@ -676,6 +676,17 @@
         "echeance": null,
         "recu_le": "2026-12-10T01:47:57+01:00",
         "lien": "https://mail.google.com/mail/#all/thread-f:1884148128240715801"
+      },
+      {
+        "id": "m-1a2a96909cb7bd6b",
+        "priorite": "info",
+        "expediteur": "LinkedIn",
+        "objet": "Vous avez 1 invitation en attente",
+        "resume": "Une personne t'a envoyé une invitation LinkedIn. Gardé dans « pub à vérifier ».",
+        "action": "Voir l'invitation sur LinkedIn",
+        "echeance": null,
+        "recu_le": "2026-12-24T19:56:02+01:00",
+        "lien": "https://mail.google.com/mail/#all/thread-f:1885484941856718187"
       }
     ]
   },
