@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-25T16:13:05+01:00",
+    "derniere_mise_a_jour": "2026-12-25T21:13:03+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -625,16 +625,16 @@
     "notes": "Épinards : à utiliser en premier (omelette dimanche soir + bolognaise de mardi). Frais : jeter si les feuilles sont visqueuses, noircies ou sentent mauvais. Beurre non utilisé dans le plan (lactose) : on cuisine à l'huile d'olive."
   },
   "mails": {
-    "dernier_tri": "2026-12-25T16:13:05+01:00",
+    "dernier_tri": "2026-12-25T21:13:03+01:00",
     "intervalle_heures": 5,
     "stats": {
-      "analyses": 9,
+      "analyses": 14,
       "urgents": 0,
       "importants": 5,
-      "info": 3,
-      "ignores": 1,
-      "supprimes": 1,
-      "gardes_pub_a_verifier": 8,
+      "info": 4,
+      "ignores": 5,
+      "supprimes": 5,
+      "gardes_pub_a_verifier": 9,
       "mal_classes": 0
     },
     "items": [
@@ -725,6 +725,17 @@
         "echeance": null,
         "recu_le": "2026-12-25T12:49:26+01:00",
         "lien": "https://mail.google.com/mail/#all/thread-f:1885548699363228993"
+      },
+      {
+        "id": "m-1a2adee6a97d0b77",
+        "priorite": "info",
+        "expediteur": "Spartoo",
+        "objet": "Offre VIP : -20% + livraison et retours offerts",
+        "resume": "Code personnel de -20 % sans minimum d'achat, utilisable une fois, valable jusqu'au 27/12. Gardé dans « pub à vérifier ».",
+        "action": "Utiliser le code (dans le mail) si besoin",
+        "echeance": "2026-12-27",
+        "recu_le": "2026-12-25T17:00:12+01:00",
+        "lien": "https://mail.google.com/mail/#all/thread-f:1885564476275362679"
       }
     ]
   },
