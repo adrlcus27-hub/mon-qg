@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-25T11:12:57+01:00",
+    "derniere_mise_a_jour": "2026-12-25T16:13:05+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -625,16 +625,16 @@
     "notes": "Épinards : à utiliser en premier (omelette dimanche soir + bolognaise de mardi). Frais : jeter si les feuilles sont visqueuses, noircies ou sentent mauvais. Beurre non utilisé dans le plan (lactose) : on cuisine à l'huile d'olive."
   },
   "mails": {
-    "dernier_tri": "2026-12-25T11:12:57+01:00",
+    "dernier_tri": "2026-12-25T16:13:05+01:00",
     "intervalle_heures": 5,
     "stats": {
-      "analyses": 13,
+      "analyses": 9,
       "urgents": 0,
       "importants": 5,
-      "info": 1,
-      "ignores": 7,
-      "supprimes": 7,
-      "gardes_pub_a_verifier": 6,
+      "info": 3,
+      "ignores": 1,
+      "supprimes": 1,
+      "gardes_pub_a_verifier": 8,
       "mal_classes": 0
     },
     "items": [
@@ -703,6 +703,28 @@
         "echeance": null,
         "recu_le": "2026-12-24T19:56:02+01:00",
         "lien": "https://mail.google.com/mail/#all/thread-f:1885484941856718187"
+      },
+      {
+        "id": "m-1a2ad81510b79866",
+        "priorite": "info",
+        "expediteur": "Uber Eats",
+        "objet": "vos -25% vont bientôt expirer",
+        "resume": "-25 % sur la prochaine commande en livraison (minimum 25 €, réduction max 18 €), valable jusqu'au 28/12. Gardé dans « pub à vérifier ».",
+        "action": "Utiliser la promo dans l'app Uber Eats si besoin",
+        "echeance": "2026-12-28",
+        "recu_le": "2026-12-25T15:01:01+01:00",
+        "lien": "https://mail.google.com/mail/#all/thread-f:1885556978994354278"
+      },
+      {
+        "id": "m-1a2ad08d503ebd41",
+        "priorite": "info",
+        "expediteur": "TikTok",
+        "objet": "Nouveau message sur ton chat de groupe",
+        "resume": "Une personne a écrit dans un de tes chats de groupe TikTok. Gardé dans « pub à vérifier ».",
+        "action": "Voir le message sur TikTok",
+        "echeance": null,
+        "recu_le": "2026-12-25T12:49:26+01:00",
+        "lien": "https://mail.google.com/mail/#all/thread-f:1885548699363228993"
       }
     ]
   },
