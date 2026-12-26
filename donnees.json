@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-26T01:12:58+01:00",
+    "derniere_mise_a_jour": "2026-12-26T05:56:04+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -268,6 +268,29 @@
             "fin": "06:00",
             "titre": "Salle de sport",
             "categorie": "sante"
+          }
+        ],
+        "priorites": []
+      },
+      "2027-01-02": {
+        "creneaux": [
+          {
+            "debut": "14:15",
+            "fin": "15:15",
+            "titre": "BIA – Ch. III · p. 122–123",
+            "categorie": "etude"
+          },
+          {
+            "debut": "16:00",
+            "fin": "16:30",
+            "titre": "Couture",
+            "categorie": "perso"
+          },
+          {
+            "debut": "16:45",
+            "fin": "18:45",
+            "titre": "FL Studio",
+            "categorie": "perso"
           }
         ],
         "priorites": []
