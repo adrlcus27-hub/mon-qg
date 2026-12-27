@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-27T11:12:57+01:00",
+    "derniere_mise_a_jour": "2026-12-27T16:13:12+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -608,16 +608,16 @@
     "notes": "Endives : 2 dimanche soir, 2 au four avec le poulet. Œufs : dimanche soir, après vérification de la date. Beurre non utilisé dans le plan (lactose) : on cuisine à l'huile d'olive."
   },
   "mails": {
-    "dernier_tri": "2026-12-27T11:12:57+01:00",
+    "dernier_tri": "2026-12-27T16:13:12+01:00",
     "intervalle_heures": 5,
     "stats": {
-      "analyses": 9,
+      "analyses": 12,
       "urgents": 0,
       "importants": 5,
       "info": 5,
-      "ignores": 3,
-      "supprimes": 3,
-      "gardes_pub_a_verifier": 6,
+      "ignores": 4,
+      "supprimes": 4,
+      "gardes_pub_a_verifier": 8,
       "mal_classes": 0
     },
     "items": [
@@ -677,6 +677,28 @@
         "lien": "https://mail.google.com/mail/#all/thread-f:1884148128240715801"
       },
       {
+        "id": "m-1a2b7786955bf8d2",
+        "priorite": "info",
+        "expediteur": "Spartoo",
+        "objet": "🛍️ Spécialement pour vous : -20% pour nos nouveautés. Livraison & retour offerts !",
+        "resume": "Code personnel de -20 % sans minimum d'achat, utilisable une fois (code dans le mail). Gardé dans « pub à vérifier ».",
+        "action": "L'utiliser avant expiration si besoin",
+        "echeance": "2026-12-29",
+        "recu_le": "2026-12-27T13:27:31+01:00",
+        "lien": "https://mail.google.com/mail/#all/thread-f:1885732288899840210"
+      },
+      {
+        "id": "m-1a2b7f08279a767e",
+        "priorite": "info",
+        "expediteur": "TikTok",
+        "objet": "Un contact t'a envoyé un message",
+        "resume": "Un contact attend ta réponse sur TikTok. Gardé dans « pub à vérifier ».",
+        "action": "Répondre sur TikTok",
+        "echeance": null,
+        "recu_le": "2026-12-27T15:38:41+01:00",
+        "lien": "https://mail.google.com/mail/#all/thread-f:1885740541985584766"
+      },
+      {
         "id": "m-1a2b3acf4672ca3a",
         "priorite": "info",
         "expediteur": "LinkedIn",
@@ -708,28 +730,6 @@
         "echeance": null,
         "recu_le": "2026-11-30T19:34:27+01:00",
         "lien": "https://mail.google.com/mail/#all/thread-f:1883309256556120090"
-      },
-      {
-        "id": "m-1a218197804a30e2",
-        "priorite": "info",
-        "expediteur": "L'Identité Numérique La Poste",
-        "objet": "Application Android : disponible sur les versions 13 et plus",
-        "resume": "L'application évolue et demande Android 13 ou plus. Gardé dans « pub à vérifier ».",
-        "action": "Vérifier la version d'Android si besoin",
-        "echeance": null,
-        "recu_le": "2026-11-26T14:44:09+01:00",
-        "lien": "https://mail.google.com/mail/#all/thread-f:1882928606909968610"
-      },
-      {
-        "id": "m-1a12174244acf497",
-        "priorite": "info",
-        "expediteur": "Pablo Limo",
-        "objet": "il granello 1.2 is out :)",
-        "resume": "Mise à jour gratuite 1.2 d'Il Granello, remplacée depuis par la 1.3. Gardé dans « pub à vérifier ».",
-        "action": null,
-        "echeance": null,
-        "recu_le": "2026-10-09T18:17:02+02:00",
-        "lien": "https://mail.google.com/mail/#all/thread-f:1878589567954384023"
       }
     ]
   },
