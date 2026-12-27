@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-27T01:12:55+01:00",
+    "derniere_mise_a_jour": "2026-12-27T05:55:55+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -163,15 +163,15 @@
       "2026-12-27": {
         "creneaux": [
           {
-            "debut": "17:00",
-            "fin": "17:30",
-            "titre": "Couture",
+            "debut": "17:30",
+            "fin": "19:00",
+            "titre": "Créatif : couture ou musique",
             "categorie": "perso"
           },
           {
-            "debut": "17:30",
-            "fin": "19:30",
-            "titre": "FL Studio",
+            "debut": "20:00",
+            "fin": "20:10",
+            "titre": "Point hebdomadaire (10 min)",
             "categorie": "perso"
           }
         ],
@@ -196,6 +196,12 @@
             "fin": "18:00",
             "titre": "Travail",
             "categorie": "travail"
+          },
+          {
+            "debut": "19:00",
+            "fin": "20:00",
+            "titre": "Projet rémunérateur",
+            "categorie": "travail"
           }
         ],
         "priorites": []
@@ -216,9 +222,15 @@
           },
           {
             "debut": "15:45",
-            "fin": "16:15",
-            "titre": "Couture",
+            "fin": "16:30",
+            "titre": "Démarches administratives",
             "categorie": "perso"
+          },
+          {
+            "debut": "16:45",
+            "fin": "17:30",
+            "titre": "Japonais",
+            "categorie": "etude"
           }
         ],
         "priorites": []
@@ -248,6 +260,11 @@
             "categorie": "autre"
           },
           {
+            "debut": "00:00",
+            "titre": "Journée entière · Soirée avec Delphine",
+            "categorie": "perso"
+          },
+          {
             "debut": "08:50",
             "fin": "18:00",
             "titre": "Travail",
@@ -275,6 +292,12 @@
       "2027-01-02": {
         "creneaux": [
           {
+            "debut": "11:30",
+            "fin": "13:00",
+            "titre": "Projet rémunérateur",
+            "categorie": "travail"
+          },
+          {
             "debut": "14:15",
             "fin": "15:15",
             "titre": "BIA – Ch. III · p. 122–123",
@@ -282,14 +305,31 @@
           },
           {
             "debut": "16:00",
-            "fin": "16:30",
-            "titre": "Couture",
+            "fin": "17:00",
+            "titre": "Temps libre",
             "categorie": "perso"
           },
           {
-            "debut": "16:45",
-            "fin": "18:45",
-            "titre": "FL Studio",
+            "debut": "18:00",
+            "fin": "20:00",
+            "titre": "Créneau social (sortie, invitation ou appel)",
+            "categorie": "perso"
+          }
+        ],
+        "priorites": []
+      },
+      "2027-01-03": {
+        "creneaux": [
+          {
+            "debut": "17:30",
+            "fin": "19:00",
+            "titre": "Créatif : couture ou musique",
+            "categorie": "perso"
+          },
+          {
+            "debut": "20:00",
+            "fin": "20:10",
+            "titre": "Point hebdomadaire (10 min)",
             "categorie": "perso"
           }
         ],
