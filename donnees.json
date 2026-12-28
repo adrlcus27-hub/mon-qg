@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-28T16:13:14+01:00",
+    "derniere_mise_a_jour": "2026-12-28T21:13:02+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -502,13 +502,13 @@
     "notes": "Endives : 2 dimanche soir, 2 au four avec le poulet. Œufs : dimanche soir, après vérification de la date. Beurre non utilisé dans le plan (lactose) : on cuisine à l'huile d'olive."
   },
   "mails": {
-    "dernier_tri": "2026-12-28T16:13:14+01:00",
+    "dernier_tri": "2026-12-28T21:13:02+01:00",
     "intervalle_heures": 5,
     "stats": {
       "analyses": 16,
-      "urgents": 1,
-      "importants": 4,
-      "info": 5,
+      "urgents": 0,
+      "importants": 6,
+      "info": 4,
       "ignores": 3,
       "supprimes": 3,
       "gardes_pub_a_verifier": 11,
@@ -516,15 +516,26 @@
     },
     "items": [
       {
-        "id": "m-1a2b8ec283454292",
-        "priorite": "urgent",
+        "id": "m-1a2be11231c1bc81",
+        "priorite": "important",
         "expediteur": "GitHub",
-        "objet": "[GitHub] Your fine-grained personal access token is about to expire",
-        "resume": "Un jeton d'accès GitHub expire le 28/12. Classé dans « administratif ».",
-        "action": "Le renouveler sur GitHub s'il sert encore",
-        "echeance": "2026-12-28",
-        "recu_le": "2026-12-27T20:13:34+01:00",
-        "lien": "https://mail.google.com/mail/#all/thread-f:1885757835061838482"
+        "objet": "[GitHub] Your fine-grained personal access token has expired",
+        "resume": "Un jeton d'accès GitHub a expiré le 28/12. Classé dans « administratif ».",
+        "action": "Le régénérer sur GitHub s'il sert encore",
+        "echeance": null,
+        "recu_le": "2026-12-28T20:12:02+01:00",
+        "lien": "https://mail.google.com/mail/#all/thread-f:1885848337245125761"
+      },
+      {
+        "id": "m-1a2bd4257b6d593c",
+        "priorite": "important",
+        "expediteur": "Citya",
+        "objet": "AVIS D'ECHEANCE JANVIER 2027",
+        "resume": "Avis d'échéance de janvier en pièce jointe. Classé dans « factures & paiements » et « appart brdx ».",
+        "action": "Consulter l'avis et prévoir le paiement",
+        "echeance": null,
+        "recu_le": "2026-12-28T16:26:11+01:00",
+        "lien": "https://mail.google.com/mail/#all/thread-f:1885834126434326844"
       },
       {
         "id": "m-1a28b6762907aa49",
@@ -580,17 +591,6 @@
         "echeance": null,
         "recu_le": "2026-12-28T12:07:37+01:00",
         "lien": "https://mail.google.com/mail/#all/thread-f:1885817861457310311"
-      },
-      {
-        "id": "m-1a2bc33a9814344a",
-        "priorite": "info",
-        "expediteur": "Enquête de satisfaction",
-        "objet": "Votre avis compte !",
-        "resume": "Demande d'avis, réponse facultative. Rangé dans son libellé.",
-        "action": null,
-        "echeance": null,
-        "recu_le": "2026-12-28T11:30:30+01:00",
-        "lien": "https://mail.google.com/mail/#all/thread-f:1885815525411664970"
       },
       {
         "id": "m-1a2b8497be425fdf",
