@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-27T21:13:18+01:00",
+    "derniere_mise_a_jour": "2026-12-28T01:12:48+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -608,17 +608,17 @@
     "notes": "Endives : 2 dimanche soir, 2 au four avec le poulet. Œufs : dimanche soir, après vérification de la date. Beurre non utilisé dans le plan (lactose) : on cuisine à l'huile d'olive."
   },
   "mails": {
-    "dernier_tri": "2026-12-27T21:13:18+01:00",
+    "dernier_tri": "2026-12-28T01:12:48+01:00",
     "intervalle_heures": 5,
     "stats": {
-      "analyses": 14,
+      "analyses": 10,
       "urgents": 1,
       "importants": 4,
       "info": 5,
-      "ignores": 3,
-      "supprimes": 3,
+      "ignores": 1,
+      "supprimes": 1,
       "gardes_pub_a_verifier": 9,
-      "mal_classes": 2
+      "mal_classes": 0
     },
     "items": [
       {
@@ -626,7 +626,7 @@
         "priorite": "urgent",
         "expediteur": "GitHub",
         "objet": "[GitHub] Your fine-grained personal access token is about to expire",
-        "resume": "Un jeton d'accès GitHub expire dans 1 jour. Classé dans « administratif ».",
+        "resume": "Un jeton d'accès GitHub expire le 28/12. Classé dans « administratif ».",
         "action": "Le renouveler sur GitHub s'il sert encore",
         "echeance": "2026-12-28",
         "recu_le": "2026-12-27T20:13:34+01:00",
