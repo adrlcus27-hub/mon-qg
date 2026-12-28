@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-28T05:55:57+01:00",
+    "derniere_mise_a_jour": "2026-12-28T06:12:58+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -502,10 +502,10 @@
     "notes": "Endives : 2 dimanche soir, 2 au four avec le poulet. Œufs : dimanche soir, après vérification de la date. Beurre non utilisé dans le plan (lactose) : on cuisine à l'huile d'olive."
   },
   "mails": {
-    "dernier_tri": "2026-12-28T01:12:48+01:00",
+    "dernier_tri": "2026-12-28T06:12:58+01:00",
     "intervalle_heures": 5,
     "stats": {
-      "analyses": 10,
+      "analyses": 11,
       "urgents": 1,
       "importants": 4,
       "info": 5,
@@ -571,15 +571,15 @@
         "lien": "https://mail.google.com/mail/#all/thread-f:1884148128240715801"
       },
       {
-        "id": "m-1a2b8892ae13e504",
+        "id": "m-1a2baf2e649a2951",
         "priorite": "info",
         "expediteur": "Uber Eats",
-        "objet": "Confirmation de la commande passée auprès de l'établissement Pocha! Bordeaux",
-        "resume": "Confirmation d'une commande planifiée. Classée dans « commandes ».",
+        "objet": "Votre commande de dimanche soir avec Uber Eats",
+        "resume": "Reçu de la commande de dimanche soir. Classé dans « commandes ».",
         "action": null,
         "echeance": null,
-        "recu_le": "2026-12-27T18:25:26+01:00",
-        "lien": "https://mail.google.com/mail/#all/thread-f:1885751032551826692"
+        "recu_le": "2026-12-28T05:40:10+01:00",
+        "lien": "https://mail.google.com/mail/#all/thread-f:1885793482775865681"
       },
       {
         "id": "m-1a2b8497be425fdf",
