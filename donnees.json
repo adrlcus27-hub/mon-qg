@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-29T01:12:56+01:00",
+    "derniere_mise_a_jour": "2026-12-29T05:56:04+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -82,7 +82,7 @@
           {
             "debut": "14:00",
             "fin": "15:30",
-            "titre": "BIA – Ch. III · p. 116–117 (turboréacteurs)",
+            "titre": "BIA – Ch. III · p. 115–117 (turboréacteurs)",
             "categorie": "etude"
           },
           {
@@ -225,6 +225,35 @@
             "fin": "20:00",
             "titre": "Projet rémunérateur",
             "categorie": "travail"
+          }
+        ],
+        "priorites": []
+      },
+      "2027-01-05": {
+        "creneaux": [
+          {
+            "debut": "08:50",
+            "fin": "12:30",
+            "titre": "Travail",
+            "categorie": "travail"
+          },
+          {
+            "debut": "13:30",
+            "fin": "15:00",
+            "titre": "BIA – Ch. III · p. 126–127 (drone, fusée)",
+            "categorie": "etude"
+          },
+          {
+            "debut": "16:15",
+            "fin": "17:00",
+            "titre": "RDV (détails dans Google Agenda)",
+            "categorie": "perso"
+          },
+          {
+            "debut": "18:00",
+            "fin": "18:45",
+            "titre": "Japonais",
+            "categorie": "etude"
           }
         ],
         "priorites": []
