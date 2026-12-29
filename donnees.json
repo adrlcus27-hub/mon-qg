@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-29T11:13:01+01:00",
+    "derniere_mise_a_jour": "2026-12-29T16:13:24+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -531,16 +531,16 @@
     "notes": "Endives : 2 dimanche soir, 2 au four avec le poulet. Œufs : dimanche soir, après vérification de la date. Beurre non utilisé dans le plan (lactose) : on cuisine à l'huile d'olive."
   },
   "mails": {
-    "dernier_tri": "2026-12-29T11:13:01+01:00",
+    "dernier_tri": "2026-12-29T16:13:24+01:00",
     "intervalle_heures": 5,
     "stats": {
-      "analyses": 14,
+      "analyses": 25,
       "urgents": 0,
-      "importants": 7,
-      "info": 3,
-      "ignores": 2,
-      "supprimes": 2,
-      "gardes_pub_a_verifier": 11,
+      "importants": 6,
+      "info": 4,
+      "ignores": 10,
+      "supprimes": 10,
+      "gardes_pub_a_verifier": 13,
       "mal_classes": 1
     },
     "items": [
@@ -600,17 +600,6 @@
         "lien": "https://mail.google.com/mail/#all/thread-f:1884800988419802886"
       },
       {
-        "id": "m-1a27763e0483903d",
-        "priorite": "important",
-        "expediteur": "Votre Assurance Maladie",
-        "objet": "Un document important est disponible dans votre compte ameli",
-        "resume": "Nouveau document important à consulter dans ton compte ameli. Classé dans « administratif ».",
-        "action": "Lire le document sur ameli.fr",
-        "echeance": null,
-        "recu_le": "2026-12-15T02:49:21+01:00",
-        "lien": "https://mail.google.com/mail/#all/thread-f:1884604977813622845"
-      },
-      {
         "id": "m-1a25d6bd70014819",
         "priorite": "important",
         "expediteur": "Image-Line (FL Studio)",
@@ -620,6 +609,28 @@
         "echeance": null,
         "recu_le": "2026-12-10T01:47:57+01:00",
         "lien": "https://mail.google.com/mail/#all/thread-f:1884148128240715801"
+      },
+      {
+        "id": "m-1a2c168af879f724",
+        "priorite": "info",
+        "expediteur": "Cdiscount Avantages",
+        "objet": "Votre bon d'achat fait ses valises ⌛️",
+        "resume": "Bon d'achat Cdiscount valable jusqu'au 30/12. Gardé dans « pub à vérifier ».",
+        "action": "L'utiliser avant demain soir si besoin",
+        "echeance": "2026-12-30",
+        "recu_le": "2026-12-29T11:46:29+01:00",
+        "lien": "https://mail.google.com/mail/#all/thread-f:1885907130091435812"
+      },
+      {
+        "id": "m-1a2c155ce7f297bc",
+        "priorite": "info",
+        "expediteur": "France Travail.io",
+        "objet": "Réouverture des services francetravail.io",
+        "resume": "Le portail et les API francetravail.io sont rétablis. Classé dans « administratif ».",
+        "action": null,
+        "echeance": null,
+        "recu_le": "2026-12-29T11:25:55+01:00",
+        "lien": "https://mail.google.com/mail/#all/thread-f:1885905832734005180"
       },
       {
         "id": "m-1a2b8497be425fdf",
@@ -642,17 +653,6 @@
         "echeance": "2026-12-29",
         "recu_le": "2026-12-27T13:27:31+01:00",
         "lien": "https://mail.google.com/mail/#all/thread-f:1885732288899840210"
-      },
-      {
-        "id": "m-1a2b7f08279a767e",
-        "priorite": "info",
-        "expediteur": "TikTok",
-        "objet": "Un contact t'a envoyé un message",
-        "resume": "Un contact attend ta réponse sur TikTok. Gardé dans « pub à vérifier ».",
-        "action": "Répondre sur TikTok",
-        "echeance": null,
-        "recu_le": "2026-12-27T15:38:41+01:00",
-        "lien": "https://mail.google.com/mail/#all/thread-f:1885740541985584766"
       }
     ]
   },
