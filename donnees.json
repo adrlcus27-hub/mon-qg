@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-29T16:13:24+01:00",
+    "derniere_mise_a_jour": "2026-12-29T21:13:11+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -531,19 +531,30 @@
     "notes": "Endives : 2 dimanche soir, 2 au four avec le poulet. Œufs : dimanche soir, après vérification de la date. Beurre non utilisé dans le plan (lactose) : on cuisine à l'huile d'olive."
   },
   "mails": {
-    "dernier_tri": "2026-12-29T16:13:24+01:00",
+    "dernier_tri": "2026-12-29T21:13:11+01:00",
     "intervalle_heures": 5,
     "stats": {
-      "analyses": 25,
+      "analyses": 13,
       "urgents": 0,
       "importants": 6,
-      "info": 4,
-      "ignores": 10,
-      "supprimes": 10,
-      "gardes_pub_a_verifier": 13,
+      "info": 2,
+      "ignores": 1,
+      "supprimes": 1,
+      "gardes_pub_a_verifier": 10,
       "mal_classes": 1
     },
     "items": [
+      {
+        "id": "m-1a2c25e0274f9d3e",
+        "priorite": "important",
+        "expediteur": "Uber",
+        "objet": "Réservation confirmée pour le jeudi 31 décembre",
+        "resume": "Confirmation d'une réservation de course. Classé dans « commandes ».",
+        "action": "Vérifier les détails dans l'app Uber",
+        "echeance": "2026-12-31",
+        "recu_le": "2026-12-29T16:14:30+01:00",
+        "lien": "https://mail.google.com/mail/#all/thread-f:1885923988623826238"
+      },
       {
         "id": "m-1a2c0d4d2eff4f5d",
         "priorite": "important",
@@ -554,17 +565,6 @@
         "echeance": null,
         "recu_le": "2026-12-29T09:05:02+01:00",
         "lien": "https://mail.google.com/mail/#all/thread-f:1885896969113522013"
-      },
-      {
-        "id": "m-1a2be11231c1bc81",
-        "priorite": "important",
-        "expediteur": "GitHub",
-        "objet": "[GitHub] Your fine-grained personal access token has expired",
-        "resume": "Un jeton d'accès GitHub a expiré le 28/12. Classé dans « administratif ».",
-        "action": "Le régénérer sur GitHub s'il sert encore",
-        "echeance": null,
-        "recu_le": "2026-12-28T20:12:02+01:00",
-        "lien": "https://mail.google.com/mail/#all/thread-f:1885848337245125761"
       },
       {
         "id": "m-1a2bd4257b6d593c",
@@ -609,28 +609,6 @@
         "echeance": null,
         "recu_le": "2026-12-10T01:47:57+01:00",
         "lien": "https://mail.google.com/mail/#all/thread-f:1884148128240715801"
-      },
-      {
-        "id": "m-1a2c168af879f724",
-        "priorite": "info",
-        "expediteur": "Cdiscount Avantages",
-        "objet": "Votre bon d'achat fait ses valises ⌛️",
-        "resume": "Bon d'achat Cdiscount valable jusqu'au 30/12. Gardé dans « pub à vérifier ».",
-        "action": "L'utiliser avant demain soir si besoin",
-        "echeance": "2026-12-30",
-        "recu_le": "2026-12-29T11:46:29+01:00",
-        "lien": "https://mail.google.com/mail/#all/thread-f:1885907130091435812"
-      },
-      {
-        "id": "m-1a2c155ce7f297bc",
-        "priorite": "info",
-        "expediteur": "France Travail.io",
-        "objet": "Réouverture des services francetravail.io",
-        "resume": "Le portail et les API francetravail.io sont rétablis. Classé dans « administratif ».",
-        "action": null,
-        "echeance": null,
-        "recu_le": "2026-12-29T11:25:55+01:00",
-        "lien": "https://mail.google.com/mail/#all/thread-f:1885905832734005180"
       },
       {
         "id": "m-1a2b8497be425fdf",
