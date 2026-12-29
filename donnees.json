@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-29T07:56:04+01:00",
+    "derniere_mise_a_jour": "2026-12-29T11:13:01+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -531,19 +531,30 @@
     "notes": "Endives : 2 dimanche soir, 2 au four avec le poulet. Œufs : dimanche soir, après vérification de la date. Beurre non utilisé dans le plan (lactose) : on cuisine à l'huile d'olive."
   },
   "mails": {
-    "dernier_tri": "2026-12-29T06:13:01+01:00",
+    "dernier_tri": "2026-12-29T11:13:01+01:00",
     "intervalle_heures": 5,
     "stats": {
-      "analyses": 12,
+      "analyses": 14,
       "urgents": 0,
-      "importants": 6,
-      "info": 4,
-      "ignores": 1,
-      "supprimes": 1,
+      "importants": 7,
+      "info": 3,
+      "ignores": 2,
+      "supprimes": 2,
       "gardes_pub_a_verifier": 11,
-      "mal_classes": 0
+      "mal_classes": 1
     },
     "items": [
+      {
+        "id": "m-1a2c0d4d2eff4f5d",
+        "priorite": "important",
+        "expediteur": "SNCF Connect",
+        "objet": "Confirmation de votre commande du mardi 29 décembre 2026",
+        "resume": "Confirmation d'une commande de billets de train. Classé dans « commandes ».",
+        "action": "Récupérer les billets dans l'espace Mon Voyage",
+        "echeance": null,
+        "recu_le": "2026-12-29T09:05:02+01:00",
+        "lien": "https://mail.google.com/mail/#all/thread-f:1885896969113522013"
+      },
       {
         "id": "m-1a2be11231c1bc81",
         "priorite": "important",
@@ -609,17 +620,6 @@
         "echeance": null,
         "recu_le": "2026-12-10T01:47:57+01:00",
         "lien": "https://mail.google.com/mail/#all/thread-f:1884148128240715801"
-      },
-      {
-        "id": "m-1a2bc55a7f3ff267",
-        "priorite": "info",
-        "expediteur": "France Travail.io",
-        "objet": "Indisponibilité temporaire des services francetravail.io",
-        "resume": "Le portail développeur francetravail.io et ses API sont temporairement suspendus. Classé dans « administratif ».",
-        "action": null,
-        "echeance": null,
-        "recu_le": "2026-12-28T12:07:37+01:00",
-        "lien": "https://mail.google.com/mail/#all/thread-f:1885817861457310311"
       },
       {
         "id": "m-1a2b8497be425fdf",
