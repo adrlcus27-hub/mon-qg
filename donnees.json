@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-30T16:13:02+01:00",
+    "derniere_mise_a_jour": "2026-12-30T21:13:21+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -620,17 +620,17 @@
     "notes": "Endives : 2 dimanche soir, 2 au four avec le poulet. Œufs : dimanche soir, après vérification de la date. Beurre non utilisé dans le plan (lactose) : on cuisine à l'huile d'olive."
   },
   "mails": {
-    "dernier_tri": "2026-12-30T16:13:02+01:00",
+    "dernier_tri": "2026-12-30T21:13:21+01:00",
     "intervalle_heures": 5,
     "stats": {
-      "analyses": 12,
+      "analyses": 13,
       "urgents": 0,
-      "importants": 9,
-      "info": 1,
-      "ignores": 2,
-      "supprimes": 2,
-      "gardes_pub_a_verifier": 9,
-      "mal_classes": 1
+      "importants": 8,
+      "info": 2,
+      "ignores": 3,
+      "supprimes": 3,
+      "gardes_pub_a_verifier": 10,
+      "mal_classes": 0
     },
     "items": [
       {
@@ -676,17 +676,6 @@
         "echeance": "2026-12-31",
         "recu_le": "2026-12-29T16:14:30+01:00",
         "lien": "https://mail.google.com/mail/#all/thread-f:1885923988623826238"
-      },
-      {
-        "id": "m-1a2c0d4d2eff4f5d",
-        "priorite": "important",
-        "expediteur": "SNCF Connect",
-        "objet": "Confirmation de votre commande du mardi 29 décembre 2026",
-        "resume": "Confirmation d'une commande de billets de train. Classé dans « commandes ».",
-        "action": "Récupérer les billets dans l'espace Mon Voyage",
-        "echeance": null,
-        "recu_le": "2026-12-29T09:05:02+01:00",
-        "lien": "https://mail.google.com/mail/#all/thread-f:1885896969113522013"
       },
       {
         "id": "m-1a2bd4257b6d593c",
@@ -742,6 +731,17 @@
         "echeance": "2026-12-31",
         "recu_le": "2026-12-27T16:07:45+01:00",
         "lien": "https://mail.google.com/mail/#all/thread-f:1885746656251633631"
+      },
+      {
+        "id": "m-1a2c84900884858e",
+        "priorite": "info",
+        "expediteur": "LinkedIn",
+        "objet": "Vous avez 1 invitation en attente",
+        "resume": "Une personne souhaite entrer en contact (nom non précisé dans le mail). Gardé dans « pub à vérifier ».",
+        "action": "Voir l'invitation sur LinkedIn",
+        "echeance": null,
+        "recu_le": "2026-12-30T19:49:17+01:00",
+        "lien": "https://mail.google.com/mail/#all/thread-f:1886028098114454926"
       }
     ]
   },
