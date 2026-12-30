@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-30T07:56:07+01:00",
+    "derniere_mise_a_jour": "2026-12-30T11:13:15+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -620,19 +620,30 @@
     "notes": "Endives : 2 dimanche soir, 2 au four avec le poulet. Œufs : dimanche soir, après vérification de la date. Beurre non utilisé dans le plan (lactose) : on cuisine à l'huile d'olive."
   },
   "mails": {
-    "dernier_tri": "2026-12-30T06:12:54+01:00",
+    "dernier_tri": "2026-12-30T11:13:15+01:00",
     "intervalle_heures": 5,
     "stats": {
-      "analyses": 10,
+      "analyses": 13,
       "urgents": 0,
-      "importants": 7,
+      "importants": 8,
       "info": 1,
-      "ignores": 0,
-      "supprimes": 0,
+      "ignores": 3,
+      "supprimes": 3,
       "gardes_pub_a_verifier": 9,
       "mal_classes": 1
     },
     "items": [
+      {
+        "id": "m-1a2c5f50149d1b22",
+        "priorite": "important",
+        "expediteur": "SNCF Connect",
+        "objet": "Votre voyage (rappel avant départ)",
+        "resume": "Rappel de voyage en train avec billet nominatif (trajet et horaires dans le mail). Classé dans « commandes ».",
+        "action": "Vérifier le billet et prévoir une pièce d'identité",
+        "echeance": null,
+        "recu_le": "2026-12-30T08:58:16+01:00",
+        "lien": "https://mail.google.com/mail/#all/thread-f:1885987141509258018"
+      },
       {
         "id": "m-1a2c519ea66032cb",
         "priorite": "important",
