@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-30T05:56:11+01:00",
+    "derniere_mise_a_jour": "2026-12-30T06:12:54+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -620,19 +620,30 @@
     "notes": "Endives : 2 dimanche soir, 2 au four avec le poulet. Œufs : dimanche soir, après vérification de la date. Beurre non utilisé dans le plan (lactose) : on cuisine à l'huile d'olive."
   },
   "mails": {
-    "dernier_tri": "2026-12-30T01:12:55+01:00",
+    "dernier_tri": "2026-12-30T06:12:54+01:00",
     "intervalle_heures": 5,
     "stats": {
       "analyses": 10,
       "urgents": 0,
-      "importants": 6,
+      "importants": 7,
       "info": 1,
-      "ignores": 1,
-      "supprimes": 1,
+      "ignores": 0,
+      "supprimes": 0,
       "gardes_pub_a_verifier": 9,
-      "mal_classes": 0
+      "mal_classes": 1
     },
     "items": [
+      {
+        "id": "m-1a2c519ea66032cb",
+        "priorite": "important",
+        "expediteur": "OUIGO",
+        "objet": "Vos billets pour votre voyage",
+        "resume": "Billet de train confirmé, en pièce jointe (détails dans le mail). Classé dans « commandes ».",
+        "action": "Télécharger le billet dans l'app OUIGO",
+        "echeance": null,
+        "recu_le": "2026-12-30T04:58:59+01:00",
+        "lien": "https://mail.google.com/mail/#all/thread-f:1885972085799400139"
+      },
       {
         "id": "m-1a2c25e0274f9d3e",
         "priorite": "important",
