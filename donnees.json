@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-30T11:13:15+01:00",
+    "derniere_mise_a_jour": "2026-12-30T16:13:02+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -620,19 +620,30 @@
     "notes": "Endives : 2 dimanche soir, 2 au four avec le poulet. Œufs : dimanche soir, après vérification de la date. Beurre non utilisé dans le plan (lactose) : on cuisine à l'huile d'olive."
   },
   "mails": {
-    "dernier_tri": "2026-12-30T11:13:15+01:00",
+    "dernier_tri": "2026-12-30T16:13:02+01:00",
     "intervalle_heures": 5,
     "stats": {
-      "analyses": 13,
+      "analyses": 12,
       "urgents": 0,
-      "importants": 8,
+      "importants": 9,
       "info": 1,
-      "ignores": 3,
-      "supprimes": 3,
+      "ignores": 2,
+      "supprimes": 2,
       "gardes_pub_a_verifier": 9,
       "mal_classes": 1
     },
     "items": [
+      {
+        "id": "m-1a2c6ea189eb1667",
+        "priorite": "important",
+        "expediteur": "Rappel de rendez-vous",
+        "objet": "Rappel d'un rendez-vous à venir (détails dans le mail)",
+        "resume": "Rappel automatique d'un rendez-vous la semaine prochaine. Classé dans son libellé Gmail.",
+        "action": "Vérifier la date, ou déplacer le rendez-vous en cas d'imprévu",
+        "echeance": null,
+        "recu_le": "2026-12-30T13:25:59+01:00",
+        "lien": "https://mail.google.com/mail/#all/thread-f:1886003984044070503"
+      },
       {
         "id": "m-1a2c5f50149d1b22",
         "priorite": "important",
