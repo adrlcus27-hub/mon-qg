@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-31T11:13:08+01:00",
+    "derniere_mise_a_jour": "2026-12-31T16:13:01+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -655,17 +655,17 @@
     "notes": "Endives : 2 dimanche soir, 2 au four avec le poulet. Œufs : dimanche soir, après vérification de la date. Beurre non utilisé dans le plan (lactose) : on cuisine à l'huile d'olive."
   },
   "mails": {
-    "dernier_tri": "2026-12-31T11:13:08+01:00",
+    "dernier_tri": "2026-12-31T16:13:01+01:00",
     "intervalle_heures": 5,
     "stats": {
-      "analyses": 16,
+      "analyses": 15,
       "urgents": 0,
       "importants": 8,
       "info": 2,
       "ignores": 3,
       "supprimes": 3,
-      "gardes_pub_a_verifier": 11,
-      "mal_classes": 2
+      "gardes_pub_a_verifier": 12,
+      "mal_classes": 0
     },
     "items": [
       {
@@ -768,15 +768,15 @@
         "lien": "https://mail.google.com/mail/#all/thread-f:1885746656251633631"
       },
       {
-        "id": "m-1a2caabdcb8e1fab",
+        "id": "m-1a2cc405f71f49ee",
         "priorite": "info",
-        "expediteur": "Uber",
-        "objet": "Votre course de jeudi matin en Uber",
-        "resume": "Reçu de la course de ce matin. Classé dans « commandes ».",
-        "action": null,
+        "expediteur": "TikTok",
+        "objet": "Nouveau message dans ton chat de groupe",
+        "resume": "Notification d'un message d'une vraie personne. Gardé dans « pub à vérifier ».",
+        "action": "Répondre sur TikTok si besoin",
         "echeance": null,
-        "recu_le": "2026-12-31T06:56:30+01:00",
-        "lien": "https://mail.google.com/mail/#all/thread-f:1886070076102025131"
+        "recu_le": "2026-12-31T14:18:19+01:00",
+        "lien": "https://mail.google.com/mail/#all/thread-f:1886097873861298670"
       }
     ]
   },
