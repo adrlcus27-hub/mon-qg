@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-31T05:56:01+01:00",
+    "derniere_mise_a_jour": "2026-12-31T06:13:03+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -655,19 +655,30 @@
     "notes": "Endives : 2 dimanche soir, 2 au four avec le poulet. Œufs : dimanche soir, après vérification de la date. Beurre non utilisé dans le plan (lactose) : on cuisine à l'huile d'olive."
   },
   "mails": {
-    "dernier_tri": "2026-12-31T01:12:49+01:00",
+    "dernier_tri": "2026-12-31T06:13:03+01:00",
     "intervalle_heures": 5,
     "stats": {
-      "analyses": 11,
+      "analyses": 13,
       "urgents": 0,
       "importants": 8,
       "info": 2,
       "ignores": 1,
       "supprimes": 1,
-      "gardes_pub_a_verifier": 10,
-      "mal_classes": 0
+      "gardes_pub_a_verifier": 11,
+      "mal_classes": 1
     },
     "items": [
+      {
+        "id": "m-1a2ca2ba966db7a2",
+        "priorite": "important",
+        "expediteur": "Uber",
+        "objet": "Réservation confirmée pour le jeudi 31 décembre",
+        "resume": "Confirmation d'une nouvelle réservation de course pour ce matin (détails dans le mail). Classé dans « commandes ».",
+        "action": "Vérifier les détails dans l'app Uber",
+        "echeance": "2026-12-31",
+        "recu_le": "2026-12-31T04:36:28+01:00",
+        "lien": "https://mail.google.com/mail/#all/thread-f:1886061266232784802"
+      },
       {
         "id": "m-1a2c6ea189eb1667",
         "priorite": "important",
@@ -735,17 +746,6 @@
         "lien": "https://mail.google.com/mail/#all/thread-f:1884957062665316937"
       },
       {
-        "id": "m-1a2828834b114706",
-        "priorite": "important",
-        "expediteur": "Sosh",
-        "objet": "Votre facture Internet est disponible",
-        "resume": "Facture Internet Sosh du 14/12/2026 disponible en ligne. Classée dans « factures & paiements ».",
-        "action": "Consulter la facture sur l'espace client Sosh",
-        "echeance": null,
-        "recu_le": "2026-12-17T06:44:53+01:00",
-        "lien": "https://mail.google.com/mail/#all/thread-f:1884800988419802886"
-      },
-      {
         "id": "m-1a25d6bd70014819",
         "priorite": "important",
         "expediteur": "Image-Line (FL Studio)",
@@ -768,15 +768,15 @@
         "lien": "https://mail.google.com/mail/#all/thread-f:1885746656251633631"
       },
       {
-        "id": "m-1a2c84900884858e",
+        "id": "m-1a2c9f22e07e160a",
         "priorite": "info",
-        "expediteur": "LinkedIn",
-        "objet": "Vous avez 1 invitation en attente",
-        "resume": "Une personne souhaite entrer en contact (nom non précisé dans le mail). Gardé dans « pub à vérifier ».",
-        "action": "Voir l'invitation sur LinkedIn",
-        "echeance": null,
-        "recu_le": "2026-12-30T19:49:17+01:00",
-        "lien": "https://mail.google.com/mail/#all/thread-f:1886028098114454926"
+        "expediteur": "Aroma-Zone",
+        "objet": "12€ OFFERTS : votre avantage fidélité vous attend",
+        "resume": "Avantage fidélité personnel : 12 € offerts dès 48 € d'achat, jusqu'au 4 janvier (code dans le mail). Gardé dans « pub à vérifier ».",
+        "action": "Utiliser le code si besoin",
+        "echeance": "2027-01-04",
+        "recu_le": "2026-12-31T03:33:41+01:00",
+        "lien": "https://mail.google.com/mail/#all/thread-f:1886057316105459210"
       }
     ]
   },
