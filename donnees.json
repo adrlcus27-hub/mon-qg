@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-31T01:12:49+01:00",
+    "derniere_mise_a_jour": "2026-12-31T05:56:01+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -152,6 +152,12 @@
             "fin": "20:40",
             "titre": "Japonais – Anki (10 min)",
             "categorie": "etude"
+          },
+          {
+            "debut": "21:34",
+            "fin": "22:30",
+            "titre": "Trajet (détails dans Google Agenda)",
+            "categorie": "perso"
           }
         ],
         "priorites": []
@@ -188,8 +194,8 @@
           },
           {
             "debut": "14:15",
-            "fin": "15:15",
-            "titre": "BIA – Ch. III · p. 122–123",
+            "fin": "15:45",
+            "titre": "BIA – Ch. III · p. 118–123 (turbomachines)",
             "categorie": "etude"
           },
           {
@@ -337,6 +343,35 @@
             "fin": "19:30",
             "titre": "BIA – Ch. III · p. 128–130",
             "categorie": "etude"
+          },
+          {
+            "debut": "20:30",
+            "fin": "20:40",
+            "titre": "Japonais – Anki (10 min)",
+            "categorie": "etude"
+          }
+        ],
+        "priorites": []
+      },
+      "2027-01-07": {
+        "creneaux": [
+          {
+            "debut": "08:50",
+            "fin": "18:00",
+            "titre": "Travail",
+            "categorie": "travail"
+          },
+          {
+            "debut": "18:45",
+            "fin": "19:30",
+            "titre": "BIA – Ch. III · p. 131–133 (structures)",
+            "categorie": "etude"
+          },
+          {
+            "debut": "20:00",
+            "fin": "20:30",
+            "titre": "Appel à une amie",
+            "categorie": "perso"
           },
           {
             "debut": "20:30",
