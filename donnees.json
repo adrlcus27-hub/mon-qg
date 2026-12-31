@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-31T07:56:03+01:00",
+    "derniere_mise_a_jour": "2026-12-31T11:13:08+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -655,29 +655,29 @@
     "notes": "Endives : 2 dimanche soir, 2 au four avec le poulet. Œufs : dimanche soir, après vérification de la date. Beurre non utilisé dans le plan (lactose) : on cuisine à l'huile d'olive."
   },
   "mails": {
-    "dernier_tri": "2026-12-31T06:13:03+01:00",
+    "dernier_tri": "2026-12-31T11:13:08+01:00",
     "intervalle_heures": 5,
     "stats": {
-      "analyses": 13,
+      "analyses": 16,
       "urgents": 0,
       "importants": 8,
       "info": 2,
-      "ignores": 1,
-      "supprimes": 1,
+      "ignores": 3,
+      "supprimes": 3,
       "gardes_pub_a_verifier": 11,
-      "mal_classes": 1
+      "mal_classes": 2
     },
     "items": [
       {
-        "id": "m-1a2ca2ba966db7a2",
+        "id": "m-1a2cb259c1d7f423",
         "priorite": "important",
-        "expediteur": "Uber",
-        "objet": "Réservation confirmée pour le jeudi 31 décembre",
-        "resume": "Confirmation d'une nouvelle réservation de course pour ce matin (détails dans le mail). Classé dans « commandes ».",
-        "action": "Vérifier les détails dans l'app Uber",
-        "echeance": "2026-12-31",
-        "recu_le": "2026-12-31T04:36:28+01:00",
-        "lien": "https://mail.google.com/mail/#all/thread-f:1886061266232784802"
+        "expediteur": "Trade Republic",
+        "objet": "Message au sujet de ton compte (détails dans le mail)",
+        "resume": "Information de compte à lire. Classé dans « factures & paiements ».",
+        "action": "Vérifier dans l'app Trade Republic",
+        "echeance": null,
+        "recu_le": "2026-12-31T09:09:27+01:00",
+        "lien": "https://mail.google.com/mail/#all/thread-f:1886078442535384099"
       },
       {
         "id": "m-1a2c6ea189eb1667",
@@ -768,15 +768,15 @@
         "lien": "https://mail.google.com/mail/#all/thread-f:1885746656251633631"
       },
       {
-        "id": "m-1a2c9f22e07e160a",
+        "id": "m-1a2caabdcb8e1fab",
         "priorite": "info",
-        "expediteur": "Aroma-Zone",
-        "objet": "12€ OFFERTS : votre avantage fidélité vous attend",
-        "resume": "Avantage fidélité personnel : 12 € offerts dès 48 € d'achat, jusqu'au 4 janvier (code dans le mail). Gardé dans « pub à vérifier ».",
-        "action": "Utiliser le code si besoin",
-        "echeance": "2027-01-04",
-        "recu_le": "2026-12-31T03:33:41+01:00",
-        "lien": "https://mail.google.com/mail/#all/thread-f:1886057316105459210"
+        "expediteur": "Uber",
+        "objet": "Votre course de jeudi matin en Uber",
+        "resume": "Reçu de la course de ce matin. Classé dans « commandes ».",
+        "action": null,
+        "echeance": null,
+        "recu_le": "2026-12-31T06:56:30+01:00",
+        "lien": "https://mail.google.com/mail/#all/thread-f:1886070076102025131"
       }
     ]
   },
