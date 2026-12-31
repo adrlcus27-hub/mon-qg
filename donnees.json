@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-31T16:13:01+01:00",
+    "derniere_mise_a_jour": "2026-12-31T21:13:03+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -655,17 +655,17 @@
     "notes": "Endives : 2 dimanche soir, 2 au four avec le poulet. Œufs : dimanche soir, après vérification de la date. Beurre non utilisé dans le plan (lactose) : on cuisine à l'huile d'olive."
   },
   "mails": {
-    "dernier_tri": "2026-12-31T16:13:01+01:00",
+    "dernier_tri": "2026-12-31T21:13:03+01:00",
     "intervalle_heures": 5,
     "stats": {
-      "analyses": 15,
+      "analyses": 14,
       "urgents": 0,
-      "importants": 8,
-      "info": 2,
-      "ignores": 3,
-      "supprimes": 3,
+      "importants": 7,
+      "info": 3,
+      "ignores": 0,
+      "supprimes": 0,
       "gardes_pub_a_verifier": 12,
-      "mal_classes": 0
+      "mal_classes": 2
     },
     "items": [
       {
@@ -713,17 +713,6 @@
         "lien": "https://mail.google.com/mail/#all/thread-f:1885972085799400139"
       },
       {
-        "id": "m-1a2c25e0274f9d3e",
-        "priorite": "important",
-        "expediteur": "Uber",
-        "objet": "Réservation confirmée pour le jeudi 31 décembre",
-        "resume": "Confirmation d'une réservation de course. Classé dans « commandes ».",
-        "action": "Vérifier les détails dans l'app Uber",
-        "echeance": "2026-12-31",
-        "recu_le": "2026-12-29T16:14:30+01:00",
-        "lien": "https://mail.google.com/mail/#all/thread-f:1885923988623826238"
-      },
-      {
         "id": "m-1a2bd4257b6d593c",
         "priorite": "important",
         "expediteur": "Citya",
@@ -768,15 +757,26 @@
         "lien": "https://mail.google.com/mail/#all/thread-f:1885746656251633631"
       },
       {
-        "id": "m-1a2cc405f71f49ee",
+        "id": "m-1a2cccb392148bda",
         "priorite": "info",
-        "expediteur": "TikTok",
-        "objet": "Nouveau message dans ton chat de groupe",
-        "resume": "Notification d'un message d'une vraie personne. Gardé dans « pub à vérifier ».",
-        "action": "Répondre sur TikTok si besoin",
+        "expediteur": "France Travail.io",
+        "objet": "Indisponibilité des services francetravail.io",
+        "resume": "Portail francetravail.io et API suspendus par précaution jusqu'au lundi 4 janvier 2027 à 8h. Classé dans « administratif ».",
+        "action": null,
         "echeance": null,
-        "recu_le": "2026-12-31T14:18:19+01:00",
-        "lien": "https://mail.google.com/mail/#all/thread-f:1886097873861298670"
+        "recu_le": "2026-12-31T16:49:59+01:00",
+        "lien": "https://mail.google.com/mail/#all/thread-f:1886107415583427546"
+      },
+      {
+        "id": "m-1a2ccf4ab7cd8b50",
+        "priorite": "info",
+        "expediteur": "Uber",
+        "objet": "Votre course de jeudi soir en Uber",
+        "resume": "Reçu de course. Classé dans « commandes ».",
+        "action": null,
+        "echeance": null,
+        "recu_le": "2026-12-31T17:35:15+01:00",
+        "lien": "https://mail.google.com/mail/#all/thread-f:1886110263779625808"
       }
     ]
   },
