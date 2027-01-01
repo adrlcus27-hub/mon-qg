@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2026-12-31T21:13:03+01:00",
+    "derniere_mise_a_jour": "2027-01-01T01:13:04+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -655,17 +655,17 @@
     "notes": "Endives : 2 dimanche soir, 2 au four avec le poulet. Œufs : dimanche soir, après vérification de la date. Beurre non utilisé dans le plan (lactose) : on cuisine à l'huile d'olive."
   },
   "mails": {
-    "dernier_tri": "2026-12-31T21:13:03+01:00",
+    "dernier_tri": "2027-01-01T01:13:04+01:00",
     "intervalle_heures": 5,
     "stats": {
-      "analyses": 14,
+      "analyses": 12,
       "urgents": 0,
       "importants": 7,
-      "info": 3,
-      "ignores": 0,
-      "supprimes": 0,
-      "gardes_pub_a_verifier": 12,
-      "mal_classes": 2
+      "info": 2,
+      "ignores": 1,
+      "supprimes": 1,
+      "gardes_pub_a_verifier": 11,
+      "mal_classes": 0
     },
     "items": [
       {
@@ -744,17 +744,6 @@
         "echeance": null,
         "recu_le": "2026-12-10T01:47:57+01:00",
         "lien": "https://mail.google.com/mail/#all/thread-f:1884148128240715801"
-      },
-      {
-        "id": "m-1a2b8497be425fdf",
-        "priorite": "info",
-        "expediteur": "FreePrints",
-        "objet": "Vos 45 tirages gratuits du mois sont sur le point d’expirer ! Utilisez-les avant qu'il ne soit trop tard !",
-        "resume": "45 tirages photo 10x15 gratuits à utiliser avant la fin du mois. Gardé dans « pub à vérifier ».",
-        "action": "Commander les tirages si besoin",
-        "echeance": "2026-12-31",
-        "recu_le": "2026-12-27T16:07:45+01:00",
-        "lien": "https://mail.google.com/mail/#all/thread-f:1885746656251633631"
       },
       {
         "id": "m-1a2cccb392148bda",
