@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2027-01-01T11:13:00+01:00",
+    "derniere_mise_a_jour": "2027-01-01T16:13:02+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -684,16 +684,16 @@
     "notes": "Endives : 2 dimanche soir, 2 au four avec le poulet. Œufs : dimanche soir, après vérification de la date. Beurre non utilisé dans le plan (lactose) : on cuisine à l'huile d'olive."
   },
   "mails": {
-    "dernier_tri": "2027-01-01T11:13:00+01:00",
+    "dernier_tri": "2027-01-01T16:13:02+01:00",
     "intervalle_heures": 5,
     "stats": {
-      "analyses": 15,
+      "analyses": 11,
       "urgents": 0,
       "importants": 7,
       "info": 2,
-      "ignores": 4,
-      "supprimes": 4,
-      "gardes_pub_a_verifier": 11,
+      "ignores": 3,
+      "supprimes": 3,
+      "gardes_pub_a_verifier": 8,
       "mal_classes": 0
     },
     "items": [
