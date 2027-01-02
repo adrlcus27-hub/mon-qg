@@ -1,7 +1,7 @@
 {
   "version": 1,
   "meta": {
-    "derniere_mise_a_jour": "2027-01-02T11:12:54+01:00",
+    "derniere_mise_a_jour": "2027-01-02T16:13:00+01:00",
     "fuseau": "Europe/Paris",
     "source": "Tâches planifiées Claude"
   },
@@ -725,17 +725,17 @@
     "notes": "Endives : 2 dimanche soir, 2 au four avec le poulet. Œufs : dimanche soir, après vérification de la date. Beurre non utilisé dans le plan (lactose) : on cuisine à l'huile d'olive."
   },
   "mails": {
-    "dernier_tri": "2027-01-02T11:12:54+01:00",
+    "dernier_tri": "2027-01-02T16:13:00+01:00",
     "intervalle_heures": 5,
     "stats": {
-      "analyses": 11,
+      "analyses": 14,
       "urgents": 0,
       "importants": 7,
       "info": 3,
       "ignores": 0,
-      "supprimes": 2,
+      "supprimes": 4,
       "gardes_pub_a_verifier": 9,
-      "mal_classes": 0
+      "mal_classes": 1
     },
     "items": [
       {
@@ -838,15 +838,15 @@
         "lien": "https://mail.google.com/mail/#all/thread-f:1886107415583427546"
       },
       {
-        "id": "m-1a2ccf4ab7cd8b50",
+        "id": "m-1a2d68b9346d8f1d",
         "priorite": "info",
-        "expediteur": "Uber",
-        "objet": "Votre course de jeudi soir en Uber",
-        "resume": "Reçu de course. Classé dans « commandes ».",
+        "expediteur": "Anthropic",
+        "objet": "Your receipt from Anthropic Ireland, Limited",
+        "resume": "Reçu de l'abonnement mensuel Claude Pro. Classé dans « factures & paiements ».",
         "action": null,
         "echeance": null,
-        "recu_le": "2026-12-31T17:35:15+01:00",
-        "lien": "https://mail.google.com/mail/#all/thread-f:1886110263779625808"
+        "recu_le": "2027-01-02T14:16:40+01:00",
+        "lien": "https://mail.google.com/mail/#all/thread-f:1886278963595939613"
       }
     ]
   },
